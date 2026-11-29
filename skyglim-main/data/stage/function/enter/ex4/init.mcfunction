@@ -18,7 +18,7 @@ function entity:spawner/set {id: 'stage/ex4/14', xyz: '10180 32 -398', block: 'i
 function entity:spawner/set {id: 'stage/ex4/19', xyz: '10194 36 -412', block: 'beacon'}
 function entity:spawner/set {id: 'stage/ex4/19', xyz: '10199 36 -408', block: 'beacon'}
 function entity:spawner/set {id: 'stage/ex4/19', xyz: '10204 39 -432', block: 'iron_block'}
-function entity:spawner/set {id: 'stage/ex4/19', xyz: '10211 39 -443', block: 'obsidian'}
+function entity:spawner/set {id: 'stage/ex4/19', xyz: '10211 40 -443', block: 'obsidian'}
 function entity:spawner/set {id: 'stage/ex4/19', xyz: '10201 39 -448', block: 'iron_block'}
 function entity:spawner/set {id: 'stage/ex4/19', xyz: '10204 46 -440', block: 'obsidian'}
 function entity:spawner/set {id: 'stage/ex4/19', xyz: '10204 52 -440', block: 'bedrock'}

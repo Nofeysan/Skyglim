@@ -5,7 +5,7 @@
 # 
 
 # effect
-execute if score s16 BossMoves matches 200 run effect give @n[predicate=entity:entity_enemy, tag=boss, tag=s16] minecraft:slowness 8 50
+execute if score s16 BossMoves matches 200..320 run effect give @n[predicate=entity:entity_enemy, tag=boss, tag=s16] minecraft:slowness 1 50
 
 # sound
     scoreboard players operation _ _ = s16 BossMoves

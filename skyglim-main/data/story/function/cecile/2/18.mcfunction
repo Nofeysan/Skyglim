@@ -39,7 +39,7 @@ summon minecraft:marker 9295 148 -405 {Tags: ['sp.monument.place']}
 
 # item
 loot spawn 9296 148 -400 loot stage:importants/sp-gate/auth-b
-execute positioned 9296 148 -400 run data modify entity @n[type=minecraft:item] PickupDelay set value 220
+execute positioned 9296 148 -400 run data modify entity @n[type=minecraft:item] PickupDelay set value 60
 execute positioned 9296 148 -400 run data modify entity @n[type=minecraft:item] Glowing set value true
 execute positioned 9296 148 -400 run data modify entity @n[type=minecraft:item] NoGravity set value true
 execute positioned 9296 148 -400 run data modify entity @n[type=minecraft:item] Motion set value [0.0d, 0.0d, 0.0d]
@@ -48,7 +48,7 @@ execute positioned 9296 148 -400 run particle minecraft:end_rod ~ ~ ~ 0.2 0.2 0.
 execute positioned 9296 148 -400 run playsound minecraft:entity.experience_orb.pickup voice @a ~ ~ ~ 0.4 1.2
 
 loot spawn 9294 148 -400 loot stage:importants/sp-gate/book
-execute positioned 9294 148 -400 run data modify entity @n[type=minecraft:item] PickupDelay set value 220
+execute positioned 9294 148 -400 run data modify entity @n[type=minecraft:item] PickupDelay set value 60
 execute positioned 9294 148 -400 run data modify entity @n[type=minecraft:item] Glowing set value true
 execute positioned 9294 148 -400 run data modify entity @n[type=minecraft:item] NoGravity set value true
 execute positioned 9294 148 -400 run data modify entity @n[type=minecraft:item] Motion set value [0.0d, 0.0d, 0.0d]

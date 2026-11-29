@@ -12,7 +12,7 @@ execute if score s14 BossMoves matches 220 as @a[distance=..75] at @s run playso
 execute if score s14 BossMoves matches 240 as @a[distance=..75] at @s run playsound minecraft:block.note_block.chime voice @s ~ ~ ~ 1.5 2.0
 
 # tp (7s)
-execute if score s14 BossMoves matches 260..400 positioned 7544 83 -77 as @a[distance=..14, gamemode=adventure] at @s facing 7544 83 -77 rotated ~ 0 run tp ^ ^ ^-0.32
+execute if score s14 BossMoves matches 260..400 positioned 7544 83 -77 as @a[distance=..20, gamemode=adventure] at @s facing 7544 83 -77 rotated ~ 0 run tp ^ ^ ^-0.32
 
 # sound, particke
 scoreboard players operation _ _ = s14 BossMoves

@@ -6,10 +6,10 @@
 
 # ボタンとかを削除
 fill ~ ~ ~ ~ ~2 ~ minecraft:air
-setblock ~ ~ ~ minecraft:spruce_planks
+setblock ~ ~1 ~ minecraft:spruce_planks
 
 # summon
-execute positioned ~ ~3 ~ run function stage:boss/12/boss
+execute positioned ~ ~4 ~ run function stage:boss/12/boss
 scoreboard players set s12 BossMoves 120
 scoreboard players set $s12.boss.half _ 0
 scoreboard players set $s12.boss.half.moved _ 0

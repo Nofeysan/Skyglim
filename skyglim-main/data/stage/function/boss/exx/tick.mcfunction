@@ -9,6 +9,7 @@
     execute as @n[tag=aj.skyglim.cecile.root] at @s facing entity @p eyes run rotate @s ~ 0
     effect clear @e[predicate=entity:entity_enemy, tag=boss, tag=exx] minecraft:slowness
     time set 23000
+    execute at @n[predicate=entity:entity_enemy, tag=boss, tag=exx] as @n[tag=aj.skyglim.cecile.root] run function aj:skyglim/cecile/animations/normal/play
 
 # data get
     data modify storage boss: stage.exx set from entity @n[tag=boss, tag=exx] data

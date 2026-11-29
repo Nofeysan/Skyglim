@@ -63,7 +63,7 @@ minecraft:lore=[\
     ],\
     [\
         {\
-            text: "\uf102\uf102[",\
+            text: "\uf103[",\
             color: "#ffffff",\
             italic: false\
         },\
@@ -91,7 +91,7 @@ minecraft:lore=[\
     {text: ""},\
     [\
         {\
-            text: "\uE000 ",\
+            text: "\uf102\uf101\uE000 ",\
             color: "#ffffff",\
             italic: false\
         },\
@@ -110,7 +110,7 @@ minecraft:lore=[\
     ],\
     [\
         {\
-            text: "\uE001 ",\
+            text: "\uf102\uf101\uE001 ",\
             color: "#ffffff",\
             italic: false\
         },\
@@ -129,7 +129,7 @@ minecraft:lore=[\
     ],\
     [\
         {\
-            text: "\uE002 ",\
+            text: "\uf102\uf101\uE002 ",\
             color: "#ffffff",\
             italic: false\
         },\
@@ -148,7 +148,7 @@ minecraft:lore=[\
     ],\
     [\
         {\
-            text: "\uE003 ",\
+            text: "\uf102\uf101\uE003 ",\
             color: "#ffffff",\
             italic: false\
         },\
@@ -167,7 +167,7 @@ minecraft:lore=[\
     ],\
     [\
         {\
-            text: "\uE004 ",\
+            text: "\uf102\uf101\uE004 ",\
             color: "#ffffff",\
             italic: false\
         },\
@@ -186,7 +186,7 @@ minecraft:lore=[\
     ],\
     [\
         {\
-            text: "\uE005 ",\
+            text: "\uf102\uf101\uE005 ",\
             color: "#ffffff",\
             italic: false\
         },\
@@ -205,7 +205,7 @@ minecraft:lore=[\
     ],\
     [\
         {\
-            text: "\uE006 ",\
+            text: "\uf102\uf101\uE006 ",\
             color: "#ffffff",\
             italic: false\
         },\
@@ -224,7 +224,7 @@ minecraft:lore=[\
     ],\
     [\
         {\
-            text: "\uE007 ",\
+            text: "\uf102\uf101\uE007 ",\
             color: "#ffffff",\
             italic: false\
         },\
@@ -243,7 +243,7 @@ minecraft:lore=[\
     ],\
     [\
         {\
-            text: "\uE008 ",\
+            text: "\uf102\uf101\uE008 ",\
             color: "#ffffff",\
             italic: false\
         },\

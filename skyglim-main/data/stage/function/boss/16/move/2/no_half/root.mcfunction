@@ -5,7 +5,7 @@
 # 
 
 # effect
-execute if score s16 BossMoves matches 200 run effect give @n[predicate=entity:entity_enemy, tag=boss, tag=s16] minecraft:slowness 5 50
+execute if score s16 BossMoves matches 200..260 run effect give @n[predicate=entity:entity_enemy, tag=boss, tag=s16] minecraft:slowness 1 50
 
 # 召喚
 execute if score s16 BossMoves matches 200 rotated 0 0 positioned ~ ~1 ~ run function stage:boss/16/move/2/no_half/item-1 {id: 1}

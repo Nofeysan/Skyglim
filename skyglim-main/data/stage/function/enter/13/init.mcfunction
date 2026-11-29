@@ -39,6 +39,7 @@ function entity:spawner/set {id: 'stage/13/13', xyz: '9001 19 -92', block: 'iron
 data modify block 9013 28 -43 LootTable set value "entity:mob_drop/13/chest"
 data modify block 9012 25 -112 LootTable set value "entity:mob_drop/13/chest"
 data modify block 9017 20 -57 LootTable set value "entity:mob_drop/13/chest"
+data modify block 8999 19 -75 LootTable set value "entity:mob_drop/13/chest"
 
 # ボス召喚設置
 setblock 9062 11 -166 minecraft:command_block{Command: "function stage:boss/13/summon"}

@@ -24,5 +24,5 @@
 
     execute if score $kalmia_last _ matches 960 run effect give @a minecraft:blindness 4 0
 
-    execute if score $kalmia_last _ matches 980 run function stage:teleport/importants/happy-ending/init
-    execute if score $kalmia_last _ matches 980 run scoreboard players set $kalmia_last _ -2
+    execute if score $kalmia_last _ matches 1020 run function stage:teleport/importants/happy-ending/init
+    execute if score $kalmia_last _ matches 1020 run scoreboard players set $kalmia_last _ -2
