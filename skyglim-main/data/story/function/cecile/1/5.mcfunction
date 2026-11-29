@@ -5,7 +5,7 @@
 # 
 
 # tellraw
-tellraw @a [{translate: "story.cecile"}, {translate: "story.cecile.1-5"}]
+tellraw @a [{text: ''}, {translate: "story.cecile", color: '#4cb5ae'}, {translate: "story.cecile.1-5"}]
 
 # 自動進行
 schedule function story:cecile/1/6 60t

@@ -8,7 +8,7 @@
 tp @s 78 96 -227 0 0
 
 # tell
-tellraw @s [{translate: "story.kalmia"}, {translate: "story.tutorial.35.no"}]
+tellraw @s [{text: ''}, {translate: "story.kalmia", color: '#e5a8e5'}, {translate: "story.tutorial.35.no"}]
 
 # sound
 execute at @s run playsound minecraft:entity.villager.no voice @s ~ ~ ~ 0.3 2

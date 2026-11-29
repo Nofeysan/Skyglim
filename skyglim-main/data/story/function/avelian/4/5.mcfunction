@@ -5,7 +5,7 @@
 # 
 
 # tellraw
-tellraw @a [{translate: "story.avelian"}, {translate: "story.avelian.4-5"}]
+tellraw @a [{text: ''}, {translate: "story.avelian", color: '#b54064'}, {translate: "story.avelian.4-5"}]
 
 # 自動進行
 schedule function story:avelian/4/6 80t

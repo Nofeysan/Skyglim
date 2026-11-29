@@ -5,7 +5,7 @@
 # 
 
 # tellraw
-tellraw @a [{translate: "story.cecile"}, {translate: "story.cecile.ex2-retry"}]
+tellraw @a [{text: ''}, {translate: "story.cecile", color: '#4cb5ae'}, {translate: "story.cecile.ex2-retry"}]
 
 # boss
 schedule function story:cecile/3/15 80t

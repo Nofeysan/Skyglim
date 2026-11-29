@@ -5,7 +5,7 @@
 # 
 
 # tellraw
-tellraw @a [{translate: "story.kalmia"}, {translate: "story.tutorial.35"}]
+tellraw @a [{text: ''}, {translate: "story.kalmia", color: '#e5a8e5'}, {translate: "story.tutorial.35"}]
 
 # 敵召喚
 execute positioned 78 96 -214 run function entity:summon/tutorial-2

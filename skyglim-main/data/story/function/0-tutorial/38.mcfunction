@@ -5,7 +5,7 @@
 # 
 
 # tellraw
-tellraw @a [{translate: "story.kalmia"}, {translate: "story.tutorial.38"}]
+tellraw @a [{text: ''}, {translate: "story.kalmia", color: '#e5a8e5'}, {translate: "story.tutorial.38"}]
 
 # player に選ばせる時間
 # player 全数を取得

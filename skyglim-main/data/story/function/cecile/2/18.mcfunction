@@ -5,7 +5,7 @@
 # 
 
 # tellraw
-tellraw @a [{translate: "story.cecile"}, {translate: "story.cecile.ex1-18"}]
+tellraw @a [{text: ''}, {translate: "story.cecile", color: '#4cb5ae'}, {translate: "story.cecile.ex1-18"}]
 tellraw @a [{translate: "story.cecile.ex1-18-t", color: '#fab80d'}]
 
 # playsound

@@ -23,7 +23,7 @@ schedule clear story:0-tutorial/20
 clear @a minecraft:nether_star
 
 # tellraw
-tellraw @a [{translate: "story.kalmia"}, {translate: "story.tutorial.6-2.1"}]
+tellraw @a [{text: ''}, {translate: "story.kalmia", color: '#e5a8e5'}, {translate: "story.tutorial.6-2.1"}]
 
 # 自動進行
 schedule function story:0-tutorial/6-2.2 60t
