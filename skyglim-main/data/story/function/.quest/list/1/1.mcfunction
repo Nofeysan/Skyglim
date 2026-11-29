@@ -13,5 +13,5 @@
 # tellraw
     tellraw @a [{text: ''}, {translate: "quest.1.villager.name", color: '#bce2e8'}, {translate: "quest.1.conv.1"}]
 
-# scorereset
+# score
     scoreboard players set $quest.1 quest.check 99
