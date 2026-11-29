@@ -53,3 +53,6 @@ execute as @e[type=minecraft:spawner_minecart, tag=Passengers] at @s positioned 
 
 # 魔法用
 #function magic:tick_buff
+
+forceload add 36 180 136 265
+forceload add 3 578 22 599 

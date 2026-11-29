@@ -24,5 +24,7 @@
 
     execute if score $kalmia_last _ matches 960 run effect give @a minecraft:blindness 4 0
 
+    execute if score $kalmia_last _ matches 1019 positioned 74 99 -182 as @n[tag=aj.skyglim.kalmia.root] run function aj:skyglim/kalmia/remove/this
+
     execute if score $kalmia_last _ matches 1020 run function stage:teleport/importants/happy-ending/init
     execute if score $kalmia_last _ matches 1020 run scoreboard players set $kalmia_last _ -2

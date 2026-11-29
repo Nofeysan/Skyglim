@@ -29,3 +29,7 @@ scoreboard objectives add BossSlain dummy
 
 # difficulty
 scoreboard objectives add difficulty dummy
+
+# quest
+scoreboard objectives add quest.all dummy
+scoreboard objectives add quest.check dummy

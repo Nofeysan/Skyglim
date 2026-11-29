@@ -1,0 +1,28 @@
+{
+    "display": {
+        "icon": {
+            "id": "minecraft:piglin_banner_pattern",
+            "components": {
+                "minecraft:enchantment_glint_override": false
+            }
+        },
+        "title": {
+            "translate": "quest.advancement.list.name",
+            "color": "#fff6fe"
+        },
+        "description": {
+            "translate": "quest.advancement.list.lore",
+            "color": "#fff6fe"
+        },
+        "announce_to_chat": false,
+        "show_toast": false,
+        "frame": "goal",
+        "hidden": false
+    },
+    "criteria": {
+        "main": {
+            "trigger": "minecraft:tick"
+        }
+    },
+    "parent": "story:quest/root"
+}

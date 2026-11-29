@@ -31,17 +31,21 @@
         scoreboard players set $mp_regen _ 0
 
     # 取得・検知
-        data modify storage damageapi: calc.shard set from entity @s Inventory
+        # shard
+            data modify storage damageapi: calc.shard set from entity @s Inventory
 
-        execute store result score $shard_id_calc _ run data get storage damageapi: calc.shard[{Slot: 9b}].components."minecraft:repair_cost"
-        function damageapi:status/player/search/regen
+            execute store result score $shard_id_calc _ run data get storage damageapi: calc.shard[{Slot: 9b}].components."minecraft:repair_cost"
+            function damageapi:status/player/search/regen
 
-        execute store result score $shard_id_calc _ run data get storage damageapi: calc.shard[{Slot: 10b}].components."minecraft:repair_cost"
-        function damageapi:status/player/search/regen
+            execute store result score $shard_id_calc _ run data get storage damageapi: calc.shard[{Slot: 10b}].components."minecraft:repair_cost"
+            function damageapi:status/player/search/regen
 
-        execute store result score $shard_id_calc _ run data get storage damageapi: calc.shard[{Slot: 11b}].components."minecraft:repair_cost"
-        function damageapi:status/player/search/regen
+            execute store result score $shard_id_calc _ run data get storage damageapi: calc.shard[{Slot: 11b}].components."minecraft:repair_cost"
+            function damageapi:status/player/search/regen
 
         # 加算
             scoreboard players operation @s CurrentHealth += $health_regen _
             scoreboard players operation @s CurrentMP += $mp_regen _
+
+    # potion
+        execute if data entity @s active_effects[{id: "minecraft:regeneration"}] run function damageapi:status/player/search/regen_potion

@@ -20,14 +20,18 @@
     kill @n[type=minecraft:armor_stand, tag=happy.ending]
     gamemode adventure @a
     #! 将来的にはシアターに移動させたい
-    tp @a 46 53 197 0 0
+    tp @a 87 60 243 0 0
 
 # cecile
     forceload add 87 243 87 243
 
-    execute unless score $happy_ending_done _ matches 1 positioned 87 54 243 rotated -150 0 positioned ^ ^ ^0.5 run function aj:skyglim/cecile/summon
+    execute unless score $happy_ending_done _ matches 1 positioned 87 54 243 rotated -150 0 positioned ^ ^ ^0.5 run function aj:skyglim/cecile/summon {args: {}}
     execute unless score $happy_ending_done _ matches 1 positioned 87 54 243 rotated -150 0 run summon minecraft:villager ~ ~ ~ {Invulnerable: true, Silent: true, Rotation: [0, 0], data: {role: "cecile"}, VillagerData: {profession: "minecraft:mason", type: "minecraft:taiga"}, NoAI: true, Offers: {}, active_effects: [{id: "minecraft:invisibility", duration: -1, amplifier: 1, show_particles: false}], Tags: ['cecile']}
+    execute unless score $happy_ending_done _ matches 1 positioned 90.0 55 244.2 rotated -180 0 run function aj:skyglim/avelian/summon {args: {animation: 'sit', start_animation: true}}
 
     forceload remove 87 243 87 243
 
     scoreboard players set $happy_ending_done _ 1
+
+    tp @a 46 53 197 0 0
+

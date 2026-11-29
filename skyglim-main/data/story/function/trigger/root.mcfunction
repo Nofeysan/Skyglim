@@ -21,5 +21,14 @@ execute if score @s story.trigger matches 31 run function story:1-guard/3.2
 # ステータス割り振り
 execute if score @s story.trigger matches 100 run function damageapi:status/player/token/enter
 
+# quest (1001~1007)
+execute if score @s story.trigger matches 1001 run function story:.quest/list/1/check
+execute if score @s story.trigger matches 1002 run function story:.quest/list/1/check
+execute if score @s story.trigger matches 1003 run function story:.quest/list/1/check
+execute if score @s story.trigger matches 1004 run function story:.quest/list/1/check
+execute if score @s story.trigger matches 1005 run function story:.quest/list/1/check
+execute if score @s story.trigger matches 1006 run function story:.quest/list/1/check
+execute if score @s story.trigger matches 1007 run function story:.quest/list/1/check
+
 # reset
 scoreboard players set @s story.trigger -1

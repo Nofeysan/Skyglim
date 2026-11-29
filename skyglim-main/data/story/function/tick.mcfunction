@@ -14,6 +14,9 @@
     execute if entity @a[scores={story.trigger=1..}] as @a[scores={story.trigger=1..}] run function story:trigger/root
 
 # 会話可能パーティクル
+    # quest は別で
+        function story:.quest/tick
+    
     # avelian 会話可能パーティクル
         execute if score _ CanTalkWithMe matches 1..98 at @n[tag=aj.skyglim.avelian.root] run particle minecraft:dust{color: 9753574, scale: 1.7} ~ ~2.5 ~ 0.1 0.1 0.1 0.1 1
 

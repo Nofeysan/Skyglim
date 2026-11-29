@@ -18,13 +18,13 @@ function entity:spawner/set {id: 'stage/ex6/11', xyz: '11071 271 322', block: 'i
 function entity:spawner/set {id: 'stage/ex6/13', xyz: '11041 281 301', block: 'beacon'}
 function entity:spawner/set {id: 'stage/ex6/13', xyz: '11024 288 304', block: 'beacon'}
 
-function entity:spawner/set {id: 'stage/ex6/11', xyz: '11052 315 352', block: 'obsidian'}
+function entity:spawner/set {id: 'stage/ex6/11', xyz: '11052 316 352', block: 'obsidian'}
 function entity:spawner/set {id: 'stage/ex6/13', xyz: '11045 305 345', block: 'beacon'}
 function entity:spawner/set {id: 'stage/ex6/13', xyz: '11061 305 360', block: 'obsidian'}
 
 # チェスト配置
 data modify block 11015 274 363 LootTable set value "entity:mob_drop/ex6/chest"
-data modify block 11052 314 352 LootTable set value "entity:mob_drop/ex6/chest"
+data modify block 11059 313 345 LootTable set value "entity:mob_drop/ex6/chest"
 
 # ボス召喚設置
 #setblock 10147 4 -340 minecraft:command_block{Command: "function stage:boss/10/summon"}
