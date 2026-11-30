@@ -11,7 +11,7 @@
                         {
                             "function": "minecraft:set_name",
                             "name": {
-                                "translate": "spawnerbreaker.name",
+                                "translate": "spawnerbreaker4.name",
                                 "color": "#92f3a4",
                                 "italic": false
                             }

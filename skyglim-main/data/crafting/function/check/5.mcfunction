@@ -49,5 +49,16 @@ execute if data block ~ ~ ~ {Items: \
     ]\
 } run return run function crafting:craft/magic/conversion
 
+# 三色お団子雑煮
+execute if data block ~ ~ ~ {Items: \
+    [\
+        {Slot: 1b, components: {"minecraft:repair_cost": 230102}, count: 1},\
+        {Slot: 3b, components: {"minecraft:repair_cost": 320302}, count: 1},\
+        {Slot: 4b, components: {"minecraft:repair_cost": 320303}, count: 1},\
+        {Slot: 5b, components: {"minecraft:repair_cost": 320304}, count: 1},\
+        {Slot: 7b, components: {"minecraft:repair_cost": 70002}, count: 1}\
+    ]\
+} run return run function crafting:craft/ingredient/5/zouni
+
 # どれにも一致しないなら失敗処理
 function crafting:fail

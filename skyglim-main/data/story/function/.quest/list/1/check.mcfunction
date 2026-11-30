@@ -12,4 +12,4 @@
         execute if score _ _ matches 0 run function story:.quest/list/1/fail
 
     # comp
-        execute if score _ _ matches 1 run function story:.quest/list/1/11
+        execute if score _ _ matches 1.. run function story:.quest/list/1/11

@@ -11,7 +11,7 @@
                         {
                             "function": "minecraft:set_name",
                             "name": {
-                                "translate": "crafting.quest.1.green.name",
+                                "translate": "quest.3.green.name",
                                 "color": "#92f3a4",
                                 "italic": false
                             }
@@ -23,12 +23,12 @@
                                     "text": ""
                                 },
                                 {
-                                    "translate": "crafting.quest.1.green.lore.1",
+                                    "translate": "quest.3.green.lore.1",
                                     "color": "#ffffff",
                                     "italic": false
                                 },
                                 {
-                                    "translate": "crafting.quest.1.green.lore.2",
+                                    "translate": "quest.3.green.lore.2",
                                     "color": "#ffffff",
                                     "italic": false
                                 },
@@ -36,7 +36,7 @@
                                     "text": ""
                                 },
                                 {
-                                    "translate": "crafting.quest.common.lore.1",
+                                    "translate": "crafting.ingredients.fishing.rare.common",
                                     "color": "#aaaaaa",
                                     "italic": false
                                 }
@@ -55,7 +55,7 @@
                                     ]
                                 },
                                 "minecraft:max_stack_size": 4,
-                                "minecraft:repair_cost": 80002
+                                "minecraft:repair_cost": 320304
                             }
                         }
                     ]

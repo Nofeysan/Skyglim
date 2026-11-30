@@ -17,3 +17,6 @@ execute positioned 10693 156 32 run kill @n[type=minecraft:item, tag=s12.gate.op
 
 # villager
 scoreboard players set $has_talks_knight CanTalkWithMe 1
+
+# quest 設定
+scoreboard players set $quest.4 quest.check 1

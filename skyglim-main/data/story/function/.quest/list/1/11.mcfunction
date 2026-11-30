@@ -15,4 +15,4 @@
 
 # scorereset
     scoreboard players set $quest.1 quest.check 99
-    clear @s *[minecraft:repair_cost=320100]
+    clear @s *[minecraft:repair_cost=320100] 1

@@ -30,3 +30,6 @@
 
     # 戦神の加護: +12%
         execute if score $shard_id_calc _ matches 1203010 run scoreboard players add _ _ 12
+
+    # 魚のチャーム: +8%
+        execute if score $shard_id_calc _ matches 320404 run scoreboard players add _ _ 8

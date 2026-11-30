@@ -25,3 +25,6 @@ schedule function story:avelian/6/-2 40t
 scoreboard players set $magic_progress story.progress 4
 scoreboard players set $stage_progress story.progress 4
 scoreboard players set $has_talks_vanitas CanTalkWithMe 1
+
+# quest 設定
+scoreboard players set $quest.3 quest.check 1

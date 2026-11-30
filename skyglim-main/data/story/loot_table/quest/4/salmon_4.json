@@ -11,7 +11,7 @@
                         {
                             "function": "minecraft:set_name",
                             "name": {
-                                "translate": "crafting.quest.1.zouni.name",
+                                "translate": "quest.4.item.food.salmon.name",
                                 "color": "#fff6fe",
                                 "italic": false
                             }
@@ -23,12 +23,12 @@
                                     "text": ""
                                 },
                                 {
-                                    "translate": "crafting.quest.1.zouni.lore.1",
+                                    "translate": "quest.4.item.food.salmon.lore.1",
                                     "color": "#ffffff",
                                     "italic": false
                                 },
                                 {
-                                    "translate": "crafting.quest.1.zouni.lore.2",
+                                    "translate": "quest.4.item.food.salmon.lore.2",
                                     "color": "#ffffff",
                                     "italic": false
                                 },
@@ -70,7 +70,7 @@
                         {
                             "function": "minecraft:set_components",
                             "components": {
-                                "minecraft:item_model": "minecraft:rabbit_stew",
+                                "minecraft:item_model": "minecraft:cooked_salmon",
                                 "minecraft:max_stack_size": 4,
                                 "minecraft:food": {
                                     "saturation": 1,
@@ -88,7 +88,7 @@
                                             "effects": [
                                                 {
                                                     "id": "minecraft:luck",
-                                                    "amplifier": 100,
+                                                    "amplifier": 102,
                                                     "duration": 2,
                                                     "show_icon": false,
                                                     "show_particles": false
@@ -96,7 +96,8 @@
                                             ]
                                         }
                                     ]
-                                }
+                                },
+                                "minecraft:repair_cost": 320402
                             }
                         }
                     ]

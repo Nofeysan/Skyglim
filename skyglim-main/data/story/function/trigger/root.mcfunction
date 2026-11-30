@@ -23,12 +23,12 @@ execute if score @s story.trigger matches 100 run function damageapi:status/play
 
 # quest (1001~1007)
 execute if score @s story.trigger matches 1001 run function story:.quest/list/1/check
-execute if score @s story.trigger matches 1002 run function story:.quest/list/1/check
-execute if score @s story.trigger matches 1003 run function story:.quest/list/1/check
-execute if score @s story.trigger matches 1004 run function story:.quest/list/1/check
-execute if score @s story.trigger matches 1005 run function story:.quest/list/1/check
-execute if score @s story.trigger matches 1006 run function story:.quest/list/1/check
-execute if score @s story.trigger matches 1007 run function story:.quest/list/1/check
+execute if score @s story.trigger matches 1002 run function story:.quest/list/2/check
+execute if score @s story.trigger matches 1003 run function story:.quest/list/3/check
+execute if score @s story.trigger matches 1004 run function story:.quest/list/4/check
+execute if score @s story.trigger matches 1005 run function story:.quest/list/5/check
+execute if score @s story.trigger matches 1006 run function story:.quest/list/6/check
+execute if score @s story.trigger matches 1007 run function story:.quest/list/7/check
 
 # reset
 scoreboard players set @s story.trigger -1

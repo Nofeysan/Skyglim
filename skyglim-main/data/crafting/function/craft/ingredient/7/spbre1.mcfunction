@@ -5,4 +5,4 @@ data modify block ~ ~ ~ Items set value []
 function crafting:craft/perform
 
 # 完成品
-loot replace block ~ ~ ~ container.4 loot crafting:quest/dango/zouni
+loot replace block ~ ~ ~ container.4 loot item:pickaxe_1
