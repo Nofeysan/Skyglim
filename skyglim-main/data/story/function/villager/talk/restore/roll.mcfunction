@@ -4,6 +4,10 @@
 # 
 # 
 
+# quest
+    execute if score $quest.5 quest.check matches 1.. run return run function story:.quest/list/5/root
+    execute if score $quest.5 quest.check matches -1 run return run function story:.quest/list/5/during
+
 # reset
 data modify storage temp: talk set value {id: 1, name: "restore"}
 

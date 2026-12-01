@@ -2,10 +2,12 @@
 execute store result score lb Currency run clear @s *[repair_cost=1002] 0
 
 # 足りなかったら失敗
-execute unless score lb Currency matches 4.. run function modify:restore/fail_nocurrency
+execute unless score $can_reduce_cost _ matches 1 unless score lb Currency matches 4.. run function modify:restore/fail_nocurrency
+execute if score $can_reduce_cost _ matches 1 unless score lb Currency matches 2.. run function modify:restore/fail_nocurrency
 
 # 足りたら通貨減らす
-execute if score lb Currency matches 4.. run clear @s *[repair_cost=1002] 4
+execute unless score $can_reduce_cost _ matches 1 if score lb Currency matches 4.. run clear @s *[repair_cost=1002] 4
+execute if score $can_reduce_cost _ matches 1 if score lb Currency matches 2.. run clear @s *[repair_cost=1002] 2
 
 # スコアリセット
 scoreboard players reset lb Currency

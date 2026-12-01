@@ -6,6 +6,9 @@
 execute store result score rarity Temp run data get block ~ ~-1 ~ Items[{Slot:13b}].components."minecraft:custom_data".data."rarity"
 
 ###* チェック
+# 魔力整流剤：コスト -50%
+    execute if data entity @s equipment.offhand.components."minecraft:repair_cost" run function modify:restore/list/dispensing/cost
+
 # 1: Normal, 2: Rare, 3: Epic, 4: Legendary, 5: Mythic
 execute if score rarity Temp matches 1 run function modify:restore/list/have_currency/1
 execute if score rarity Temp matches 2 run function modify:restore/list/have_currency/2

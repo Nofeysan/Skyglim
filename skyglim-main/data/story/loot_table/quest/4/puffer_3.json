@@ -103,6 +103,13 @@
                                                     "duration": 2,
                                                     "show_icon": false,
                                                     "show_particles": false
+                                                },
+                                                {
+                                                    "id": "minecraft:regeneration",
+                                                    "amplifier": 0,
+                                                    "duration": 600,
+                                                    "show_icon": true,
+                                                    "show_particles": false
                                                 }
                                             ]
                                         }

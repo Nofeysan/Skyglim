@@ -7,6 +7,10 @@
 # 重要会話？
     execute if score $has_talks_vanitas CanTalkWithMe matches 1 run function story:villager/talk/vanitas/1/1
 
+# quest
+    execute if score $quest.6 quest.check matches 1.. run return run function story:.quest/list/6/root
+    execute if score $quest.6 quest.check matches -1 run return run function story:.quest/list/6/during
+
 # そうでなければ普通の会話
     execute if score $has_talks_vanitas CanTalkWithMe matches 1.. run return fail
 

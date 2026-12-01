@@ -25,6 +25,10 @@ execute if predicate shop:potion/use_prelude run function shop:act/potion/use_pr
 
 # craft
     execute if score _ _ matches 100 run function story:.quest/item/id/zouni
+    execute if score _ _ matches 101 run function story:.quest/item/id/cod_4
+    execute if score _ _ matches 102 run function story:.quest/item/id/salmon_4
+    execute if score _ _ matches 103 run function story:.quest/item/id/puffer_3
+    execute if score _ _ matches 104 run function story:.quest/item/id/flower_tea
 
 # story用
 execute if predicate shop:potion/use_story_star run function story:0-tutorial/use_star

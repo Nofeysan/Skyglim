@@ -10,3 +10,6 @@
 # 演出
 execute at @s run playsound minecraft:entity.player.levelup voice @a ~ ~-1 ~ 1 1.5
 execute at @s run playsound minecraft:block.anvil.use voice @a ~ ~-1 ~ 0.5 0.5
+
+# item remove
+    execute if score $dispensing_act _ matches 1..3 run function modify:restore/list/dispensing/remove
