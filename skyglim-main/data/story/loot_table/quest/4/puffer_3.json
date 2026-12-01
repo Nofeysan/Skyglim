@@ -50,12 +50,23 @@
                                 ],
                                 [
                                     {
+                                        "translate": "common.effect.2",
+                                        "color": "gray",
+                                        "italic": false
+                                    },
+                                    {
+                                        "text": "自然治癒力 +1",
+                                        "color": "#e094d7"
+                                    }
+                                ],
+                                [
+                                    {
                                         "translate": "magic.cooldown",
                                         "color": "gray",
                                         "italic": false
                                     },
                                     {
-                                        "text": "28.00 sec.",
+                                        "text": "45.00 sec.",
                                         "color": "#bce2e8"
                                     }
                                 ],
@@ -78,7 +89,7 @@
                                     "can_always_eat": true
                                 },
                                 "minecraft:use_cooldown": {
-                                    "seconds": 28.0,
+                                    "seconds": 45.0,
                                     "cooldown_group": "absorption"
                                 },
                                 "minecraft:consumable": {

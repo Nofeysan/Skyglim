@@ -44,7 +44,7 @@
                                         "italic": false
                                     },
                                     {
-                                        "text": "緩衝体力 +7%",
+                                        "text": "緩衝体力 +16%",
                                         "color": "#e9b530"
                                     }
                                 ],
@@ -55,7 +55,7 @@
                                         "italic": false
                                     },
                                     {
-                                        "text": "28.00 sec.",
+                                        "text": "40.00 sec.",
                                         "color": "#bce2e8"
                                     }
                                 ],
@@ -78,7 +78,7 @@
                                     "can_always_eat": true
                                 },
                                 "minecraft:use_cooldown": {
-                                    "seconds": 28.0,
+                                    "seconds": 40.0,
                                     "cooldown_group": "absorption"
                                 },
                                 "minecraft:consumable": {

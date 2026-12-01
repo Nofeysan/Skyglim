@@ -48,4 +48,5 @@
             scoreboard players operation @s CurrentMP += $mp_regen _
 
     # potion
-        execute if data entity @s active_effects[{id: "minecraft:regeneration"}] run function damageapi:status/player/search/regen_potion
+        execute if data entity @s active_effects[{id: "minecraft:regeneration"}] run function damageapi:status/player/search/regen_health
+        execute if data entity @s active_effects[{id: "minecraft:unluck"}] run function damageapi:status/player/search/regen_mp

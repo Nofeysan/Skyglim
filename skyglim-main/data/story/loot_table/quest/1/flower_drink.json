@@ -54,6 +54,17 @@
                                         "italic": false
                                     },
                                     {
+                                        "text": "緩衝体力 +5%",
+                                        "color": "#e9b530"
+                                    }
+                                ],
+                                [
+                                    {
+                                        "translate": "common.effect.2",
+                                        "color": "gray",
+                                        "italic": false
+                                    },
+                                    {
                                         "text": "自然治癒力 +1",
                                         "color": "#e094d7"
                                     }
@@ -65,7 +76,7 @@
                                         "italic": false
                                     },
                                     {
-                                        "text": "45.00 sec.",
+                                        "text": "30.00 sec.",
                                         "color": "#bce2e8"
                                     }
                                 ],
@@ -87,9 +98,9 @@
                                             "type": "minecraft:apply_effects",
                                             "effects": [
                                                 {
-                                                    "id": "minecraft:regeneration",
-                                                    "amplifier": 0,
-                                                    "duration": 400,
+                                                    "id": "minecraft:luck",
+                                                    "amplifier": 104,
+                                                    "duration": 2,
                                                     "show_icon": true,
                                                     "show_particles": false
                                                 }
@@ -102,8 +113,8 @@
                                     "has_consume_particles": false
                                 },
                                 "minecraft:use_cooldown": {
-                                    "seconds": 45,
-                                    "cooldown_group": "potion.quest.1"
+                                    "seconds": 30,
+                                    "cooldown_group": "minecraft:absorption"
                                 },
                                 "minecraft:max_stack_size": 3,
                                 "minecraft:repair_cost": 320102,

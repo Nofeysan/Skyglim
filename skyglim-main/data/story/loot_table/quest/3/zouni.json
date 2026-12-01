@@ -44,8 +44,19 @@
                                         "italic": false
                                     },
                                     {
-                                        "text": "緩衝体力 +7%",
+                                        "text": "緩衝体力 +8%",
                                         "color": "#e9b530"
+                                    }
+                                ],
+                                [
+                                    {
+                                        "translate": "common.effect.2",
+                                        "color": "gray",
+                                        "italic": false
+                                    },
+                                    {
+                                        "text": "魔力回復量 +1",
+                                        "color": "#9279d3"
                                     }
                                 ],
                                 [
@@ -55,7 +66,7 @@
                                         "italic": false
                                     },
                                     {
-                                        "text": "28.00 sec.",
+                                        "text": "35.00 sec.",
                                         "color": "#bce2e8"
                                     }
                                 ],
@@ -78,8 +89,8 @@
                                     "can_always_eat": true
                                 },
                                 "minecraft:use_cooldown": {
-                                    "seconds": 28.0,
-                                    "cooldown_group": "absorption"
+                                    "seconds": 35.0,
+                                    "cooldown_group": "minecraft:absorption"
                                 },
                                 "minecraft:consumable": {
                                     "on_consume_effects": [
@@ -91,6 +102,13 @@
                                                     "amplifier": 100,
                                                     "duration": 2,
                                                     "show_icon": false,
+                                                    "show_particles": false
+                                                },
+                                                {
+                                                    "id": "minecraft:unluck",
+                                                    "amplifier": 0,
+                                                    "duration": 400,
+                                                    "show_icon": true,
                                                     "show_particles": false
                                                 }
                                             ]

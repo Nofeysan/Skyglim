@@ -24,7 +24,7 @@ execute if predicate shop:potion/use_maiotome run function shop:act/potion/use_m
 execute if predicate shop:potion/use_prelude run function shop:act/potion/use_prelude
 
 # craft
-    execute if score _ _ matches 100 run function crafting:craft/act/item/zouni
+    execute if score _ _ matches 100 run function story:.quest/item/id/zouni
 
 # story用
 execute if predicate shop:potion/use_story_star run function story:0-tutorial/use_star
