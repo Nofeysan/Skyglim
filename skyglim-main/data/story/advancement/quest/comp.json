@@ -14,7 +14,7 @@
             "translate": "quest.advancement.complete.lore",
             "color": "#fff6fe"
         },
-        "announce_to_chat": false,
+        "announce_to_chat": true,
         "show_toast": true,
         "frame": "challenge",
         "hidden": false

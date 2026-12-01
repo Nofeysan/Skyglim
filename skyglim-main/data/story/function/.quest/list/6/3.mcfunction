@@ -11,8 +11,8 @@
     #schedule function story:.quest/list/1/2 80t
 
 # tellraw
-    tellraw @a [{text: ''}, {translate: "quest.1.villager.name", color: '#bce2e8'}, {translate: "quest.1.conv.3"}]
+    tellraw @a [{text: ''}, {translate: "story.vanitas", color: '#bce2e8'}, {translate: "quest.6.conv.3"}]
 
 # adv
-    advancement grant @a only story:quest/1
-    scoreboard players set $quest.1 quest.check -1
+    advancement grant @a only story:quest/6
+    scoreboard players set $quest.6 quest.check -1

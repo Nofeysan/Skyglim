@@ -110,6 +110,10 @@
                                 },
                                 "minecraft:repair_cost": 320402
                             }
+                        },
+                        {
+                            "function": "minecraft:set_count",
+                            "count": 2
                         }
                     ]
                 }

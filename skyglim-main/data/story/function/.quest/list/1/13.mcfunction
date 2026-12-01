@@ -17,12 +17,14 @@
     scoreboard players add $all quest.all 1
 
 # reword
+    scoreboard players add @a CurrentXp 300
     execute at @a run function item:currency/summon {pos: "~ ~ ~", l: 0, lb: 2, el: 0, elb: 0}
     loot give @p loot story:quest/1/book
     loot give @a loot story:quest/1/flower_drink
 
 # 報酬説明
     tellraw @a {translate: 'quest.reword.head', color: '#e5a8e5'}
+    tellraw @a [{text: '\uf106\ue010 ', color: '#e5a8e5'}, {translate: 'quest.reword.exp', color: '#beff77'}, {text: ' +300', color: '#ffd23c'}]
     tellraw @a [{text: '\uf106\ue010 ', color: '#e5a8e5'}, {translate: 'item.currency.lb.name', color: '#fff6fe'}, {text: ' x2', color: '#ffd23c'}]
     tellraw @a [{text: '\uf106\ue010 ', color: '#e5a8e5'}, {translate: 'quest.1.book.name', color: '#fff6fe'}, {text: ' x1', color: '#ffd23c'}]
     tellraw @a [{text: '\uf106\ue010 ', color: '#e5a8e5'}, {translate: 'quest.1.item.potion.name', color: '#fff6fe'}, {text: ' x1', color: '#ffd23c'}]

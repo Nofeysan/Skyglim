@@ -22,3 +22,12 @@
 
     # 生命の加護 (-7%)
         execute if score $shard_id_calc _ matches 1203009 run scoreboard players remove _ _ 7
+
+    # 紅玉の矢 (+100%)
+        execute if score $shard_id_calc _ matches 320604 run scoreboard players add _ _ 100
+
+    # 蒼玉の矢 (-25%)
+        execute if score $shard_id_calc _ matches 320605 run scoreboard players remove _ _ 25
+
+    # 翠玉の矢 (+200%)
+        execute if score $shard_id_calc _ matches 320607 run scoreboard players add _ _ 200

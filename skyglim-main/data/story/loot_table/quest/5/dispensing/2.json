@@ -14,7 +14,7 @@
                             "name": [
                                 {
                                     "translate": "quest.5.item.dispensing.2.name",
-                                    "color": "#4cb5ae",
+                                    "color": "#e5a8e5",
                                     "italic": false,
                                     "bold": false
                                 }
@@ -26,7 +26,7 @@
                                 [
                                     {
                                         "translate": "quest.5.item.dispensing.2.lore.3",
-                                        "color": "#ffffff",
+                                        "color": "#e9b530",
                                         "italic": false
                                     }
                                 ],
@@ -70,7 +70,7 @@
                             "function": "minecraft:set_components",
                             "components": {
                                 "minecraft:enchantment_glint_override": true,
-                                "minecraft:item_model": "minecraft:sculk_shrieker",
+                                "minecraft:item_model": "minecraft:blaze_powder",
                                 "minecraft:attribute_modifiers": [
                                     {
                                         "id": "item.anarise",

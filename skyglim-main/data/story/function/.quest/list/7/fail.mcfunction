@@ -5,7 +5,7 @@
 # 
 
 # tellraw
-    tellraw @s [{text: ''}, {translate: "quest.1.villager.name", color: '#bce2e8'}, {translate: "quest.1.conv.fail"}]
+    tellraw @s [{text: ''}, {translate: "story.avelian", color: '#b54064'}, {translate: "quest.7.conv.fail"}]
 
 # playsound
     playsound minecraft:block.dispenser.dispense voice @s ~ ~ ~ 1.6 2

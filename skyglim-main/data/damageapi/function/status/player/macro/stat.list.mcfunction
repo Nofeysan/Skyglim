@@ -293,7 +293,7 @@ minecraft:lore=[\
             color: "gray"\
         },\
         {\
-            text: "+$(attack)%",\
+            text: "$(pm_attack)$(attack)%",\
             color: "#ffffff"\
         }\
     ],\

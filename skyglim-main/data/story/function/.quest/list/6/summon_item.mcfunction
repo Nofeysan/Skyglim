@@ -5,7 +5,7 @@
 # 
 
 # loot
-loot spawn ~ ~2.5 ~ loot story:quest/1/flower
+$loot spawn ~ ~2.5 ~ loot story:quest/6/$(i)
 execute positioned ~ ~2.5 ~ run data modify entity @n[type=minecraft:item] PickupDelay set value 20
 execute positioned ~ ~2.5 ~ run data modify entity @n[type=minecraft:item] Glowing set value true
 execute positioned ~ ~2.5 ~ run data modify entity @n[type=minecraft:item] NoGravity set value true

@@ -4,9 +4,8 @@
 # 
 # 
 
-# 魚のチャーム
-execute if score $shard_id _ matches 320404 run scoreboard players add attack Temp 8
-execute if score $shard_id _ matches 320404 run scoreboard players add magic Temp 15
+# quest
+execute if score $shard_id _ matches 320100..320999 run function damageapi:status/player/search/shard/quest/root
 
 execute if score $shard_id _ matches 1106011..1114110 run function damageapi:status/player/search/shard/1/1106011-
 execute if score $shard_id _ matches 1115211..1203010 run function damageapi:status/player/search/shard/1/1115211-

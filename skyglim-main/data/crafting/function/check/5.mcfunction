@@ -60,5 +60,27 @@ execute if data block ~ ~ ~ {Items: \
     ]\
 } run return run function crafting:craft/ingredient/5/zouni
 
+# フグ盛り
+execute if data block ~ ~ ~ {Items: \
+    [\
+        {Slot: 1b, components: {"minecraft:repair_cost": 70200}, count: 1},\
+        {Slot: 3b, components: {"minecraft:repair_cost": 70120}, count: 1},\
+        {Slot: 4b, components: {"minecraft:repair_cost": 70121}, count: 1},\
+        {Slot: 5b, components: {"minecraft:repair_cost": 70122}, count: 1},\
+        {Slot: 7b, components: {"minecraft:repair_cost": 70002}, count: 1}\
+    ]\
+} run return run function crafting:craft/ingredient/5/fugu
+
+# 精密機構
+execute if data block ~ ~ ~ {Items: \
+    [\
+        {Slot: 1b, components: {"minecraft:repair_cost": 70204}, count: 1},\
+        {Slot: 3b, components: {"minecraft:repair_cost": 70203}, count: 1},\
+        {Slot: 4b, components: {"minecraft:repair_cost": 70201}, count: 1},\
+        {Slot: 5b, components: {"minecraft:repair_cost": 70203}, count: 1},\
+        {Slot: 7b, components: {"minecraft:repair_cost": 70202}, count: 1}\
+    ]\
+} run return run function crafting:craft/ingredient/5/parts
+
 # どれにも一致しないなら失敗処理
 function crafting:fail
