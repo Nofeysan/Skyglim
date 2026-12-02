@@ -1,76 +1,10 @@
-#> entity:spawner/stage/5/1
+#> entity:spawner/stage/1/11
 # 
-# {"xyz": "~ ~ ~"} で場所を指定する
-# equipment: head, chest, legs, feet, mainhand, offhand, saddle, (body)
+# input: 
+#   xyz: position
 # 
 
-summon minecraft:spawner_minecart ~ ~ ~ \
-{\
-    Delay: 0,\
-    \
-    MinSpawnDelay: 250,\
-    MaxSpawnDelay: 500,\
-    SpawnCount: 4,\
-    SpawnRange: 4,\
-    \
-    MaxNearbyEntities: 4,\
-    RequiredPlayerRange: 20,\
-    \
-    SpawnPotentials: [\
-        {\
-            data: {\
-                entity: {\
-                    id: "minecraft:villager", Health: -1, DeathTime: 20,\
-                    attributes: [{id: "minecraft:scale", base: 0}],\
-                    Passengers: [\
-                        {\
-                            id: "minecraft:skeleton",\
-                            attributes: [\
-                                {id: "minecraft:armor", base: -1024},\
-                                {id: "minecraft:max_health", base: 1024},\
-                                {id: "minecraft:max_absorption", base: 1024},\
-                                {id: "minecraft:knockback_resistance", base: 1024},\
-                                \
-                                {id:"minecraft:movement_speed", base: 0.23}\
-                            ],\
-                            Health: 1024,\
-                            AbsorptionAmount: 1024,\
-                            equipment: {\
-                                head: {id: "minecraft:red_wool", components: {"minecraft:unbreakable": {}, "minecraft:enchantment_glint_override": true}},\
-                                chest: {id: "minecraft:leather_chestplate", components: {"minecraft:unbreakable": {}, "minecraft:dyed_color": 13387334, "minecraft:enchantment_glint_override": true}},\
-                                legs: {id: "minecraft:leather_leggings", components: {"minecraft:unbreakable": {}, "minecraft:dyed_color": 13387334, "minecraft:enchantment_glint_override": true}},\
-                                feet: {id: "minecraft:leather_boots", components: {"minecraft:unbreakable": {}, "minecraft:dyed_color": 13387334, "minecraft:enchantment_glint_override": true}},\
-                                mainhand: {id: "minecraft:stick", components: {"minecraft:enchantment_glint_override": true}},\
-                            },\
-                            drop_chances: {\
-                                head: 0.0f, chest: 0.0f, legs: 0.0f, feet: 0.0f, mainhand: 0.0f, offhand: 0.0f\
-                            },\
-                            CustomName: {translate: "entity.stage.5.1.name", color: "#ffffff", italic: false},\
-                            data: {\
-                                "status": {\
-                                    "max_hp": 22000,\
-                                    "current_hp": 22000,\
-                                    \
-                                    "dmg": 17,\
-                                    "str": 45,\
-                                    "def": 11,\
-                                    \
-                                    "xp": 47,\
-                                    \
-                                    "lore": "entity.stage.5.1.lore",\
-                                    \
-                                    "loot": "5/5-1"\
-                                }\
-                            },\
-                            active_effects: [\
-                                {id: "minecraft:hero_of_the_village", duration: 2, amplifier: 1, show_icon: false, show_particles: false}\
-                            ],\
-                            Team: "enemy"\
-                        }\
-                    ]\
-                }\
-            },\
-            weight: 1\
-        }\
-    ], Tags: ["Spawner"], Invulnerable: true, NoGravity: true\
-}
+$execute if score _ difficulty matches 1 positioned $(xyz) run function entity:spawner/stage/5/11s {hp: 19000, dmg: 15, str: 40, def: 9}
+$execute if score _ difficulty matches 2 positioned $(xyz) run function entity:spawner/stage/5/11s {hp: 22000, dmg: 17, str: 45, def: 11}
+$execute if score _ difficulty matches 3 positioned $(xyz) run function entity:spawner/stage/5/11s {hp: 22800, dmg: 19, str: 46, def: 12}
+$execute if score _ difficulty matches 4 positioned $(xyz) run function entity:spawner/stage/5/11s {hp: 23700, dmg: 20, str: 50, def: 13}

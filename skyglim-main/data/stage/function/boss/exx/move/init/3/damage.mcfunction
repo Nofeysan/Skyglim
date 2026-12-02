@@ -5,7 +5,10 @@
 # 
 
 # effect
-effect give @s minecraft:wind_charged 1 90
+execute if score _ difficulty matches 1 run effect give @s minecraft:wind_charged 1 40
+execute if score _ difficulty matches 2 run effect give @s minecraft:wind_charged 1 90
+execute if score _ difficulty matches 3 run effect give @s minecraft:wind_charged 1 99
+execute if score _ difficulty matches 4 run effect give @s minecraft:wind_charged 1 100
 effect give @s minecraft:slowness 2 99
 
 # perform

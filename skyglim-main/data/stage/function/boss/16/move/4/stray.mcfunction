@@ -4,7 +4,7 @@
 # 
 # 
 
-summon minecraft:stray ~ ~ ~ \
+$summon minecraft:stray ~ ~ ~ \
                         {\
                             attributes: [\
                                 {id: "minecraft:armor", base: -1024},\
@@ -29,12 +29,12 @@ summon minecraft:stray ~ ~ ~ \
                             CustomName: {translate: "entity.stage.16.boss.friend.name", color: "#ffffff", italic: false},\
                             data: {\
                                 "status": {\
-                                    "max_hp": 57300,\
-                                    "current_hp": 57300,\
+                                    "max_hp": $(hp),\
+                                    "current_hp": $(hp),\
                                     \
-                                    "dmg": 66,\
-                                    "str": 49,\
-                                    "def": 42,\
+                                    "dmg": $(dmg),\
+                                    "str": $(str),\
+                                    "def": $(def),\
                                     \
                                     "xp": 172,\
                                     \

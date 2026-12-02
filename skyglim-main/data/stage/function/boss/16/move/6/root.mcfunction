@@ -5,8 +5,15 @@
 # 
 
 # item summon & modify
-    execute if score s16 BossMoves matches 200 if score $s16.boss.half _ matches 0 run function stage:boss/16/move/6/summon
-    execute if score s16 BossMoves matches 200 if score $s16.boss.half _ matches 1 run function stage:boss/16/move/6/summon-half
+    execute if score s16 BossMoves matches 200 if score _ difficulty matches 1 if score $s16.boss.half _ matches 0 run function stage:boss/16/move/6/summon {i: 45}
+    execute if score s16 BossMoves matches 200 if score _ difficulty matches 2 if score $s16.boss.half _ matches 0 run function stage:boss/16/move/6/summon {i: 75}
+    execute if score s16 BossMoves matches 200 if score _ difficulty matches 3 if score $s16.boss.half _ matches 0 run function stage:boss/16/move/6/summon {i: 85}
+    execute if score s16 BossMoves matches 200 if score _ difficulty matches 4 if score $s16.boss.half _ matches 0 run function stage:boss/16/move/6/summon {i: 95}
+
+    execute if score s16 BossMoves matches 200 if score _ difficulty matches 1 if score $s16.boss.half _ matches 1 run function stage:boss/16/move/6/summon {i: 75}
+    execute if score s16 BossMoves matches 200 if score _ difficulty matches 2 if score $s16.boss.half _ matches 1 run function stage:boss/16/move/6/summon {i: 100}
+    execute if score s16 BossMoves matches 200 if score _ difficulty matches 3 if score $s16.boss.half _ matches 1 run function stage:boss/16/move/6/summon {i: 110}
+    execute if score s16 BossMoves matches 200 if score _ difficulty matches 4 if score $s16.boss.half _ matches 1 run function stage:boss/16/move/6/summon {i: 125}
 
     execute if score s16 BossMoves matches 200..400 run execute as @e[type=minecraft:item, distance=..80, tag=gimmick.item.s16] run data modify entity @s Motion set value [0.0d, -0.165d, 0.0d]
 

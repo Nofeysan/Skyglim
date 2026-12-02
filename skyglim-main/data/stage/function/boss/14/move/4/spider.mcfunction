@@ -4,7 +4,7 @@
 # 
 # 
 
-summon minecraft:bogged ~ ~ ~ \
+$summon minecraft:bogged ~ ~ ~ \
                         {\
                             attributes: [\
                                 {id: "minecraft:armor", base: -1024},\
@@ -27,12 +27,12 @@ summon minecraft:bogged ~ ~ ~ \
                             CustomName: {translate: "entity.stage.14.boss.friend.name", color: "#ffffff", italic: false},\
                             data: {\
                                 "status": {\
-                                    "max_hp": 45000,\
-                                    "current_hp": 45000,\
+                                    "max_hp": $(hp),\
+                                    "current_hp": $(hp),\
                                     \
-                                    "dmg": 55,\
-                                    "str": 35,\
-                                    "def": 33,\
+                                    "dmg": $(dmg),\
+                                    "str": $(str),\
+                                    "def": $(def),\
                                     \
                                     "xp": 160,\
                                     \

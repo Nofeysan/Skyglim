@@ -13,5 +13,5 @@ execute store result bossbar minecraft:stage1.boss value run data get storage bo
 
 # 行動
 scoreboard players add s1 BossMoves 1
-execute if score s1 BossMoves matches 200 at @n[predicate=entity:entity_enemy, tag=boss, tag=s1] run function stage:boss/1/move/root
-execute if score s1 BossMoves matches 200.. if score s1-type BossMoves matches 5 at @n[predicate=entity:entity_enemy, tag=boss, tag=s1] run function stage:boss/1/move/5/root
+execute if score s1 BossMoves matches 200 as @n[predicate=entity:entity_enemy, tag=boss, tag=s1] at @s run function stage:boss/1/move/root
+execute if score s1 BossMoves matches 200.. if score s1-type BossMoves matches 5 as @n[predicate=entity:entity_enemy, tag=boss, tag=s1] at @s run function stage:boss/1/move/5/root

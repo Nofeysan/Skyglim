@@ -9,12 +9,16 @@
     playsound minecraft:block.wool.break voice @a ~ ~ ~ 1.2 0.8
 
 # effect
-    execute if score $ex3.boss.half _ matches 0 run effect give @a[distance=..1.5] minecraft:wind_charged 1 15
-    execute if score $ex3.boss.half _ matches 1 run effect give @a[distance=..1.5] minecraft:wind_charged 1 15
+    execute if score $ex3.boss.half _ matches 0 if score _ difficulty matches 1 run effect give @a[distance=..1.5] minecraft:wind_charged 1 7
+    execute if score $ex3.boss.half _ matches 0 if score _ difficulty matches 2 run effect give @a[distance=..1.5] minecraft:wind_charged 1 15
+    execute if score $ex3.boss.half _ matches 0 if score _ difficulty matches 3 run effect give @a[distance=..1.5] minecraft:wind_charged 1 20
+    execute if score $ex3.boss.half _ matches 0 if score _ difficulty matches 4 run effect give @a[distance=..1.5] minecraft:wind_charged 1 25
 
 # AoE
-    execute if score $ex3.boss.half _ matches 0 run function entity:aec_manager/summon/.cyl {r: 6, t: 60, dmg: 90, str: 73, id: 233}
-    execute if score $ex3.boss.half _ matches 1 run function entity:aec_manager/summon/.cyl {r: 8, t: 60, dmg: 90, str: 73, id: 233}
+    execute if score _ difficulty matches 1 run function entity:aec_manager/summon/.cyl {r: 6, t: 60, dmg: 78, str: 64, id: 233}
+    execute if score _ difficulty matches 2 run function entity:aec_manager/summon/.cyl {r: 6, t: 60, dmg: 81, str: 67, id: 233}
+    execute if score _ difficulty matches 3 run function entity:aec_manager/summon/.cyl {r: 6, t: 60, dmg: 83, str: 69, id: 233}
+    execute if score _ difficulty matches 4 run function entity:aec_manager/summon/.cyl {r: 6, t: 60, dmg: 84, str: 71, id: 233}
 
 # kill
     kill @s

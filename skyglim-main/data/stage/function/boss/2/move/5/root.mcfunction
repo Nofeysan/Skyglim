@@ -5,7 +5,9 @@
 # 
 
 # 200: 召喚
-execute if score s2 BossMoves matches 200 run function stage:boss/2/move/5/summon
+execute if score s2 BossMoves matches 200 if score _ difficulty matches 1 run function stage:boss/2/move/5/summon {i: 50}
+execute if score s2 BossMoves matches 200 if score _ difficulty matches 2..3 run function stage:boss/2/move/5/summon {i: 80}
+execute if score s2 BossMoves matches 200 if score _ difficulty matches 4 run function stage:boss/2/move/5/summon {i: 90}
 execute if score s2 BossMoves matches 204 run kill @e[type=minecraft:spawner_minecart, tag=gimmick.spawn]
 
 # 220, 240, 260: countdown

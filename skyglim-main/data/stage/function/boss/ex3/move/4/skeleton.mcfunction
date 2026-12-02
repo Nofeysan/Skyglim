@@ -4,7 +4,7 @@
 # 
 # 
 
-summon minecraft:wither_skeleton ~ ~ ~ \
+$summon minecraft:wither_skeleton ~ ~ ~ \
                         {\
                             attributes: [\
                                 {id: "minecraft:armor", base: -1024},\
@@ -26,12 +26,12 @@ summon minecraft:wither_skeleton ~ ~ ~ \
                             CustomName: {translate: "entity.stage.ex3.boss.friend.name", color: "#ffffff", italic: false},\
                             data: {\
                                 "status": {\
-                                    "max_hp": 82000,\
-                                    "current_hp": 82000,\
+                                    "max_hp": $(hp),\
+                                    "current_hp": $(hp),\
                                     \
-                                    "dmg": 81,\
-                                    "str": 67,\
-                                    "def": 56,\
+                                    "dmg": $(dmg),\
+                                    "str": $(str),\
+                                    "def": $(def),\
                                     \
                                     "xp": 210,\
                                     \

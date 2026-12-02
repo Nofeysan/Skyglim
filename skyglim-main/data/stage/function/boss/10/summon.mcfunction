@@ -10,7 +10,10 @@ setblock ~ ~ ~ minecraft:birch_planks
 setblock ~ ~1 ~ minecraft:barrier
 
 # summon
-execute positioned ~ ~3 ~ run function stage:boss/10/boss
+execute if score _ difficulty matches 1 positioned ~ ~2 ~ run function stage:boss/10/boss {hp: 825000, dmg: 34, str: 29, def: 67}
+execute if score _ difficulty matches 2 positioned ~ ~2 ~ run function stage:boss/10/boss {hp: 870000, dmg: 37, str: 31, def: 70}
+execute if score _ difficulty matches 3 positioned ~ ~2 ~ run function stage:boss/10/boss {hp: 925000, dmg: 39, str: 32, def: 72}
+execute if score _ difficulty matches 4 positioned ~ ~2 ~ run function stage:boss/10/boss {hp: 986000, dmg: 40, str: 34, def: 73}
 scoreboard players set s10 BossMoves 120
 scoreboard players set $s10.boss.half _ 0
 scoreboard players set $s10.boss.half.moved _ 0

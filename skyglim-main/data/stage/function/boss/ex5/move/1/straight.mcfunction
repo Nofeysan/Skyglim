@@ -8,7 +8,10 @@
 scoreboard players remove $count _ 1
 
 # damage
-execute if entity @a[distance=..2.5, tag=!ex5.damaged] run effect give @a[distance=..2.5, tag=!ex5.damaged] minecraft:wind_charged 1 40
+execute if entity @a[distance=..2.5, tag=!ex5.damaged] if score _ difficulty matches 1 run effect give @a[distance=..2.5, tag=!ex5.damaged] minecraft:wind_charged 1 15
+execute if entity @a[distance=..2.5, tag=!ex5.damaged] if score _ difficulty matches 2 run effect give @a[distance=..2.5, tag=!ex5.damaged] minecraft:wind_charged 1 40
+execute if entity @a[distance=..2.5, tag=!ex5.damaged] if score _ difficulty matches 3 run effect give @a[distance=..2.5, tag=!ex5.damaged] minecraft:wind_charged 1 65
+execute if entity @a[distance=..2.5, tag=!ex5.damaged] if score _ difficulty matches 4 run effect give @a[distance=..2.5, tag=!ex5.damaged] minecraft:wind_charged 1 99
 execute if entity @a[distance=..2.5, tag=!ex5.damaged] run item modify entity @a[distance=..2.5, tag=!ex5.damaged] weapon.offhand {function: "minecraft:set_count", count: -8, add: true}
 execute if entity @a[distance=..2.5, tag=!ex5.damaged] run tag @a[distance=..2.5, tag=!ex5.damaged] add ex5.damaged
 

@@ -4,7 +4,7 @@
 # 
 # 
 
-summon minecraft:slime ~ ~ ~ \
+$summon minecraft:slime ~ ~ ~ \
                         {\
                             attributes: [\
                                 {id: "minecraft:armor", base: -1024},\
@@ -29,12 +29,12 @@ summon minecraft:slime ~ ~ ~ \
                             CustomName: {translate: "entity.stage.6.4.name", color: "#ffffff", italic: false},\
                             data: {\
                                 "status": {\
-                                    "max_hp": 16200,\
-                                    "current_hp": 16200,\
+                                    "max_hp": $(hp),\
+                                    "current_hp": $(hp),\
                                     \
-                                    "dmg": 25,\
-                                    "str": 20,\
-                                    "def": 15,\
+                                    "dmg": $(dmg),\
+                                    "str": $(str),\
+                                    "def": $(def),\
                                     \
                                     "xp": 55,\
                                     \

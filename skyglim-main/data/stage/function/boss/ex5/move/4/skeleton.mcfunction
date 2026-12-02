@@ -4,7 +4,7 @@
 # 
 # 
 
-summon minecraft:stray ~ ~ ~ \
+$summon minecraft:stray ~ ~ ~ \
                         {\
                             attributes: [\
                                 {id: "minecraft:armor", base: -1024},\
@@ -29,12 +29,12 @@ summon minecraft:stray ~ ~ ~ \
                             CustomName: {translate: "entity.stage.ex5.1.name", color: "#ffffff", italic: false},\
                             data: {\
                                 "status": {\
-                                    "max_hp": 7600,\
-                                    "current_hp": 7600,\
+                                    "max_hp": $(hp),\
+                                    "current_hp": $(hp),\
                                     \
-                                    "dmg": 86,\
-                                    "str": 81,\
-                                    "def": 2048,\
+                                    "dmg": $(dmg),\
+                                    "str": $(str),\
+                                    "def": $(def),\
                                     \
                                     "xp": 243,\
                                     \

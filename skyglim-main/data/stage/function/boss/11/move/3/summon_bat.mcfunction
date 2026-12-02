@@ -61,7 +61,7 @@ summon minecraft:bat ~ ~ ~ \
                                     SpawnRange: 10,\
                                     \
                                     MaxNearbyEntities: 20,\
-                                    RequiredPlayerRange: 12, \
+                                    RequiredPlayerRange: 100, \
                                     SpawnPotentials: [\
                                         {\
                                             data: { entity: {\

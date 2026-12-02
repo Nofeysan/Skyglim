@@ -1,6 +1,6 @@
 #> stage:boss/1/move/4/root
 # 
-# 移動速度上昇
+# tp
 # 
 # 
 

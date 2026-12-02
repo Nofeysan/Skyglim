@@ -9,4 +9,4 @@
 # ブロック設置
 $setblock $(xyz) minecraft:$(block)
 
-$execute positioned $(xyz) run function entity:spawner/$(id) {block: "$(block)"}
+$function entity:spawner/$(id) {xyz: '$(xyz)'}

@@ -12,7 +12,8 @@ execute if score s6 BossMoves matches 220 run playsound minecraft:block.note_blo
 execute if score s6 BossMoves matches 240 run playsound minecraft:block.note_block.chime voice @a ~ ~ ~ 1.5 2.0
 
 # tp (7s)
-execute if score s6 BossMoves matches 260..400 positioned 10012 42 -178 as @a[distance=..14, gamemode=adventure] at @s facing 10012 42 -178 rotated ~ 0 run tp ^ ^ ^-0.25
+execute if score _ difficulty matches 1 if score s6 BossMoves matches 260..400 positioned 10012 42 -178 as @a[distance=..14, gamemode=adventure] at @s facing 10012 42 -178 rotated ~ 0 run tp ^ ^ ^-0.19
+execute if score _ difficulty matches 2..4 if score s6 BossMoves matches 260..400 positioned 10012 42 -178 as @a[distance=..14, gamemode=adventure] at @s facing 10012 42 -178 rotated ~ 0 run tp ^ ^ ^-0.25
 
 # sound, particke
 scoreboard players operation _ _ = s6 BossMoves

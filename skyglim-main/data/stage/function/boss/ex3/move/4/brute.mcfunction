@@ -4,7 +4,7 @@
 # 
 # 
 
-summon minecraft:piglin_brute ~ ~ ~ \
+$summon minecraft:piglin_brute ~ ~ ~ \
                         {\
                             attributes: [\
                                 {id: "minecraft:armor", base: -1024},\
@@ -26,12 +26,12 @@ summon minecraft:piglin_brute ~ ~ ~ \
                             CustomName: {translate: "entity.stage.ex3.boss.friend.name", color: "#ffffff", italic: false},\
                             data: {\
                                 "status": {\
-                                    "max_hp": 80000,\
-                                    "current_hp": 80000,\
+                                    "max_hp": $(hp),\
+                                    "current_hp": $(hp),\
                                     \
-                                    "dmg": 80,\
-                                    "str": 69,\
-                                    "def": 55,\
+                                    "dmg": $(dmg),\
+                                    "str": $(str),\
+                                    "def": $(def),\
                                     \
                                     "xp": 211,\
                                     \

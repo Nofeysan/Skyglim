@@ -4,7 +4,7 @@
 # 
 # 
 
-summon minecraft:drowned ~ ~ ~ \
+$summon minecraft:drowned ~ ~ ~ \
                         {\
                             attributes: [\
                                 {id: "minecraft:armor", base: -1024},\
@@ -29,12 +29,12 @@ summon minecraft:drowned ~ ~ ~ \
                             CustomName: {translate: "entity.stage.15.boss.friend.name", color: "#ffffff", italic: false},\
                             data: {\
                                 "status": {\
-                                    "max_hp": 55800,\
-                                    "current_hp": 55800,\
+                                    "max_hp": $(hp),\
+                                    "current_hp": $(hp),\
                                     \
-                                    "dmg": 67,\
-                                    "str": 55,\
-                                    "def": 43,\
+                                    "dmg": $(dmg),\
+                                    "str": $(str),\
+                                    "def": $(def),\
                                     \
                                     "xp": 165,\
                                     \

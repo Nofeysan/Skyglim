@@ -9,7 +9,10 @@ fill ~ ~ ~ ~ ~2 ~ minecraft:air
 setblock ~ ~ ~ minecraft:waxed_oxidized_copper_grate[waterlogged=true]
 
 # summon
-execute positioned ~ ~3 ~ run function stage:boss/13/boss
+execute if score _ difficulty matches 1 positioned ~ ~2 ~ run function stage:boss/13/boss {hp: 1060000, dmg: 49, str: 35, def: 75}
+execute if score _ difficulty matches 2 positioned ~ ~2 ~ run function stage:boss/13/boss {hp: 1150000, dmg: 52, str: 38, def: 80}
+execute if score _ difficulty matches 3 positioned ~ ~2 ~ run function stage:boss/13/boss {hp: 1220000, dmg: 53, str: 39, def: 82}
+execute if score _ difficulty matches 4 positioned ~ ~2 ~ run function stage:boss/13/boss {hp: 1290000, dmg: 55, str: 40, def: 83}
 scoreboard players set s13 BossMoves 120
 scoreboard players set $s13.boss.half _ 0
 scoreboard players set $s13.boss.half.moved _ 0

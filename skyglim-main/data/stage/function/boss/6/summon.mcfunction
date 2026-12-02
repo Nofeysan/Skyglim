@@ -10,7 +10,10 @@ setblock ~ ~ ~ minecraft:polished_blackstone_bricks
 setblock ~ ~1 ~ minecraft:honeycomb_block
 
 # summon
-execute positioned ~ ~3 ~ run function stage:boss/6/boss
+execute if score _ difficulty matches 1 positioned ~ ~2 ~ run function stage:boss/6/boss {hp: 550000, dmg: 24, str: 29, def: 53}
+execute if score _ difficulty matches 2 positioned ~ ~2 ~ run function stage:boss/6/boss {hp: 582000, dmg: 27, str: 31, def: 56}
+execute if score _ difficulty matches 3 positioned ~ ~2 ~ run function stage:boss/6/boss {hp: 600000, dmg: 29, str: 33, def: 58}
+execute if score _ difficulty matches 4 positioned ~ ~2 ~ run function stage:boss/6/boss {hp: 613000, dmg: 31, str: 34, def: 60}
 scoreboard players set s6 BossMoves 120
 
 # title

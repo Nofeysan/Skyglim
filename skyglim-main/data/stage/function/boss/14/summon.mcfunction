@@ -9,7 +9,10 @@ fill ~ ~ ~ ~ ~2 ~ minecraft:air
 setblock ~ ~ ~ minecraft:deepslate
 
 # summon
-execute positioned ~ ~3 ~ run function stage:boss/14/boss
+execute if score _ difficulty matches 1 positioned ~ ~2 ~ run function stage:boss/14/boss {hp: 1347000, dmg: 55, str: 40, def: 83}
+execute if score _ difficulty matches 2 positioned ~ ~2 ~ run function stage:boss/14/boss {hp: 1580000, dmg: 58, str: 43, def: 86}
+execute if score _ difficulty matches 3 positioned ~ ~2 ~ run function stage:boss/14/boss {hp: 1768000, dmg: 59, str: 45, def: 88}
+execute if score _ difficulty matches 4 positioned ~ ~2 ~ run function stage:boss/14/boss {hp: 1850000, dmg: 60, str: 47, def: 89}
 scoreboard players set s14 BossMoves 120
 scoreboard players set $s14.boss.half _ 0
 scoreboard players set $s14.boss.half.moved _ 0

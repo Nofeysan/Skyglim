@@ -14,6 +14,9 @@
         #execute if entity @s[tag=aec_ci] run function entity:aec_manager/damage/dealt_ci with storage enemy: aec.damage
 
     # percent
-        data modify storage enemy: aec.damage.p set value 50
+        execute if score _ difficulty matches 1 run data modify storage enemy: aec.damage.p set value 25
+        execute if score _ difficulty matches 2 run data modify storage enemy: aec.damage.p set value 50
+        execute if score _ difficulty matches 3 run data modify storage enemy: aec.damage.p set value 80
+        execute if score _ difficulty matches 4 run data modify storage enemy: aec.damage.p set value 100
         execute if entity @s[tag=aec_sq] run function entity:aec_manager/damage/dealt_sq_percent with storage enemy: aec.damage
         execute if entity @s[tag=aec_ci] run function entity:aec_manager/damage/dealt_ci_percent with storage enemy: aec.damage

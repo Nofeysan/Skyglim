@@ -22,8 +22,15 @@
 execute store result score _ _ run random value 0..1
 
 # summon
-execute if score _ _ matches 0 run function stage:boss/ex2/move/4/red
-execute if score _ _ matches 1 run function stage:boss/ex2/move/4/blue
+execute if score _ _ matches 0 if score _ difficulty matches 1 run function stage:boss/ex2/move/4/red {hp: 66000, dmg: 70, str: 60, def: 45}
+execute if score _ _ matches 0 if score _ difficulty matches 2 run function stage:boss/ex2/move/4/red {hp: 72000, dmg: 72, str: 64, def: 50}
+execute if score _ _ matches 0 if score _ difficulty matches 3 run function stage:boss/ex2/move/4/red {hp: 79000, dmg: 73, str: 66, def: 52}
+execute if score _ _ matches 0 if score _ difficulty matches 4 run function stage:boss/ex2/move/4/red {hp: 89000, dmg: 74, str: 68, def: 54}
+
+execute if score _ _ matches 1 if score _ difficulty matches 1 run function stage:boss/ex2/move/4/blue {hp: 66000, dmg: 71, str: 60, def: 45}
+execute if score _ _ matches 1 if score _ difficulty matches 2 run function stage:boss/ex2/move/4/blue {hp: 72000, dmg: 73, str: 64, def: 50}
+execute if score _ _ matches 1 if score _ difficulty matches 3 run function stage:boss/ex2/move/4/blue {hp: 79000, dmg: 75, str: 66, def: 52}
+execute if score _ _ matches 1 if score _ difficulty matches 4 run function stage:boss/ex2/move/4/blue {hp: 89000, dmg: 77, str: 68, def: 54}
 
 # sound
 playsound minecraft:entity.wither.ambient voice @a ~ ~ ~ 0.3 1

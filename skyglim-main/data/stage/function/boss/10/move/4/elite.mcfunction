@@ -4,7 +4,7 @@
 # 
 # 
 
-summon minecraft:magma_cube ~ ~ ~ \
+$summon minecraft:magma_cube ~ ~ ~ \
                         {\
                             attributes: [\
                                 {id: "minecraft:armor", base: -1024},\
@@ -29,12 +29,12 @@ summon minecraft:magma_cube ~ ~ ~ \
                             CustomName: {translate: "entity.stage.10.boss.friend.name", color: "#ffffff", italic: false},\
                             data: {\
                                 "status": {\
-                                    "max_hp": 16000,\
-                                    "current_hp": 16000,\
+                                    "max_hp": $(hp),\
+                                    "current_hp": $(hp),\
                                     \
-                                    "dmg": 32,\
-                                    "str": 29,\
-                                    "def": 17,\
+                                    "dmg": $(dmg),\
+                                    "str": $(str),\
+                                    "def": $(def),\
                                     \
                                     "xp": 73,\
                                     \

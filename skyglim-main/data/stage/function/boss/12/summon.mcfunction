@@ -9,7 +9,10 @@ fill ~ ~ ~ ~ ~2 ~ minecraft:air
 setblock ~ ~1 ~ minecraft:spruce_planks
 
 # summon
-execute positioned ~ ~4 ~ run function stage:boss/12/boss
+execute if score _ difficulty matches 1 positioned ~ ~2 ~ run function stage:boss/12/boss {hp: 975000, dmg: 45, str: 32, def: 75}
+execute if score _ difficulty matches 2 positioned ~ ~2 ~ run function stage:boss/12/boss {hp: 1025000, dmg: 48, str: 35, def: 79}
+execute if score _ difficulty matches 3 positioned ~ ~2 ~ run function stage:boss/12/boss {hp: 1080000, dmg: 49, str: 36, def: 81}
+execute if score _ difficulty matches 4 positioned ~ ~2 ~ run function stage:boss/12/boss {hp: 1160000, dmg: 50, str: 37, def: 82}
 scoreboard players set s12 BossMoves 120
 scoreboard players set $s12.boss.half _ 0
 scoreboard players set $s12.boss.half.moved _ 0

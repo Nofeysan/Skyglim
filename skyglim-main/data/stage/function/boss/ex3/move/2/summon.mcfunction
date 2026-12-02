@@ -4,13 +4,13 @@
 # 
 # 
 
-summon minecraft:spawner_minecart 9957 112 -550 \
+$summon minecraft:spawner_minecart 9957 112 -550 \
 {\
     Delay: 0,\
     \
     MinSpawnDelay: 60,\
     MaxSpawnDelay: 60,\
-    SpawnCount: 120,\
+    SpawnCount: $(i),\
     SpawnRange: 32,\
     \
     MaxNearbyEntities: 800,\

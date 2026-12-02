@@ -22,8 +22,15 @@
 execute store result score _ _ run random value 0..9
 
 # summon
-execute if score _ _ matches 0..7 run function stage:boss/10/move/4/normal
-execute if score _ _ matches 8..9 run function stage:boss/10/move/4/elite
+execute if score _ _ matches 0..7 if score _ difficulty matches 1 run function stage:boss/10/move/4/normal {hp: 37000, dmg: 30, str: 27, def: 15}
+execute if score _ _ matches 0..7 if score _ difficulty matches 2 run function stage:boss/10/move/4/normal {hp: 42000, dmg: 32, str: 29, def: 17}
+execute if score _ _ matches 0..7 if score _ difficulty matches 3 run function stage:boss/10/move/4/normal {hp: 48000, dmg: 33, str: 31, def: 18}
+execute if score _ _ matches 0..7 if score _ difficulty matches 4 run function stage:boss/10/move/4/normal {hp: 55000, dmg: 35, str: 32, def: 20}
+
+execute if score _ _ matches 8..9 if score _ difficulty matches 1 run function stage:boss/10/move/4/elite {hp: 37000, dmg: 30, str: 27, def: 15}
+execute if score _ _ matches 8..9 if score _ difficulty matches 2 run function stage:boss/10/move/4/elite {hp: 42000, dmg: 32, str: 29, def: 17}
+execute if score _ _ matches 8..9 if score _ difficulty matches 3 run function stage:boss/10/move/4/elite {hp: 48000, dmg: 33, str: 31, def: 18}
+execute if score _ _ matches 8..9 if score _ difficulty matches 4 run function stage:boss/10/move/4/elite {hp: 55000, dmg: 35, str: 32, def: 20}
 
 # sound
 playsound minecraft:entity.wither.ambient voice @a ~ ~ ~ 0.3 1

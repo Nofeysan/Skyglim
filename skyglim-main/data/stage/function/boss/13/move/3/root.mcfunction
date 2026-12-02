@@ -10,4 +10,4 @@
     execute if score s13 BossMoves matches 200 run summon minecraft:creeper ~ ~ ~ {Fuse: 40, ignited: true, Invulnerable: true, powered: true}
 
 # reset
-    execute if score s13 BossMoves matches 280.. run scoreboard players set s13 BossMoves 100
+    execute if score s13 BossMoves matches 280.. run scoreboard players set s13 BossMoves 120

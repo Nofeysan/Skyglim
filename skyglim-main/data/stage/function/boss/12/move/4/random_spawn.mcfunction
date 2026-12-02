@@ -22,8 +22,15 @@
 execute store result score _ _ run random value 0..1
 
 # summon
-execute if score _ _ matches 0 run function stage:boss/12/move/4/zombie
-execute if score _ _ matches 1 run function stage:boss/12/move/4/skeleton
+execute if score _ _ matches 0 if score _ difficulty matches 1 run function stage:boss/12/move/4/zombie {hp: 37000, dmg: 47, str: 31, def: 23}
+execute if score _ _ matches 0 if score _ difficulty matches 2 run function stage:boss/12/move/4/zombie {hp: 43000, dmg: 49, str: 34, def: 25}
+execute if score _ _ matches 0 if score _ difficulty matches 3 run function stage:boss/12/move/4/zombie {hp: 53000, dmg: 51, str: 36, def: 26}
+execute if score _ _ matches 0 if score _ difficulty matches 4 run function stage:boss/12/move/4/zombie {hp: 62000, dmg: 52, str: 37, def: 28}
+
+execute if score _ _ matches 1 if score _ difficulty matches 1 run function stage:boss/12/move/4/skeleton {hp: 37000, dmg: 44, str: 31, def: 24}
+execute if score _ _ matches 1 if score _ difficulty matches 2 run function stage:boss/12/move/4/skeleton {hp: 43000, dmg: 46, str: 34, def: 26}
+execute if score _ _ matches 1 if score _ difficulty matches 3 run function stage:boss/12/move/4/skeleton {hp: 53000, dmg: 48, str: 35, def: 27}
+execute if score _ _ matches 1 if score _ difficulty matches 4 run function stage:boss/12/move/4/skeleton {hp: 62000, dmg: 50, str: 37, def: 29}
 
 # sound
 playsound minecraft:entity.wither.ambient voice @a ~ ~ ~ 0.3 1

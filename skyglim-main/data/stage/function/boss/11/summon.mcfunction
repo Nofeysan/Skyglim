@@ -10,7 +10,10 @@ setblock ~ ~ ~ minecraft:glowstone
 setblock ~ ~1 ~ minecraft:yellow_stained_glass
 
 # summon
-execute positioned ~ ~3 ~ run function stage:boss/11/boss
+execute if score _ difficulty matches 1 positioned ~ ~2 ~ run function stage:boss/11/boss {hp: 910000, dmg: 40, str: 34, def: 72}
+execute if score _ difficulty matches 2 positioned ~ ~2 ~ run function stage:boss/11/boss {hp: 974400, dmg: 43, str: 36, def: 76}
+execute if score _ difficulty matches 3 positioned ~ ~2 ~ run function stage:boss/11/boss {hp: 1025000, dmg: 45, str: 37, def: 78}
+execute if score _ difficulty matches 4 positioned ~ ~2 ~ run function stage:boss/11/boss {hp: 1080000, dmg: 46, str: 39, def: 80}
 scoreboard players set s11 BossMoves 120
 scoreboard players set $s11.boss.half _ 0
 scoreboard players set $s11.boss.half.moved _ 0

@@ -32,7 +32,10 @@
     execute if score exx BossMoves matches 260 at @e[type=minecraft:item, tag=gimmick.tnt.exx] run particle minecraft:dust{color: 15357190, scale: 2.4} ~ ~ ~ 0.7 0.7 0.7 0.01 120
     execute if score exx BossMoves matches 260 at @e[type=minecraft:item, tag=gimmick.tnt.exx] run particle minecraft:explosion ~ ~ ~ 0.7 0.7 0.7 0.1 20
 
-    execute if score exx BossMoves matches 260 at @e[type=minecraft:item, tag=gimmick.tnt.exx] run effect give @a[distance=..5] minecraft:wind_charged 1 40
+    execute if score exx BossMoves matches 260 at @e[type=minecraft:item, tag=gimmick.tnt.exx] if score _ difficulty matches 1 run effect give @a[distance=..5] minecraft:wind_charged 1 15
+    execute if score exx BossMoves matches 260 at @e[type=minecraft:item, tag=gimmick.tnt.exx] if score _ difficulty matches 2 run effect give @a[distance=..5] minecraft:wind_charged 1 40
+    execute if score exx BossMoves matches 260 at @e[type=minecraft:item, tag=gimmick.tnt.exx] if score _ difficulty matches 3 run effect give @a[distance=..5] minecraft:wind_charged 1 65
+    execute if score exx BossMoves matches 260 at @e[type=minecraft:item, tag=gimmick.tnt.exx] if score _ difficulty matches 4 run effect give @a[distance=..5] minecraft:wind_charged 1 99
 
 # reset
     execute if score exx BossMoves matches 260.. run kill @e[type=minecraft:item, tag=gimmick.tnt.exx]

@@ -9,7 +9,7 @@
     title @a[distance=..100] title [{text: '\ue010 '}, {score: {name: "_", objective: "_"}, color: '#d94262'}, {text: ' \ue011'}]
 
 # effect
-    execute at @a[distance=..100] positioned ~ 101 ~ run function entity:aec_manager/summon/.cyl {r: 10, t: 40, dmg: 1, str: 1, id: 232}
+    execute at @a[distance=..100] positioned ~ 101 ~ run function entity:aec_manager/summon/.cyl {r: 18, t: 40, dmg: 1, str: 1, id: 232}
 
 # perform
     execute as @a[distance=..100] at @s run playsound minecraft:block.piston.extend voice @s ~ ~ ~ 1 1

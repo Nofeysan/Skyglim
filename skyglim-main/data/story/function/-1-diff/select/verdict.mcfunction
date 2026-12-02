@@ -5,7 +5,7 @@
 # 
 
 # score
-scoreboard players set _ difficulty 1
+scoreboard players set _ difficulty 2
 
 # tell
 tellraw @a [{translate: "difficulty.selected.1"}, {text: "Verdict", color: "dark_aqua"}, {translate: "difficulty.selected.2"}]

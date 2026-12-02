@@ -5,8 +5,14 @@
 # 
 
 # spawner (200, 300, 400 で出る)
-    execute if score s15 BossMoves matches 200 unless score $s15.boss.half _ matches 1 run function stage:boss/15/move/3/summon
-    execute if score s15 BossMoves matches 200 if score $s15.boss.half _ matches 1 run function stage:boss/15/move/3/summon-half
+    execute if score s15 BossMoves matches 200 if score _ difficulty matches 1 unless score $s15.boss.half _ matches 1 run function stage:boss/15/move/3/summon {i: 100}
+    execute if score s15 BossMoves matches 200 if score _ difficulty matches 2 unless score $s15.boss.half _ matches 1 run function stage:boss/15/move/3/summon {i: 160}
+    execute if score s15 BossMoves matches 200 if score _ difficulty matches 3 unless score $s15.boss.half _ matches 1 run function stage:boss/15/move/3/summon {i: 170}
+    execute if score s15 BossMoves matches 200 if score _ difficulty matches 4 unless score $s15.boss.half _ matches 1 run function stage:boss/15/move/3/summon {i: 180}
+    execute if score s15 BossMoves matches 200 if score _ difficulty matches 1 if score $s15.boss.half _ matches 1 run function stage:boss/15/move/3/summon {i: 120}
+    execute if score s15 BossMoves matches 200 if score _ difficulty matches 2 if score $s15.boss.half _ matches 1 run function stage:boss/15/move/3/summon {i: 180}
+    execute if score s15 BossMoves matches 200 if score _ difficulty matches 3 if score $s15.boss.half _ matches 1 run function stage:boss/15/move/3/summon {i: 195}
+    execute if score s15 BossMoves matches 200 if score _ difficulty matches 4 if score $s15.boss.half _ matches 1 run function stage:boss/15/move/3/summon {i: 205}
     execute if score s15 BossMoves matches 401 run kill @e[type=minecraft:spawner_minecart, tag=gimmick.spawner.s15]
 
 # item check

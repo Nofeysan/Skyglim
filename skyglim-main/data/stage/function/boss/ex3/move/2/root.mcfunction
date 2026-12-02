@@ -5,7 +5,14 @@
 # 
 
 # item summon & modify
-    execute if score ex3 BossMoves matches 200 run function stage:boss/ex3/move/2/summon
+    execute if score ex3 BossMoves matches 200 if score _ difficulty matches 1 unless score $ex3.boss.half _ matches 1 run function stage:boss/ex3/move/2/summon {i: 80}
+    execute if score ex3 BossMoves matches 200 if score _ difficulty matches 2 unless score $ex3.boss.half _ matches 1 run function stage:boss/ex3/move/2/summon {i: 120}
+    execute if score ex3 BossMoves matches 200 if score _ difficulty matches 3 unless score $ex3.boss.half _ matches 1 run function stage:boss/ex3/move/2/summon {i: 130}
+    execute if score ex3 BossMoves matches 200 if score _ difficulty matches 4 unless score $ex3.boss.half _ matches 1 run function stage:boss/ex3/move/2/summon {i: 140}
+    execute if score ex3 BossMoves matches 200 if score _ difficulty matches 1 if score $ex3.boss.half _ matches 1 run function stage:boss/ex3/move/2/summon {i: 90}
+    execute if score ex3 BossMoves matches 200 if score _ difficulty matches 2 if score $ex3.boss.half _ matches 1 run function stage:boss/ex3/move/2/summon {i: 135}
+    execute if score ex3 BossMoves matches 200 if score _ difficulty matches 3 if score $ex3.boss.half _ matches 1 run function stage:boss/ex3/move/2/summon {i: 150}
+    execute if score ex3 BossMoves matches 200 if score _ difficulty matches 4 if score $ex3.boss.half _ matches 1 run function stage:boss/ex3/move/2/summon {i: 160}
 
     execute if score ex3 BossMoves matches 200..400 run execute as @e[type=minecraft:item, distance=..80, tag=gimmick.item.ex3] run data modify entity @s Motion set value [0.0d, -0.165d, 0.0d]
 

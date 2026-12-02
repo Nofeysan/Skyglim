@@ -10,7 +10,10 @@ setblock ~ ~ ~ minecraft:stone_bricks
 setblock ~ ~1 ~ minecraft:stone_bricks
 
 # summon
-execute positioned ~ ~3 ~ run function stage:boss/7/boss
+execute if score _ difficulty matches 1 positioned ~ ~2 ~ run function stage:boss/7/boss {hp: 568000, dmg: 30, str: 22, def: 57}
+execute if score _ difficulty matches 2 positioned ~ ~2 ~ run function stage:boss/7/boss {hp: 606000, dmg: 32, str: 24, def: 61}
+execute if score _ difficulty matches 3 positioned ~ ~2 ~ run function stage:boss/7/boss {hp: 657000, dmg: 34, str: 25, def: 62}
+execute if score _ difficulty matches 4 positioned ~ ~2 ~ run function stage:boss/7/boss {hp: 705000, dmg: 36, str: 26, def: 64}
 scoreboard players set s7 BossMoves 120
 
 # title

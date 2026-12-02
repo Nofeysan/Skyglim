@@ -9,7 +9,10 @@ fill ~ ~ ~ ~ ~2 ~ minecraft:air
 setblock ~ ~ ~ minecraft:gray_stained_glass
 
 # summon
-execute positioned ~ ~3 ~ run function stage:boss/exx/boss
+execute if score _ difficulty matches 1 positioned ~ ~2 ~ run function stage:boss/exx/boss {hp: 2849500, dmg: 92, str: 85, def: 105}
+execute if score _ difficulty matches 2 positioned ~ ~2 ~ run function stage:boss/exx/boss {hp: 3085700, dmg: 96, str: 89, def: 105}
+execute if score _ difficulty matches 3 positioned ~ ~2 ~ run function stage:boss/exx/boss {hp: 3295000, dmg: 98, str: 92, def: 106}
+execute if score _ difficulty matches 4 positioned ~ ~2 ~ run function stage:boss/exx/boss {hp: 3648500, dmg: 100, str: 95, def: 107}
 scoreboard players set exx BossMoves 180
 scoreboard players set $exx.boss.half _ 0
 scoreboard players set $exx.boss.half.moved _ 0

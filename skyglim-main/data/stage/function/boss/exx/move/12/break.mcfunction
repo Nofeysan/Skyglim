@@ -10,12 +10,16 @@
     playsound minecraft:entity.item.pickup voice @a ~ ~ ~ 0.5 1.5
 
 # effect
-    execute if score $s16.boss.half _ matches 0 run effect give @a[distance=..1.5] minecraft:wind_charged 1 10
-    execute if score $s16.boss.half _ matches 1 run effect give @a[distance=..1.5] minecraft:wind_charged 1 20
+    execute if score _ difficulty matches 1 run effect give @a[distance=..1.5] minecraft:wind_charged 1 4
+    execute if score _ difficulty matches 2 run effect give @a[distance=..1.5] minecraft:wind_charged 1 10
+    execute if score _ difficulty matches 3 run effect give @a[distance=..1.5] minecraft:wind_charged 1 30
+    execute if score _ difficulty matches 4 run effect give @a[distance=..1.5] minecraft:wind_charged 1 50
 
 # AoE
-    execute if score $s16.boss.half _ matches 0 run function entity:aec_manager/summon/.cyl {r: 4, t: 60, dmg: 16, str: 18, id: 292}
-    execute if score $s16.boss.half _ matches 1 run function entity:aec_manager/summon/.cyl {r: 6, t: 60, dmg: 16, str: 18, id: 292}
+    execute if score _ difficulty matches 1 run function entity:aec_manager/summon/.cyl {r: 4, t: 60, dmg: 92, str: 85, id: 292}
+    execute if score _ difficulty matches 2 run function entity:aec_manager/summon/.cyl {r: 4, t: 60, dmg: 96, str: 89, id: 292}
+    execute if score _ difficulty matches 3 run function entity:aec_manager/summon/.cyl {r: 4, t: 60, dmg: 98, str: 92, id: 292}
+    execute if score _ difficulty matches 4 run function entity:aec_manager/summon/.cyl {r: 4, t: 60, dmg: 100, str: 95, id: 292}
 
 # kill
     kill @s

@@ -4,7 +4,7 @@
 # 
 # 
 
-summon minecraft:spider ~ ~ ~ \
+$summon minecraft:spider ~ ~ ~ \
                         {\
                             attributes: [\
                                 {id: "minecraft:armor", base: -1024},\
@@ -29,12 +29,12 @@ summon minecraft:spider ~ ~ ~ \
                             CustomName: {translate: "entity.stage.11.boss.friend.name", color: "#ffffff", italic: false},\
                             data: {\
                                 "status": {\
-                                    "max_hp": 32000,\
-                                    "current_hp": 32000,\
+                                    "max_hp": $(hp),\
+                                    "current_hp": $(hp),\
                                     \
-                                    "dmg": 41,\
-                                    "str": 32,\
-                                    "def": 24,\
+                                    "dmg": $(dmg),\
+                                    "str": $(str),\
+                                    "def": $(def),\
                                     \
                                     "xp": 116,\
                                     \
