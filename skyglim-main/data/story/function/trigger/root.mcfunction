@@ -30,5 +30,9 @@ execute if score @s story.trigger matches 1005 run function story:.quest/list/5/
 execute if score @s story.trigger matches 1006 run function story:.quest/list/6/check
 execute if score @s story.trigger matches 1007 run function story:.quest/list/7/check
 
+# ending
+execute if score @s story.trigger matches 2000 run function stage:teleport/importants/normal-ending/init
+execute if score @s story.trigger matches 2001 run function stage:teleport/importants/happy-ending/init
+
 # reset
 scoreboard players set @s story.trigger -1

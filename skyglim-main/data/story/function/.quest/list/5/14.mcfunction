@@ -24,7 +24,7 @@
 
 # 報酬説明
     tellraw @a {translate: 'quest.reword.head', color: '#e5a8e5'}
-    tellraw @a [{text: '\uf106\ue010 ', color: '#e5a8e5'}, {translate: 'quest.reword.exp', color: '#beff77'}, {text: ' +3600', color: '#ffd23c'}]
+    tellraw @a [{text: '\uf106\ue010 ', color: '#e5a8e5'}, {translate: 'quest.reword.exp', color: '#beff77'}, {text: ' +3,600', color: '#ffd23c'}]
     tellraw @a [{text: '\uf106\ue010 ', color: '#e5a8e5'}, {translate: 'item.currency.el.name', color: '#fff6fe'}, {text: ' x3', color: '#ffd23c'}]
     tellraw @a [{text: '\uf106\ue010 ', color: '#e5a8e5'}, {translate: 'quest.5.book.name', color: '#fff6fe'}, {text: ' x1', color: '#ffd23c'}]
     tellraw @a [{text: '\uf106\ue010 ', color: '#e5a8e5'}, {translate: 'crafting.ingredients.fishing.rare.3.name', color: '#fff6fe'}, {text: ' x1', color: '#ffd23c'}]

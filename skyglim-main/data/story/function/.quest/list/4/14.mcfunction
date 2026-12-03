@@ -23,7 +23,7 @@
 
 # 報酬説明
     tellraw @a {translate: 'quest.reword.head', color: '#e5a8e5'}
-    tellraw @a [{text: '\uf106\ue010 ', color: '#e5a8e5'}, {translate: 'quest.reword.exp', color: '#beff77'}, {text: ' +2000', color: '#ffd23c'}]
+    tellraw @a [{text: '\uf106\ue010 ', color: '#e5a8e5'}, {translate: 'quest.reword.exp', color: '#beff77'}, {text: ' +2,000', color: '#ffd23c'}]
     tellraw @a [{text: '\uf106\ue010 ', color: '#e5a8e5'}, {translate: 'item.currency.el.name', color: '#fff6fe'}, {text: ' x3', color: '#ffd23c'}]
     tellraw @a [{text: '\uf106\ue010 ', color: '#e5a8e5'}, {translate: 'quest.4.item.charm.name', color: '#fff6fe'}, {text: ' x1', color: '#ffd23c'}]
     tellraw @a {translate: 'quest.reword.bottom', color: '#e5a8e5'}

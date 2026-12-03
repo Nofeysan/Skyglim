@@ -1,0 +1,71 @@
+{
+    "type": "minecraft:chest",
+    "pools": [
+        {
+            "rolls": 1,
+            "entries": [
+                {
+                    "type": "minecraft:item",
+                    "name": "minecraft:written_book",
+                    "functions": [
+                        {
+                            "function": "minecraft:set_name",
+                            "name": {
+                                "translate": "quest.7.book.name",
+                                "color": "#94d3e6",
+                                "italic": false
+                            }
+                        },
+                        {
+                            "function": "minecraft:set_lore",
+                            "lore": [
+                                {
+                                    "text": "",
+                                    "color": "dark_gray",
+                                    "italic": false
+                                },
+                                {
+                                    "translate": "quest.7.book.lore.1",
+                                    "color": "#ffffff",
+                                    "italic": false
+                                },
+                                {
+                                    "translate": "quest.7.book.lore.2",
+                                    "color": "#ffffff",
+                                    "italic": false
+                                },
+                                {
+                                    "translate": "common.lore.line.2",
+                                    "color": "dark_gray",
+                                    "italic": false
+                                }
+                            ],
+                            "mode": "replace_all"
+                        },
+                        {
+                            "function": "minecraft:set_components",
+                            "components": {
+                                "minecraft:written_book_content": {
+                                    "title": {
+                                        "raw": "鍵の作り方"
+                                    },
+                                    "author": "§k@@@@@",
+                                    "pages": [
+                                        {
+                                            "raw": [
+                                                {"text": "\n\n\n"},
+                                                {"translate": "ending.book.normal", "color": "#58535e", "click_event": {"action": "run_command", "command": "trigger story.trigger set 2000"}},
+                                                {"text": "\n\n\n\n"},
+                                                {"translate": "ending.book.happy", "color": "#e57cdd", "click_event": {"action": "run_command", "command": "trigger story.trigger set 2001"}}
+                                            ]
+                                        }
+                                    ]
+                                }
+                            }
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}

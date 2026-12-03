@@ -1,0 +1,281 @@
+{
+    "type": "minecraft:chest",
+    "pools": [
+        {
+            "rolls": 1,
+            "entries": [
+                {
+                    "type": "minecraft:item",
+                    "name": "minecraft:stick",
+                    "functions": [
+                        {
+                            "function": "minecraft:set_name",
+                            "name": {
+                                "translate": "magic.fire.3.name",
+                                "color": "#c10e49",
+                                "italic": false
+                            }
+                        },
+                        {
+                            "function": "minecraft:set_lore",
+                            "lore": [
+                                {
+                        "translate": "common.lore.line.1",
+                        "color": "dark_gray",
+                        "italic": false
+                    },
+                    [
+                        {
+                            "text": "\uf102\uE008 ",
+                            "color": "#ffffff",
+                            "italic": false
+                        },
+                        {
+                            "translate": "common.status.dmg",
+                            "color": "#ff4141"
+                        },
+                        {
+                            "text": " \uE010 ",
+                            "color": "gray"
+                        },
+                        {
+                            "text": "+15",
+                            "color": "#55ff55"
+                        }
+                    ],
+                    [
+                        {
+                            "text": "\uf102\uE006 ",
+                            "color": "#ffffff",
+                            "italic": false
+                        },
+                        {
+                            "translate": "common.status.mp",
+                            "color": "#9279d3"
+                        },
+                        {
+                            "text": " \uE010 ",
+                            "color": "gray"
+                        },
+                        {
+                            "text": "+15",
+                            "color": "#55ff55"
+                        }
+                    ],
+                    {
+                        "translate": "common.lore.line.2",
+                        "color": "dark_gray",
+                        "italic": false
+                    },
+                    [
+                        {
+                            "translate": "magic.name.introduce",
+                            "color": "#086776",
+                            "italic": false
+                        },
+                        {
+                            "translate": "magic.fire.3.magic",
+                            "color": "#beff77"
+                        }
+                    ],
+                    [
+                        {
+                            "translate": "magic.fire.3.description",
+                            "color": "gray",
+                            "italic": false
+                        }
+                    ],
+                    [
+                        {
+                            "text": ""
+                        }
+                    ],
+                    [
+                        {
+                            "translate": "magic.range",
+                            "color": "gray",
+                            "italic": false
+                        },
+                        {
+                            "text": "10m",
+                            "color": "#bce2e8"
+                        }
+                    ],
+                    [
+                        {
+                            "translate": "magic.cost",
+                            "color": "gray",
+                            "italic": false
+                        },
+                        {
+                            "text": "24",
+                            "color": "#bce2e8"
+                        }
+                    ],
+                    [
+                        {
+                            "translate": "magic.cooldown",
+                            "color": "gray",
+                            "italic": false
+                        },
+                        {
+                            "text": "1.50 sec.",
+                            "color": "#bce2e8"
+                        }
+                    ],
+                    {
+                        "translate": "common.lore.line.2",
+                        "color": "dark_gray",
+                        "italic": false
+                    },
+                    {
+                        "translate": "magic.fire.3.lore.1",
+                        "color": "#ffffff",
+                        "italic": false
+                    },
+                    {
+                        "translate": "magic.fire.3.lore.2",
+                        "color": "#ffffff",
+                        "italic": false
+                    },
+                    {
+                        "text": ""
+                    },
+                    {
+                        "text": "Rare",
+                        "color": "#2f7bea",
+                        "italic": false,
+                        "bold": true
+                    },
+                    {
+                        "translate": "common.lore.line.2",
+                        "color": "dark_gray",
+                        "italic": false
+                    }
+                            ],
+                            "mode": "replace_all"
+                        },
+                        {
+                            "function": "minecraft:set_custom_data",
+                            "tag": {
+                                "status": {
+                                    "damage": 15,
+                                    "hp": 0,
+                                    "str": 0,
+                                    "cc": 0,
+                                    "cd": 0,
+                                    "def": 0,
+                                    "spd": 0,
+                                    "mp": 15,
+                                    "luck": 0
+                                },
+                                "data": {
+                                    "rarity": 2,
+                                    "refinement": {
+                                        "ref": -255, 
+                                        "type": 3, 
+                                        "damage": 0,
+                                        "hp": 0,
+                                        "str": 0,
+                                        "cc": 0,
+                                        "cd": 0,
+                                        "def": 0,
+                                        "spd": 0,
+                                        "mp": 0,
+                                        "luck": 0
+                                    },
+                                    "req_mp": {"i": 24},
+                                    "mainhand": 1,
+                                    "restore": -255,
+                                    "enchantment": -255, 
+                                    "sell": 64
+                                }
+                            }
+                        },
+                        {
+                            "function": "minecraft:set_components",
+                            "components": {
+                                "minecraft:attribute_modifiers": [
+                                    {
+                                        "id": "item.all.def",
+                                        "type": "minecraft:armor",
+                                        "amount": -1024,
+                                        "operation": "add_value",
+                                        "slot": "any"
+                                    },
+                                    {
+                                        "id": "item.magic.wand",
+                                        "type": "minecraft:attack_damage",
+                                        "amount": -1024,
+                                        "operation": "add_value",
+                                        "slot": "mainhand"
+                                    }
+                                ],
+                                "minecraft:enchantments": {
+                                    "minecraft:unbreaking": 1
+                                },
+                                
+                                "minecraft:repair_cost": 400201,
+                                "minecraft:custom_model_data": {
+                                    "strings": ["fire_rod"]
+                                },
+                                "minecraft:max_stack_size": 1,
+                                "minecraft:tooltip_display": {
+                                    "hidden_components": [
+                                        "minecraft:attribute_modifiers",
+                                        "minecraft:enchantments"
+                                    ]
+                                },
+                                "minecraft:item_model": "minecraft:crimson_roots",
+                                
+                                "minecraft:use_cooldown": {
+                                    "seconds": 1.50,
+                                    "cooldown_group": "fire.3"
+                                },
+
+                                "minecraft:consumable": {
+                                    "consume_seconds": 0,
+                                    "sound": "minecraft:intentionally_empty",
+                                    "has_consume_particles": false
+                                },
+
+                                "minecraft:use_remainder": {
+                                    "id": "minecraft:stick",
+                                    "components": {
+                                        "minecraft:custom_name": "",
+                                        "minecraft:custom_model_data": {
+                                            "strings": ["fire_rod"]
+                                        },
+                                        "minecraft:enchantments": {
+                                            "minecraft:remainder_item": 1
+                                        },
+                                        "minecraft:repair_cost": 400201,
+                                        "minecraft:custom_data": {
+                                            "status": {
+                                                "damage": 15,
+                                                "hp": 0,
+                                                "str": 0,
+                                                "cc": 0,
+                                                "cd": 0,
+                                                "def": 0,
+                                                "spd": 0,
+                                                "mp": 15,
+                                                "luck": 0
+                                            },
+                                            "data": {
+                                                "mainhand": 1,
+                                                "enchantment": -1
+                                            }
+                                        },
+                                        "minecraft:item_model": "minecraft:crimson_roots"
+                                    }
+                                },
+                                "minecraft:enchantment_glint_override": true
+                            }
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}

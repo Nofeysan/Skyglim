@@ -25,7 +25,7 @@
 
 # 報酬説明
     tellraw @a {translate: 'quest.reword.head', color: '#e5a8e5'}
-    tellraw @a [{text: '\uf106\ue010 ', color: '#e5a8e5'}, {translate: 'quest.reword.exp', color: '#beff77'}, {text: ' +30000', color: '#ffd23c'}]
+    tellraw @a [{text: '\uf106\ue010 ', color: '#e5a8e5'}, {translate: 'quest.reword.exp', color: '#beff77'}, {text: ' +30,000', color: '#ffd23c'}]
     tellraw @a [{text: '\uf106\ue010 ', color: '#e5a8e5'}, {translate: 'item.currency.elb.name', color: '#fff6fe'}, {text: ' x12', color: '#ffd23c'}]
     tellraw @a [{text: '\uf106\ue010 ', color: '#e5a8e5'}, {translate: 'quest.7.shard.1.name', color: '#fff6fe'}, {text: ' x1', color: '#ffd23c'}]
     tellraw @a [{text: '\uf106\ue010 ', color: '#e5a8e5'}, {translate: 'quest.7.shard.2.name', color: '#fff6fe'}, {text: ' x1', color: '#ffd23c'}]

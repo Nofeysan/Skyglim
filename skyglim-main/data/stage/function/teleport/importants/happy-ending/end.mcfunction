@@ -19,8 +19,7 @@
 # player
     kill @n[type=minecraft:armor_stand, tag=happy.ending]
     gamemode adventure @a
-    #! 将来的にはシアターに移動させたい
-    tp @a 87 60 243 0 0
+    tp @a 166 92 603.0 90 0
 
 # cecile
     forceload add 87 243 87 243

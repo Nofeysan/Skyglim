@@ -1,8 +1,8 @@
 # 通貨チェック
-execute unless score lb Currency matches 4.. run return run function shop:system/.buy_check/fail
+execute unless score lb Currency matches 5.. run return run function shop:system/.buy_check/fail
 
 # 通貨消す
-clear @s *[repair_cost=1002] 4
+clear @s *[repair_cost=1002] 5
 
 # アイテムあげるね～
 loot give @s loot magic:400005

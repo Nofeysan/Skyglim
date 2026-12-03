@@ -5,9 +5,9 @@
 # 
 
 ###* 一旦ガラスに置き換える
-loot replace block ~ ~-1 ~ container.0 loot magic:shop/270001
-loot replace block ~ ~-1 ~ container.1 loot magic:shop/270002
-loot replace block ~ ~-1 ~ container.2 loot magic:shop/270005
+loot replace block ~ ~-1 ~ container.0 loot magic:shop/270002
+loot replace block ~ ~-1 ~ container.1 loot modify:gray_glass
+loot replace block ~ ~-1 ~ container.2 loot modify:gray_glass
 loot replace block ~ ~-1 ~ container.3 loot modify:gray_glass
 loot replace block ~ ~-1 ~ container.4 loot modify:gray_glass
 loot replace block ~ ~-1 ~ container.5 loot modify:gray_glass
@@ -15,7 +15,7 @@ loot replace block ~ ~-1 ~ container.6 loot modify:gray_glass
 loot replace block ~ ~-1 ~ container.7 loot modify:gray_glass
 loot replace block ~ ~-1 ~ container.8 loot modify:gray_glass
 
-loot replace block ~ ~-1 ~ container.9 loot modify:gray_glass
+loot replace block ~ ~-1 ~ container.9 loot magic:shop/270001
 loot replace block ~ ~-1 ~ container.10 loot modify:gray_glass
 loot replace block ~ ~-1 ~ container.11 loot modify:gray_glass
 loot replace block ~ ~-1 ~ container.12 loot modify:gray_glass

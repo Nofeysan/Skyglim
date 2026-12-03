@@ -12,7 +12,7 @@
                             "function": "minecraft:set_name",
                             "name": {
                                 "translate": "magic.boost.1.name",
-                                "color": "#e9b530",
+                                "color": "#d6adff",
                                 "italic": false
                             }
                         },
@@ -56,7 +56,7 @@
                         },
                         {
                             "translate": "magic.boost.1.magic",
-                            "color": "#92f3a4"
+                            "color": "#beff77"
                         }
                     ],
                     [

@@ -21,5 +21,8 @@ execute at @a if entity @e[type=minecraft:villager, distance=..10] as @e[type=mi
 # stage
 function stage:reset/second
 
+# score enable
+scoreboard players enable @a story.trigger
+
 # スコアリセット
 scoreboard players set _ Timer 0
