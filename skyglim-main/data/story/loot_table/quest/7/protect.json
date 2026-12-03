@@ -12,8 +12,8 @@
 							"function": "minecraft:set_name",
 							"name": [
 								{
-									"translate": "quest.6.item.arrow.1.name",
-									"color": "#92f3a4",
+									"translate": "quest.7.shard.2.name",
+									"color": "#4cb5ae",
 									"italic": false
 								}
 							]
@@ -26,25 +26,6 @@
 									"color": "dark_gray",
 									"italic": false
 								},
-								[
-									{
-										"text": "\ue000 ",
-										"color": "#ffffff",
-										"italic": false
-									},
-									{
-										"translate": "common.status.hp",
-										"color": "#e094d7"
-									},
-									{
-										"text": "  ",
-										"color": "gray"
-									},
-									{
-										"text": "+22",
-										"color": "#55ff55"
-									}
-								],
 								[
 									{
 										"text": "\ue001 ",
@@ -60,26 +41,7 @@
 										"color": "gray"
 									},
 									{
-										"text": "+22",
-										"color": "#55ff55"
-									}
-								],
-								[
-									{
-										"text": "\ue002 ",
-										"color": "#ffffff",
-										"italic": false
-									},
-									{
-										"translate": "common.status.cc",
-										"color": "#94d3e6"
-									},
-									{
-										"text": "  ",
-										"color": "gray"
-									},
-									{
-										"text": "+2",
+										"text": "+85",
 										"color": "#55ff55"
 									}
 								],
@@ -98,7 +60,7 @@
 										"color": "gray"
 									},
 									{
-										"text": "+18",
+										"text": "+150",
 										"color": "#55ff55"
 									}
 								],
@@ -117,7 +79,7 @@
 										"color": "gray"
 									},
 									{
-										"text": "+18",
+										"text": "+40",
 										"color": "#55ff55"
 									}
 								],
@@ -136,45 +98,7 @@
 										"color": "gray"
 									},
 									{
-										"text": "+18",
-										"color": "#55ff55"
-									}
-								],
-								[
-									{
-										"text": "\ue006 ",
-										"color": "#ffffff",
-										"italic": false
-									},
-									{
-										"translate": "common.status.mp",
-										"color": "#9279d3"
-									},
-									{
-										"text": "  ",
-										"color": "gray"
-									},
-									{
-										"text": "+25",
-										"color": "#55ff55"
-									}
-								],
-								[
-									{
-										"text": "\ue007 ",
-										"color": "#ffffff",
-										"italic": false
-									},
-									{
-										"translate": "common.status.luck",
-										"color": "#bfe493"
-									},
-									{
-										"text": "  ",
-										"color": "gray"
-									},
-									{
-										"text": "+25",
+										"text": "+15",
 										"color": "#55ff55"
 									}
 								],
@@ -184,21 +108,21 @@
 									"italic": false
 								},
 								{
-									"translate": "quest.6.item.arrow.1.lore.1",
+									"translate": "quest.7.shard.2.lore.1",
 									"color": "#94d3e6",
 									"italic": false
 								},
 								{
-									"translate": "quest.6.item.arrow.1.lore.2",
-									"color": "#94d3e6",
+									"translate": "quest.7.shard.2.lore.2",
+									"color": "#ffffff",
 									"italic": false
 								},
 								{
 									"text": ""
 								},
 								{
-									"text": "Epic",
-									"color": "#92f3a4",
+									"text": "§ka §rMythic §ka",
+									"color": "#bf69f4",
 									"italic": false,
 									"bold": true
 								},
@@ -216,16 +140,16 @@
 								"status": {
 									"damage": 0,
 									"hp": 0,
-									"str": 22,
-									"cc": 2,
-									"cd": 18,
-									"def": 0,
-									"spd": 0,
-									"mp": 25,
+									"str": 85,
+									"cc": 0,
+									"cd": 150,
+									"def": 40,
+									"spd": 15,
+									"mp": 0,
 									"luck": 0
 								},
 								"data": {
-									"rarity": 3,
+									"rarity": 5,
 									"refinement": {
 										"ref": -1,
 										"type": 9,
@@ -251,7 +175,6 @@
 										"luck": -1
 									},
 									"restore": -255,
-									"sell": 256,
 									"enchantment": -255,
 									"shard": -1
 								}
@@ -296,18 +219,10 @@
 										"minecraft:potion_contents"
 									]
 								},
-								"minecraft:repair_cost": 320604,
+								"minecraft:repair_cost": 320703,
 								"minecraft:max_stack_size": 1,
-								"minecraft:custom_model_data": {
-									"strings": [
-										"epic"
-									]
-								},
-								"minecraft:enchantment_glint_override": false,
-								"minecraft:item_model": "minecraft:tipped_arrow",
-								"minecraft:potion_contents": {
-									"custom_color": 11939409
-								}
+								"minecraft:enchantment_glint_override": true,
+								"minecraft:item_model": "minecraft:slime_ball"
 							}
 						}
 					]

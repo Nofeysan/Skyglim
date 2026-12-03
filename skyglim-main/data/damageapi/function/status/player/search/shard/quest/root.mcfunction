@@ -19,3 +19,8 @@
     execute if score $shard_id _ matches 320606 run scoreboard players remove attack Temp 30
 
     execute if score $shard_id _ matches 320607 run scoreboard players add guard Temp 200
+
+# 王家
+    execute if score $shard_id _ matches 320702 run scoreboard players add xpp Temp 50
+
+    execute if score $shard_id _ matches 320703 run scoreboard players remove guard Temp 10

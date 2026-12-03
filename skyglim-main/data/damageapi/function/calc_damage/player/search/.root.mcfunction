@@ -31,3 +31,6 @@
 
     # 翠玉の矢 (+200%)
         execute if score $shard_id_calc _ matches 320607 run scoreboard players add _ _ 200
+
+    # 護ってくれる宝石 (-10%)
+        execute if score $shard_id_calc _ matches 320703 run scoreboard players remove _ _ 10
