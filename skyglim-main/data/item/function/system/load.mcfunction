@@ -9,4 +9,6 @@ scoreboard objectives add RepaircostBoolen dummy "1/0"
 scoreboard objectives add Repaircost dummy "持っているアイテム"
 scoreboard objectives add Currency dummy "通貨所持チェック"
 
+scoreboard objectives add recharge.act dummy ""
+
 #! レシピ消す

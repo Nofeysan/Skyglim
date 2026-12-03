@@ -64,6 +64,9 @@ data modify storage modify: restore.name set value 'stage.ex3.m-axe.2.name'
 ##* 武器種ごとの共通設定
 function modify:restore/list/nums/type/axe {id: "feather"}
 
+# エンチャント追加
+data modify block ~ ~-1 ~ Items[{Slot:13b}].components."minecraft:enchantments" merge value {"item:random_effect": 1}
+
 # custom_model_data
 data modify block ~ ~-1 ~ Items[{Slot: 13b}].components."minecraft:custom_model_data".strings set value ["1203102"]
 

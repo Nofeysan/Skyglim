@@ -3,6 +3,7 @@ scoreboard objectives add GetDamage dummy "ダメージ受けた後の無敵時�
 scoreboard objectives add Timer dummy "1sec. timer"
 scoreboard objectives add BeforeTrans dummy "Transportationまでの時間"
 scoreboard objectives add EffectorCount dummy
+scoreboard objectives add ArrowLiveTime dummy ""
 
 # team
 team add enemy

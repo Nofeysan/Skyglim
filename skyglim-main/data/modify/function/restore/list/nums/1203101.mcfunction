@@ -64,6 +64,9 @@ data modify storage modify: restore.name set value 'stage.ex3.m-s.sword.2.name'
 ##* 武器種ごとの共通設定
 function modify:restore/list/nums/type/s.sword {id: "feather"}
 
+# attribute
+data modify block ~ ~-1 ~ Items[{Slot:13b}].components."minecraft:attribute_modifiers" append value {id: "item.m.2", type: "minecraft:attack_damage", amount: 1.0d, operation: "add_value", slot: "mainhand"}
+
 # custom_model_data
 data modify block ~ ~-1 ~ Items[{Slot: 13b}].components."minecraft:custom_model_data".strings set value ["s.s.gold"]
 

@@ -60,6 +60,9 @@ clear @s *[minecraft:lock={components:{"minecraft:repair_cost": 255}}]
 #* ステージギミック
 function stage:player/gimmick
 
+# enchant: recharge
+execute if entity @s[tag=recharge_act] run function item:enc/recharge_remove
+
 # 寝たときの回復
 execute if predicate damageapi:go_bed run function damageapi:status/player/regen_comp
 
