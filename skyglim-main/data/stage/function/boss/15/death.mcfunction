@@ -27,3 +27,6 @@ fill 6784 83 9 6746 74 -29 minecraft:air
 execute unless score $s15.boss.slain _ matches 1 run scoreboard players set $avelian_talks story.progress 12
 execute unless score $s15.boss.slain _ matches 1 run scoreboard players set _ CanTalkWithMe 1
 scoreboard players set $s15.boss.slain _ 1
+
+# shop
+function shop:token/open/root {i: 15}

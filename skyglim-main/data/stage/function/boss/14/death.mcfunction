@@ -27,3 +27,6 @@ clone 7523 70 -98 7565 70 -56 7523 81 -98
 forceload add 7966 -78 7978 -62
 clone 7967 129 -77 7977 137 -63 7967 84 -77
 forceload remove 7966 -78 7978 -62
+
+# shop
+function shop:token/open/root {i: 14}

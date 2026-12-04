@@ -15,6 +15,7 @@ scoreboard objectives add story.phase dummy
 
 # 進行度
 scoreboard objectives add story.progress dummy
+scoreboard objectives add boss.progress dummy
 
 # 会話
 scoreboard objectives add TalkToVillager minecraft.custom:minecraft.talked_to_villager

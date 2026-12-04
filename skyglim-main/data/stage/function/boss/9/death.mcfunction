@@ -38,5 +38,4 @@ forceload remove 10044 -7 10044 -14
 #scoreboard players set $stage_progress _ 3
 
 # shop
-#execute unless score $boss_slain_6 story.progress matches 1 run function shop:token/open/6
-#scoreboard players set $boss_slain_6 story.progress 1
+function shop:token/open/root {i: 9}

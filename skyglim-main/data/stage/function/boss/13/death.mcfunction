@@ -26,3 +26,6 @@ fill 9043 15 -165 9043 12 -167 minecraft:air destroy
 #forceload add 10050 -19 10076 -33
 #clone 10051 -9 -20 10075 7 -32 10049 86 -20
 #forceload remove 10050 -19 10076 -33
+
+# shop
+function shop:token/open/root {i: 13}

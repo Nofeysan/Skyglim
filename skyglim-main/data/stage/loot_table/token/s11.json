@@ -26,12 +26,9 @@
                                 },
                                 [
                                     {
-                                        "text": "\ue011 Stage 11 \ue010",
-                                        "color": "#92f3a4",
+                                        "translate": "token.lore.11",
+                                        "color": "#ffffff",
                                         "italic": false
-                                    },{
-                                        "translate": "token.lore",
-                                        "color": "#ffffff"
                                     }
                                 ],
                                 {
@@ -52,14 +49,14 @@
                             "components": {
                                 "minecraft:enchantment_glint_override": true,
                                 "minecraft:repair_cost": 90011,
-                                "minecraft:item_model": "minecraft:flow_banner_pattern"
+                                "minecraft:item_model": "minecraft:enchanted_book"
                             }
                         },
                         {
                             "function": "minecraft:set_custom_data",
                             "tag": {
                                 "data": {
-                                    "sell": 256
+                                    "sell": 4096
                                 }
                             }
                         }

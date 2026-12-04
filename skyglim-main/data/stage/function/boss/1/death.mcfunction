@@ -36,5 +36,4 @@ forceload remove 9991 -25 9987 -21
 #scoreboard players set $avelian_talks story.progress 2
 
 # shop
-execute unless score $boss_slain_1 story.progress matches 1 run function shop:token/open/1
-scoreboard players set $boss_slain_1 story.progress 1
+function shop:token/open/root {i: 1}

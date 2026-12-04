@@ -27,3 +27,6 @@ clone 10136 -2 -351 10159 -2 -328 10136 5 -351
 forceload add 10050 -19 10076 -33
 clone 10051 -9 -32 10075 7 -20 10051 85 -32
 forceload remove 10050 -19 10076 -33
+
+# shop
+function shop:token/open/root {i: 10}

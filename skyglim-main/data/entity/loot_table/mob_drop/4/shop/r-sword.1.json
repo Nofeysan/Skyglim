@@ -188,11 +188,11 @@
 										"color": "gray"
 									},
 									{
-										"translate": "token.4.name",
+										"translate": "token.3.name",
 										"color": "#c5edff"
 									},
 									{
-										"text": " x3",
+										"text": " x4",
 										"color": "#fab80d"
 									}
 								],

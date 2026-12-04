@@ -28,8 +28,4 @@ execute if entity @e[type=minecraft:armor_stand, tag=fishing, distance=..7] at @
 execute if entity @e[type=minecraft:armor_stand, tag=cloud, distance=..7] at @n[type=minecraft:armor_stand,tag=cloud] run function shop:system/cloud/search
 
 # token
-execute if entity @e[type=minecraft:armor_stand, tag=token-1, distance=..7] at @n[type=minecraft:armor_stand,tag=token-1] run function shop:system/token/1/search
-execute if entity @e[type=minecraft:armor_stand, tag=token-2, distance=..7] at @n[type=minecraft:armor_stand,tag=token-2] run function shop:system/token/2/search
-execute if entity @e[type=minecraft:armor_stand, tag=token-3, distance=..7] at @n[type=minecraft:armor_stand,tag=token-3] run function shop:system/token/3/search
-execute if entity @e[type=minecraft:armor_stand, tag=token-4, distance=..7] at @n[type=minecraft:armor_stand,tag=token-4] run function shop:system/token/4/search
-execute if entity @e[type=minecraft:armor_stand, tag=token-6, distance=..7] at @n[type=minecraft:armor_stand,tag=token-6] run function shop:system/token/6/search
+execute if entity @e[type=minecraft:armor_stand, tag=token, distance=..7] at @n[type=minecraft:armor_stand,tag=token] run function shop:system/token/search

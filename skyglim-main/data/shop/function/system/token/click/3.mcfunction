@@ -1,0 +1,33 @@
+#> shop:system/token/click/1
+# 
+# 
+# 
+# 
+
+#* token check
+    execute store result score _ _ run clear @s *[minecraft:repair_cost=90003] 0
+    execute unless score _ _ matches 2.. run return run function shop:system/token/click/fail
+
+    clear @s *[minecraft:repair_cost=90003] 2
+
+#* random
+    execute store result score _ _ run random value 1..14
+
+    execute if score _ _ matches 1 run loot give @s loot entity:mob_drop/4/restore/r-sword.1
+    execute if score _ _ matches 2 run loot give @s loot entity:mob_drop/4/restore/r-s.sword.1
+    execute if score _ _ matches 3 run loot give @s loot entity:mob_drop/4/restore/r-axe.1
+    execute if score _ _ matches 4 run loot give @s loot entity:mob_drop/4/restore/r-bow.1
+    execute if score _ _ matches 5 run loot give @s loot entity:mob_drop/4/restore/r-crossbow.1
+    execute if score _ _ matches 6 run loot give @s loot entity:mob_drop/4/restore/r-head.1
+    execute if score _ _ matches 7 run loot give @s loot entity:mob_drop/4/restore/r-chest.1
+    execute if score _ _ matches 8 run loot give @s loot entity:mob_drop/4/restore/r-legs.1
+    execute if score _ _ matches 9 run loot give @s loot entity:mob_drop/4/restore/r-boots.1
+    execute if score _ _ matches 10 run loot give @s loot entity:mob_drop/4/restore/r-shard.10
+    execute if score _ _ matches 11 run loot give @s loot entity:mob_drop/4/restore/r-shard.11
+    execute if score _ _ matches 12 run loot give @s loot entity:mob_drop/4/restore/r-shard.12
+    execute if score _ _ matches 13 run loot give @s loot entity:mob_drop/4/restore/r-shard.13
+    execute if score _ _ matches 14 run loot give @s loot entity:mob_drop/4/restore/r-shard.14
+
+# perform
+    execute at @s run playsound minecraft:entity.player.levelup voice @a ~ ~ ~ 1 2
+    tellraw @s [{text: '\ue010 ', color: '#fab80d'}, {translate: 'token.3.name', color: '#2887ff'}, {translate: 'token.shop.changed'}]

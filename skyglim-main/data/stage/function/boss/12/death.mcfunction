@@ -40,3 +40,6 @@ execute positioned 11058 230 -70 run data modify entity @n[type=minecraft:item] 
 execute positioned 11058 230 -70 run data modify entity @n[type=minecraft:item] Glowing set value true
 execute positioned 11058 230 -70 run data modify entity @n[type=minecraft:item] NoGravity set value true
 execute positioned 11058 230 -70 run data modify entity @n[type=minecraft:item] Motion set value [0.0d, 0.0d, 0.0d]
+
+# shop
+function shop:token/open/root {i: 11}

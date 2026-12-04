@@ -95,6 +95,7 @@ forceload add 60 168 138 202
     summon minecraft:armor_stand 98 52 174 {Tags: ["shop", "restore"], Invisible: true, Invulnerable: true}
     summon minecraft:armor_stand 109 52 194 {Tags: ["shop", "refinement"], Invisible: true, Invulnerable: true}
     summon minecraft:armor_stand 109 52 174 {Tags: ["shop", "enchantment"], Invisible: true, Invulnerable: true}
+    summon minecraft:armor_stand 90 63 263 {Tags: ["shop", "token"], Invisible: true, Invulnerable: true, NoGravity: true}
 
     # sell
     summon minecraft:armor_stand 116 50 191 {Tags: ["shop", "sell"], Invisible: true, Invulnerable: true}

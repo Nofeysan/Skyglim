@@ -1,0 +1,80 @@
+{
+    "type": "minecraft:generic",
+    "pools": [
+        {
+            "rolls": 1,
+            "entries": [
+                {
+                    "type": "minecraft:item",
+                    "name": "minecraft:paper",
+                    "functions": [
+                        {
+                            "function": "minecraft:set_name",
+                            "entity": "this",
+                            "name": [
+                                [
+                                    { "translate": "token.13.name", "color": "#d6adff", "italic": false, "bold": false },
+                                    { "translate": "token.shop.title", "color": "#94d3e6" }
+                                ]
+                            ]
+                        },
+                        {
+                            "function": "minecraft:set_lore",
+                            "lore": [
+                                {
+                                    "translate": "common.lore.line.1",
+                                    "color": "dark_gray",
+                                    "italic": false
+                                },
+                                [
+                                    { "text": "\uf102Rare", "color": "#2f7bea", "italic": false },
+                                    { "translate": "token.shop.exchange", "color": "#ffffff", "italic": false }
+                                ],
+                                {
+                                    "translate": "common.lore.line.2",
+                                    "color": "dark_gray",
+                                    "italic": false
+                                },
+                                [
+                                    { "translate": "shop.item.value", "color": "#bfe493", "italic": false },
+                                    { "text": " \uE010 ", "color": "gray" },
+                                    { "translate": "token.13.name", "color": "#e57cdd" },
+                                    { "text": " x2", "color": "#fba03f" }
+                                ],
+                                {
+                                    "translate": "common.lore.line.2",
+                                    "color": "dark_gray",
+                                    "italic": false
+                                }
+                            ],
+                            "mode": "replace_all"
+                        },
+                        {
+                            "function": "minecraft:set_components",
+                            "components": {
+                                "minecraft:enchantment_glint_override": true,
+                                "minecraft:item_model": "minecraft:guster_banner_pattern",
+                                "minecraft:tooltip_display": {
+                                    "hidden_components": [
+                                        "minecraft:attribute_modifiers"
+                                    ]
+                                },
+                                "minecraft:lock": {
+                                    "components": {
+                                        "minecraft:repair_cost": 255
+                                    }
+                                },
+                                "minecraft:repair_cost": 91013
+                            }
+                        },
+                        {
+                            "function": "minecraft:set_count",
+                            "count": 1
+                        }
+                    ],
+                    "conditions": []
+                }
+            ]
+        }
+    ]
+}
