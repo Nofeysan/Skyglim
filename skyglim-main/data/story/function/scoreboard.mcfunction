@@ -33,3 +33,10 @@ scoreboard objectives add difficulty dummy
 # quest
 scoreboard objectives add quest.all dummy
 scoreboard objectives add quest.check dummy
+
+# adv
+scoreboard objectives add adv.restore.count dummy
+scoreboard objectives add adv.refinement.count dummy
+scoreboard objectives add adv.kill.count dummy
+scoreboard objectives add adv.crit.count dummy
+scoreboard objectives add adv.death.count dummy

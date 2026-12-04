@@ -5,19 +5,132 @@
 # 6 7 8
 # 
 
-# Enchantment 圧縮
-#! こっちの見栄えそろえたい
-execute if data block ~ ~ ~ {Items:[{Slot:0b, components:{"minecraft:repair_cost": 71000}, count:8},{Slot:1b, components:{"minecraft:repair_cost": 71000}, count:8},{Slot:2b, components:{"minecraft:repair_cost": 71000}, count:8},{Slot:3b, components:{"minecraft:repair_cost": 71000}, count:8},{Slot:5b, components:{"minecraft:repair_cost": 71000}, count:8},{Slot:6b, components:{"minecraft:repair_cost": 71000}, count:8},{Slot:7b, components:{"minecraft:repair_cost": 71000}, count:8},{Slot:8b, components:{"minecraft:repair_cost": 71000}, count:8}]} run return run function crafting:craft/ingredient/e-rotten_flesh
-execute if data block ~ ~ ~ {Items:[{Slot:0b, components:{"minecraft:repair_cost": 71001}, count:8},{Slot:1b, components:{"minecraft:repair_cost": 71001}, count:8},{Slot:2b, components:{"minecraft:repair_cost": 71001}, count:8},{Slot:3b, components:{"minecraft:repair_cost": 71001}, count:8},{Slot:5b, components:{"minecraft:repair_cost": 71001}, count:8},{Slot:6b, components:{"minecraft:repair_cost": 71001}, count:8},{Slot:7b, components:{"minecraft:repair_cost": 71001}, count:8},{Slot:8b, components:{"minecraft:repair_cost": 71001}, count:8}]} run return run function crafting:craft/ingredient/e-bone
-execute if data block ~ ~ ~ {Items:[{Slot:0b, components:{"minecraft:repair_cost": 71002}, count:8},{Slot:1b, components:{"minecraft:repair_cost": 71002}, count:8},{Slot:2b, components:{"minecraft:repair_cost": 71002}, count:8},{Slot:3b, components:{"minecraft:repair_cost": 71002}, count:8},{Slot:5b, components:{"minecraft:repair_cost": 71002}, count:8},{Slot:6b, components:{"minecraft:repair_cost": 71002}, count:8},{Slot:7b, components:{"minecraft:repair_cost": 71002}, count:8},{Slot:8b, components:{"minecraft:repair_cost": 71002}, count:8}]} run return run function crafting:craft/ingredient/e-string
-execute if data block ~ ~ ~ {Items:[{Slot:0b, components:{"minecraft:repair_cost": 71003}, count:8},{Slot:1b, components:{"minecraft:repair_cost": 71003}, count:8},{Slot:2b, components:{"minecraft:repair_cost": 71003}, count:8},{Slot:3b, components:{"minecraft:repair_cost": 71003}, count:8},{Slot:5b, components:{"minecraft:repair_cost": 71003}, count:8},{Slot:6b, components:{"minecraft:repair_cost": 71003}, count:8},{Slot:7b, components:{"minecraft:repair_cost": 71003}, count:8},{Slot:8b, components:{"minecraft:repair_cost": 71003}, count:8}]} run return run function crafting:craft/ingredient/e-spider_eye
+# e-rotten
+execute if data block ~ ~ ~ {Items: \
+    [\
+        {Slot: 0b, components: {"minecraft:repair_cost": 71000}, count: 8},\
+        {Slot: 1b, components: {"minecraft:repair_cost": 71000}, count: 8},\
+        {Slot: 2b, components: {"minecraft:repair_cost": 71000}, count: 8},\
+        {Slot: 3b, components: {"minecraft:repair_cost": 71000}, count: 8},\
+        {Slot: 5b, components: {"minecraft:repair_cost": 71000}, count: 8},\
+        {Slot: 6b, components: {"minecraft:repair_cost": 71000}, count: 8},\
+        {Slot: 7b, components: {"minecraft:repair_cost": 71000}, count: 8},\
+        {Slot: 8b, components: {"minecraft:repair_cost": 71000}, count: 8},\
+    ]\
+} run return run function crafting:craft/ingredient/e-rotten_flesh
 
-#! クリスタルは 8個で上位1つ / 純粋は 各1+ラピス
-execute if data block ~ ~ ~ {Items:[{Slot:0b, components:{"minecraft:repair_cost": 70700}, count:8},{Slot:1b, components:{"minecraft:repair_cost": 70700}, count:8},{Slot:2b, components:{"minecraft:repair_cost": 70700}, count:8},{Slot:3b, components:{"minecraft:repair_cost": 70700}, count:8},{Slot:5b, components:{"minecraft:repair_cost": 70700}, count:8},{Slot:6b, components:{"minecraft:repair_cost": 70700}, count:8},{Slot:7b, components:{"minecraft:repair_cost": 70700}, count:8},{Slot:8b, components:{"minecraft:repair_cost": 70700}, count:8}]} run return run function crafting:craft/ingredient/e-fire-crystal
-execute if data block ~ ~ ~ {Items:[{Slot:0b, components:{"minecraft:repair_cost": 70701}, count:8},{Slot:1b, components:{"minecraft:repair_cost": 70701}, count:8},{Slot:2b, components:{"minecraft:repair_cost": 70701}, count:8},{Slot:3b, components:{"minecraft:repair_cost": 70701}, count:8},{Slot:5b, components:{"minecraft:repair_cost": 70701}, count:8},{Slot:6b, components:{"minecraft:repair_cost": 70701}, count:8},{Slot:7b, components:{"minecraft:repair_cost": 70701}, count:8},{Slot:8b, components:{"minecraft:repair_cost": 70701}, count:8}]} run return run function crafting:craft/ingredient/e-ice-crystal
-execute if data block ~ ~ ~ {Items:[{Slot:0b, components:{"minecraft:repair_cost": 70702}, count:8},{Slot:1b, components:{"minecraft:repair_cost": 70702}, count:8},{Slot:2b, components:{"minecraft:repair_cost": 70702}, count:8},{Slot:3b, components:{"minecraft:repair_cost": 70702}, count:8},{Slot:5b, components:{"minecraft:repair_cost": 70702}, count:8},{Slot:6b, components:{"minecraft:repair_cost": 70702}, count:8},{Slot:7b, components:{"minecraft:repair_cost": 70702}, count:8},{Slot:8b, components:{"minecraft:repair_cost": 70702}, count:8}]} run return run function crafting:craft/ingredient/e-wind-crystal
-execute if data block ~ ~ ~ {Items:[{Slot:0b, components:{"minecraft:repair_cost": 70703}, count:8},{Slot:1b, components:{"minecraft:repair_cost": 70703}, count:8},{Slot:2b, components:{"minecraft:repair_cost": 70703}, count:8},{Slot:3b, components:{"minecraft:repair_cost": 70703}, count:8},{Slot:5b, components:{"minecraft:repair_cost": 70703}, count:8},{Slot:6b, components:{"minecraft:repair_cost": 70703}, count:8},{Slot:7b, components:{"minecraft:repair_cost": 70703}, count:8},{Slot:8b, components:{"minecraft:repair_cost": 70703}, count:8}]} run return run function crafting:craft/ingredient/e-light-crystal
-execute if data block ~ ~ ~ {Items:[{Slot:0b, components:{"minecraft:repair_cost": 70704}, count:8},{Slot:1b, components:{"minecraft:repair_cost": 70704}, count:8},{Slot:2b, components:{"minecraft:repair_cost": 70704}, count:8},{Slot:3b, components:{"minecraft:repair_cost": 70704}, count:8},{Slot:5b, components:{"minecraft:repair_cost": 70704}, count:8},{Slot:6b, components:{"minecraft:repair_cost": 70704}, count:8},{Slot:7b, components:{"minecraft:repair_cost": 70704}, count:8},{Slot:8b, components:{"minecraft:repair_cost": 70704}, count:8}]} run return run function crafting:craft/ingredient/e-dark-crystal
+# e-bone
+execute if data block ~ ~ ~ {Items: \
+    [\
+        {Slot: 0b, components: {"minecraft:repair_cost": 71001}, count: 8},\
+        {Slot: 1b, components: {"minecraft:repair_cost": 71001}, count: 8},\
+        {Slot: 2b, components: {"minecraft:repair_cost": 71001}, count: 8},\
+        {Slot: 3b, components: {"minecraft:repair_cost": 71001}, count: 8},\
+        {Slot: 5b, components: {"minecraft:repair_cost": 71001}, count: 8},\
+        {Slot: 6b, components: {"minecraft:repair_cost": 71001}, count: 8},\
+        {Slot: 7b, components: {"minecraft:repair_cost": 71001}, count: 8},\
+        {Slot: 8b, components: {"minecraft:repair_cost": 71001}, count: 8},\
+    ]\
+} run return run function crafting:craft/ingredient/e-bone
+
+# e-string
+execute if data block ~ ~ ~ {Items: \
+    [\
+        {Slot: 0b, components: {"minecraft:repair_cost": 71002}, count: 8},\
+        {Slot: 1b, components: {"minecraft:repair_cost": 71002}, count: 8},\
+        {Slot: 2b, components: {"minecraft:repair_cost": 71002}, count: 8},\
+        {Slot: 3b, components: {"minecraft:repair_cost": 71002}, count: 8},\
+        {Slot: 5b, components: {"minecraft:repair_cost": 71002}, count: 8},\
+        {Slot: 6b, components: {"minecraft:repair_cost": 71002}, count: 8},\
+        {Slot: 7b, components: {"minecraft:repair_cost": 71002}, count: 8},\
+        {Slot: 8b, components: {"minecraft:repair_cost": 71002}, count: 8},\
+    ]\
+} run return run function crafting:craft/ingredient/e-string
+
+# e-eye
+execute if data block ~ ~ ~ {Items: \
+    [\
+        {Slot: 0b, components: {"minecraft:repair_cost": 71003}, count: 8},\
+        {Slot: 1b, components: {"minecraft:repair_cost": 71003}, count: 8},\
+        {Slot: 2b, components: {"minecraft:repair_cost": 71003}, count: 8},\
+        {Slot: 3b, components: {"minecraft:repair_cost": 71003}, count: 8},\
+        {Slot: 5b, components: {"minecraft:repair_cost": 71003}, count: 8},\
+        {Slot: 6b, components: {"minecraft:repair_cost": 71003}, count: 8},\
+        {Slot: 7b, components: {"minecraft:repair_cost": 71003}, count: 8},\
+        {Slot: 8b, components: {"minecraft:repair_cost": 71003}, count: 8},\
+    ]\
+} run return run function crafting:craft/ingredient/e-spider_eye
+
+# e-fire
+execute if data block ~ ~ ~ {Items: \
+    [\
+        {Slot: 0b, components: {"minecraft:repair_cost": 70700}, count: 1},\
+        {Slot: 1b, components: {"minecraft:repair_cost": 70700}, count: 1},\
+        {Slot: 2b, components: {"minecraft:repair_cost": 70700}, count: 1},\
+        {Slot: 3b, components: {"minecraft:repair_cost": 70700}, count: 1},\
+        {Slot: 5b, components: {"minecraft:repair_cost": 70700}, count: 1},\
+        {Slot: 6b, components: {"minecraft:repair_cost": 70700}, count: 1},\
+        {Slot: 7b, components: {"minecraft:repair_cost": 70700}, count: 1},\
+        {Slot: 8b, components: {"minecraft:repair_cost": 70700}, count: 1},\
+    ]\
+} run return run function crafting:craft/ingredient/e-fire-crystal
+
+# e-ice
+execute if data block ~ ~ ~ {Items: \
+    [\
+        {Slot: 0b, components: {"minecraft:repair_cost": 70701}, count: 1},\
+        {Slot: 1b, components: {"minecraft:repair_cost": 70701}, count: 1},\
+        {Slot: 2b, components: {"minecraft:repair_cost": 70701}, count: 1},\
+        {Slot: 3b, components: {"minecraft:repair_cost": 70701}, count: 1},\
+        {Slot: 5b, components: {"minecraft:repair_cost": 70701}, count: 1},\
+        {Slot: 6b, components: {"minecraft:repair_cost": 70701}, count: 1},\
+        {Slot: 7b, components: {"minecraft:repair_cost": 70701}, count: 1},\
+        {Slot: 8b, components: {"minecraft:repair_cost": 70701}, count: 1},\
+    ]\
+} run return run function crafting:craft/ingredient/e-ice-crystal
+
+# e-wind
+execute if data block ~ ~ ~ {Items: \
+    [\
+        {Slot: 0b, components: {"minecraft:repair_cost": 70702}, count: 1},\
+        {Slot: 1b, components: {"minecraft:repair_cost": 70702}, count: 1},\
+        {Slot: 2b, components: {"minecraft:repair_cost": 70702}, count: 1},\
+        {Slot: 3b, components: {"minecraft:repair_cost": 70702}, count: 1},\
+        {Slot: 5b, components: {"minecraft:repair_cost": 70702}, count: 1},\
+        {Slot: 6b, components: {"minecraft:repair_cost": 70702}, count: 1},\
+        {Slot: 7b, components: {"minecraft:repair_cost": 70702}, count: 1},\
+        {Slot: 8b, components: {"minecraft:repair_cost": 70702}, count: 1},\
+    ]\
+} run return run function crafting:craft/ingredient/e-wind-crystal
+
+# e-light
+execute if data block ~ ~ ~ {Items: \
+    [\
+        {Slot: 0b, components: {"minecraft:repair_cost": 70703}, count: 1},\
+        {Slot: 1b, components: {"minecraft:repair_cost": 70703}, count: 1},\
+        {Slot: 2b, components: {"minecraft:repair_cost": 70703}, count: 1},\
+        {Slot: 3b, components: {"minecraft:repair_cost": 70703}, count: 1},\
+        {Slot: 5b, components: {"minecraft:repair_cost": 70703}, count: 1},\
+        {Slot: 6b, components: {"minecraft:repair_cost": 70703}, count: 1},\
+        {Slot: 7b, components: {"minecraft:repair_cost": 70703}, count: 1},\
+        {Slot: 8b, components: {"minecraft:repair_cost": 70703}, count: 1},\
+    ]\
+} run return run function crafting:craft/ingredient/e-light-crystal
+
+# e-dark
+execute if data block ~ ~ ~ {Items: \
+    [\
+        {Slot: 0b, components: {"minecraft:repair_cost": 70704}, count: 1},\
+        {Slot: 1b, components: {"minecraft:repair_cost": 70704}, count: 1},\
+        {Slot: 2b, components: {"minecraft:repair_cost": 70704}, count: 1},\
+        {Slot: 3b, components: {"minecraft:repair_cost": 70704}, count: 1},\
+        {Slot: 5b, components: {"minecraft:repair_cost": 70704}, count: 1},\
+        {Slot: 6b, components: {"minecraft:repair_cost": 70704}, count: 1},\
+        {Slot: 7b, components: {"minecraft:repair_cost": 70704}, count: 1},\
+        {Slot: 8b, components: {"minecraft:repair_cost": 70704}, count: 1},\
+    ]\
+} run return run function crafting:craft/ingredient/e-dark-crystal
+
 
 # アロイキュイラス
 execute if data block ~ ~ ~ {Items: \

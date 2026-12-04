@@ -14,7 +14,7 @@ execute if entity @e[type=minecraft:item, tag=400200] as @e[type=minecraft:item,
 
 #+ buff
 # launch
-execute as @a[scores={magic.launch= 1..}] at @s run function magic:act/tick/401003/root
+execute as @a[scores={magic.launch= 1}] at @s run function magic:act/tick/401003/root
 
 # swift
 execute as @a[scores={magic.swift= 1}] at @s run function magic:act/tick/401004/root

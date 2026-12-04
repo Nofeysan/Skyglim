@@ -1,0 +1,25 @@
+{
+    "display": {
+        "icon": {
+            "id": "minecraft:spyglass"
+        },
+        "title": {
+            "translate": "advancement.skyglim.restore.count.2.name",
+            "color": "#fff6fe"
+        },
+        "description": {
+            "translate": "advancement.skyglim.restore.count.2.lore",
+            "color": "#fff6fe"
+        },
+        "announce_to_chat": true,
+        "show_toast": true,
+        "frame": "task",
+        "hidden": false
+    },
+    "criteria": {
+        "main": {
+            "trigger": "minecraft:impossible"
+        }
+    },
+    "parent": "story:adv/restore.count.1"
+}

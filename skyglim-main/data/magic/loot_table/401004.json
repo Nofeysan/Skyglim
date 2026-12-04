@@ -75,6 +75,13 @@
                     ],
                     [
                         {
+                            "translate": "magic.speed.2.description.3",
+                            "color": "gray",
+                            "italic": false
+                        }
+                    ],
+                    [
+                        {
                             "text": ""
                         }
                     ],

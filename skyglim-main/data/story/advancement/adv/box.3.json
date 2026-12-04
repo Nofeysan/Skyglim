@@ -1,0 +1,41 @@
+{
+    "display": {
+        "icon": {
+            "id": "minecraft:chest",
+            "components": {
+                "minecraft:custom_model_data": {
+                    "strings": ["mythic"]
+                }
+            }
+        },
+        "title": {
+            "translate": "advancement.skyglim.box.2.name",
+            "color": "#fff6fe"
+        },
+        "description": {
+            "translate": "advancement.skyglim.box.2.lore",
+            "color": "#fff6fe"
+        },
+        "announce_to_chat": true,
+        "show_toast": true,
+        "frame": "challenge",
+        "hidden": true
+    },
+    "criteria": {
+        "main": {
+            "trigger": "minecraft:inventory_changed",
+            "conditions": {
+                "items": [
+                    {
+                        "components": {
+                            "minecraft:custom_model_data": {
+                                "strings": ["mythic"]
+                            }
+                        }
+                    }
+                ]
+            }
+        }
+    },
+    "parent": "story:adv/box.2"
+}

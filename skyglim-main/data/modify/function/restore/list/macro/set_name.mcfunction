@@ -27,3 +27,7 @@ $execute if score rarity Temp matches 5 if score rolls_total Temp matches 20..34
 $execute if score rarity Temp matches 5 if score rolls_total Temp matches 35..65 run data modify block ~ ~-1 ~ Items[{Slot:13b}].components."minecraft:custom_name" set value [{text: "",color: "#40CF84",italic: false},{translate: "$(name)",color: "#bf69f4"},{text: " [$(average)%]"}]
 $execute if score rarity Temp matches 5 if score rolls_total Temp matches 66..79 run data modify block ~ ~-1 ~ Items[{Slot:13b}].components."minecraft:custom_name" set value [{text: "",color: "#4182fa",italic: false},{translate: "$(name)",color: "#bf69f4"},{text: " [$(average)%]"}]
 $execute if score rarity Temp matches 5 if score rolls_total Temp matches 80..100 run data modify block ~ ~-1 ~ Items[{Slot:13b}].components."minecraft:custom_name" set value [{text: "",color: "#b4f1f9",italic: false},{translate: "$(name)",color: "#bf69f4"},{text: " [$(average)%]"}]
+
+# per
+execute if score rolls_total Temp matches 0 run advancement grant @s only story:adv/restore.result.0
+execute if score rolls_total Temp matches 100 run advancement grant @s only story:adv/restore.result.100

@@ -1,0 +1,41 @@
+{
+    "display": {
+        "icon": {
+            "id": "minecraft:chest",
+            "components": {
+                "minecraft:custom_model_data": {
+                    "strings": ["epic"]
+                }
+            }
+        },
+        "title": {
+            "translate": "advancement.skyglim.box.1.name",
+            "color": "#fff6fe"
+        },
+        "description": {
+            "translate": "advancement.skyglim.box.1.lore",
+            "color": "#fff6fe"
+        },
+        "announce_to_chat": true,
+        "show_toast": true,
+        "frame": "task",
+        "hidden": false
+    },
+    "criteria": {
+        "main": {
+            "trigger": "minecraft:inventory_changed",
+            "conditions": {
+                "items": [
+                    {
+                        "components": {
+                            "minecraft:custom_model_data": {
+                                "strings": ["epic"]
+                            }
+                        }
+                    }
+                ]
+            }
+        }
+    },
+    "parent": "story:adv/root"
+}

@@ -11,7 +11,7 @@ scoreboard players operation @s CurrentMP -= req_mp _
 
 ###? 実行部分
 # launch
-    scoreboard players set $strength player_motion.api.launch 8000
+    scoreboard players set $strength player_motion.api.launch 10500
     function player_motion:api/launch_looking
 
 # 演出
@@ -22,4 +22,4 @@ scoreboard players operation @s CurrentMP -= req_mp _
     particle minecraft:dust{color: 8378082, scale: 1.8} ~ ~1 ~ 0.7 1 0.7 0 180
 
 # score
-    scoreboard players set @s magic.launch 16
+    scoreboard players set @s magic.launch 1

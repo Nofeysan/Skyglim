@@ -9,6 +9,13 @@ title @s subtitle {text: "死んでしまった！",color: "#d94262"}
 # スコアリセット
 scoreboard players reset @s DeathCount
 
+# adv
+scoreboard players add @s adv.death.count 1
+execute if score @s adv.death.count matches 3.. run advancement grant @s only story:adv/death.1
+execute if score @s adv.death.count matches 10.. run advancement grant @s only story:adv/death.2
+execute if score @s adv.death.count matches 100.. run advancement grant @s only story:adv/death.3
+execute if score @s adv.death.count matches 500.. run advancement grant @s only story:adv/death.4
+
 # デスペナ
 execute store result score _ _ run random value 2..8
 

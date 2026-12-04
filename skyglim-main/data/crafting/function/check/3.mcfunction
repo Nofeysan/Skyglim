@@ -50,5 +50,14 @@ execute if data block ~ ~ ~ {Items: \
     ]\
 } run return run function crafting:craft/ingredient/3/blue_drink
 
+# 疾風の知恵
+execute if data block ~ ~ ~ {Items: \
+    [\
+        {Slot: 2b, components: {"minecraft:repair_cost": 400003}, count: 1},\
+        {Slot: 4b, components: {"minecraft:repair_cost": 230130}, count: 1},\
+        {Slot: 6b, components: {"minecraft:repair_cost": 70702}, count: 1},\
+    ]\
+} run return run function crafting:craft/magic/swift
+
 # どれにも一致しないなら失敗処理
 function crafting:fail

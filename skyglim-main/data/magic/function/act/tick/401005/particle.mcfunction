@@ -13,6 +13,6 @@
             rotated as @e[tag=m401005_axis, limit=2] positioned ^ ^ ^1 facing entity @s feet positioned as @s positioned ^ ^ ^1 \
             rotated as @e[tag=m401005_axis, limit=2] positioned ^ ^ ^1 facing entity @s feet positioned as @s positioned ^ ^ ^1 \
             rotated as @e[tag=m401005_axis, limit=2] positioned ^ ^ ^1 facing entity @s feet positioned as @s positioned ^ ^ ^5 \
-            run particle minecraft:dust{color: $(color), scale: 1.2} ~ ~0.5 ~ 0 0 0 0 10 force
+            run particle minecraft:dust{color: $(color), scale: 0.8} ~ ~0.5 ~ 0 1 0 0 2 force
     
     kill @e[tag=m401005, type=minecraft:marker]

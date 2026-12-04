@@ -116,7 +116,8 @@
                                 "minecraft:use_cooldown": {
                                     "cooldown_group": "potion.hp",
                                     "seconds": 60.0
-                                }
+                                },
+                                "minecraft:repair_cost": 230113
                             }
                         }
                     ],

@@ -10,6 +10,9 @@
 scoreboard players operation @s CurrentMP -= req_mp _
 
 ###? 実行部分
+# リセット
+    execute if score @s magic.swift matches 1 run return run function magic:act/tick/401004/end
+
 # effect
     scoreboard players set @s magic.swift 1
 

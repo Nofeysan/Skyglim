@@ -180,7 +180,7 @@ execute at @s if score current Temp matches ..0 run function damageapi:calc_dama
 execute on attacker run scoreboard players reset @s UseBow
 scoreboard players set cc_r Temp 0
 scoreboard players set cd Temp 0
-scoreboard players reset c_did Temp
+scoreboard players set c_did Temp 0
 execute on attacker run scoreboard players reset @s ChargeRate
 
 # 最後にタグをとる

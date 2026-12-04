@@ -4,6 +4,24 @@
 # 
 # 
 
+# ついでに kill count
+scoreboard players add @s adv.kill.count 1
+execute if score @s adv.kill.count matches 100.. run advancement grant @s only story:adv/kill.1
+execute if score @s adv.kill.count matches 500.. run advancement grant @s only story:adv/kill.2
+execute if score @s adv.kill.count matches 1000.. run advancement grant @s only story:adv/kill.3
+execute if score @s adv.kill.count matches 5000.. run advancement grant @s only story:adv/kill.4
+execute if score @s adv.kill.count matches 10000.. run advancement grant @s only story:adv/kill.5
+
+# rate
+execute if score c_did Temp matches 1 run scoreboard players add @s adv.crit.count 1
+execute if score @s adv.crit.count matches 10.. run advancement grant @s only story:adv/crit.1
+execute if score @s adv.crit.count matches 100.. run advancement grant @s only story:adv/crit.2
+
+# dmg
+execute if score DealtDamage Temp matches 10000.. run advancement grant @s only story:adv/dmg.1
+execute if score DealtDamage Temp matches 100000.. run advancement grant @s only story:adv/dmg.2
+execute if score DealtDamage Temp matches 1000000.. run advancement grant @s only story:adv/dmg.3
+
 #? 一旦乱数使えるように出しときますね
 execute store result score random Temp run random value 0..9999
 
@@ -21,7 +39,7 @@ execute if predicate modify:enchantment/armor.h/particle run particle minecraft:
 execute if predicate modify:enchantment/armor.h/particle run particle minecraft:dust{color:[0.7490196078431370,0.4117647058823530,0.9568627450980390],scale:0.9} ~ ~ ~ 0.7 1.2 0.7 0 120 force @a
 
 # sound effect
-execute if predicate modify:enchantment/armor.h/sound run playsound minecraft:entity.donkey.chest voice @a ~ ~ ~ 0.8 1
+execute if predicate modify:enchantment/armor.h/sound run playsound minecraft:entity.generic.explode voice @a ~ ~ ~ 0.35 1
 
 # すべてを(ry
 execute if predicate modify:enchantment/armor.c/allrobbing if score random Temp matches 0..49 run scoreboard players operation @s CurrentHealth = @s MaxHealth

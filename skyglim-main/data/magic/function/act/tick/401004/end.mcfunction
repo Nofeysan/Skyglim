@@ -14,3 +14,6 @@
 
 # tell
     tellraw @s {text: '\ue010 「俊足」の効果が終了した。', color: '#58535e'}
+
+# score
+    scoreboard players set @s magic.swift 0
