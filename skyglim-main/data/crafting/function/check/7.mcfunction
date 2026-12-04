@@ -21,6 +21,7 @@ execute if data block ~ ~ ~ {Items: \
         {Slot: 7b, components: {"minecraft:repair_cost": 1002}, count: 1}\
     ]\
 } run return run function crafting:craft/ingredient/7/spbre1
+
 # ルートキー
 execute if data block ~ ~ ~ {Items: \
     [\
@@ -100,6 +101,84 @@ execute if data block ~ ~ ~ {Items: \
         {Slot: 7b, components: {"minecraft:repair_cost": 70702}, count: 1},\
     ]\
 } run return run function crafting:craft/ingredient/7/arrow_green
+
+# ウィスプシューター
+execute if data block ~ ~ ~ {Items: \
+    [\
+        {Slot: 0b, components: {"minecraft:repair_cost": 70000}, count: 1},\
+        {Slot: 1b, components: {"minecraft:repair_cost": 72001}, count: 1},\
+        {Slot: 2b, components: {"minecraft:repair_cost": 70000}, count: 1},\
+        {Slot: 3b, components: {"minecraft:repair_cost": 71001}, count: 1},\
+        {Slot: 4b, components: {"minecraft:repair_cost": 70001}, count: 1},\
+        {Slot: 5b, components: {"minecraft:repair_cost": 71001}, count: 1},\
+        {Slot: 7b, components: {"minecraft:repair_cost": 70000}, count: 1},\
+    ]\
+} run return run function crafting:craft/weapon/item {s: '1/crossbow'}
+
+# 騎士の弓
+execute if data block ~ ~ ~ {Items: \
+    [\
+        {Slot: 0b, components: {"minecraft:repair_cost": 71003}, count: 3},\
+        {Slot: 1b, components: {"minecraft:repair_cost": 70000}, count: 1},\
+        {Slot: 3b, components: {"minecraft:repair_cost": 72002}, count: 1},\
+        {Slot: 4b, components: {"minecraft:custom_data": {data: {rarity: 2b}}}, count: 1},\
+        {Slot: 5b, components: {"minecraft:repair_cost": 70000}, count: 1},\
+        {Slot: 6b, components: {"minecraft:repair_cost": 71003}, count: 3},\
+        {Slot: 7b, components: {"minecraft:repair_cost": 70000}, count: 1},\
+    ]\
+} run return run function crafting:craft/weapon/item {s: '2/bow'}
+
+# ウィスプシューター
+execute if data block ~ ~ ~ {Items: \
+    [\
+        {Slot: 0b, components: {"minecraft:repair_cost": 72001}, count: 1},\
+        {Slot: 1b, components: {"minecraft:custom_data": {data: {rarity: 2b}}}, count: 1},\
+        {Slot: 2b, components: {"minecraft:repair_cost": 72001}, count: 1},\
+        {Slot: 3b, components: {"minecraft:repair_cost": 71002}, count: 1},\
+        {Slot: 4b, components: {"minecraft:repair_cost": 70001}, count: 1},\
+        {Slot: 5b, components: {"minecraft:repair_cost": 71002}, count: 1},\
+        {Slot: 7b, components: {"minecraft:repair_cost": 72001}, count: 1},\
+    ]\
+} run return run function crafting:craft/weapon/item {s: '2/crossbow'}
+
+# 焔晶の絡繰り銃
+execute if data block ~ ~ ~ {Items: \
+    [\
+        {Slot: 0b, components: {"minecraft:repair_cost": 72001}, count: 1},\
+        {Slot: 1b, components: {"minecraft:repair_cost": 70704}, count: 1},\
+        {Slot: 2b, components: {"minecraft:repair_cost": 72001}, count: 1},\
+        {Slot: 3b, components: {"minecraft:repair_cost": 72002}, count: 1},\
+        {Slot: 4b, components: {"minecraft:repair_cost": 70001}, count: 1},\
+        {Slot: 5b, components: {"minecraft:repair_cost": 72002}, count: 1},\
+        {Slot: 7b, components: {"minecraft:repair_cost": 72001}, count: 1},\
+    ]\
+} run return run function crafting:craft/weapon/item {s: '3/crossbow'}
+
+# リアクターグリーブ
+execute if data block ~ ~ ~ {Items: \
+    [\
+        {Slot: 0b, components: {"minecraft:custom_data": {data: {rarity: 2b}}}, count: 1},\
+        {Slot: 1b, components: {"minecraft:repair_cost": 1002}, count: 3},\
+        {Slot: 2b, components: {"minecraft:custom_data": {data: {rarity: 2b}}}, count: 1},\
+        {Slot: 3b, components: {"minecraft:custom_data": {data: {rarity: 2b}}}, count: 1},\
+        {Slot: 5b, components: {"minecraft:custom_data": {data: {rarity: 2b}}}, count: 1},\
+        {Slot: 6b, components: {"minecraft:custom_data": {data: {rarity: 2b}}}, count: 1},\
+        {Slot: 8b, components: {"minecraft:custom_data": {data: {rarity: 2b}}}, count: 1},\
+    ]\
+} run return run function crafting:craft/weapon/item {s: '2/legs'}
+
+# 焔晶のレギンス
+execute if data block ~ ~ ~ {Items: \
+    [\
+        {Slot: 0b, components: {"minecraft:repair_cost": 1003}, count: 1},\
+        {Slot: 1b, components: {"minecraft:repair_cost": 70204}, count: 1},\
+        {Slot: 2b, components: {"minecraft:repair_cost": 1003}, count: 1},\
+        {Slot: 3b, components: {"minecraft:repair_cost": 1003}, count: 1},\
+        {Slot: 5b, components: {"minecraft:repair_cost": 1003}, count: 1},\
+        {Slot: 6b, components: {"minecraft:repair_cost": 1003}, count: 1},\
+        {Slot: 8b, components: {"minecraft:repair_cost": 1003}, count: 1},\
+    ]\
+} run return run function crafting:craft/weapon/item {s: '3/legs'}
 
 # どれにも一致しないなら失敗処理
 function crafting:fail

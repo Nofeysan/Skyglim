@@ -32,5 +32,13 @@ execute if data block ~ ~ ~ {Items: \
     ]\
 } run return run function crafting:craft/ingredient/2/final_compass
 
+# 騎士の短剣
+execute if data block ~ ~ ~ {Items: \
+    [\
+        {Slot: 4b, components: {"minecraft:custom_data": {data: {rarity: 2b}}}, count: 1},\
+        {Slot: 6b, components: {"minecraft:repair_cost": 72001}, count: 2},\
+    ]\
+} run return run function crafting:craft/weapon/item {s: '2/short_sword'}
+
 # どれにも一致しないなら失敗処理
 function crafting:fail

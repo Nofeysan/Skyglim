@@ -33,5 +33,29 @@ execute if data block ~ ~ ~ {Items: \
     ]\
 } run return run function crafting:craft/ingredient/6/salmon
 
+# シルクストリング
+execute if data block ~ ~ ~ {Items: \
+    [\
+        {Slot: 0b, components: {"minecraft:repair_cost": 71001}, count: 1},\
+        {Slot: 1b, components: {"minecraft:repair_cost": 70000}, count: 1},\
+        {Slot: 3b, components: {"minecraft:repair_cost": 72001}, count: 1},\
+        {Slot: 5b, components: {"minecraft:repair_cost": 70000}, count: 1},\
+        {Slot: 6b, components: {"minecraft:repair_cost": 71001}, count: 1},\
+        {Slot: 7b, components: {"minecraft:repair_cost": 70000}, count: 1},\
+    ]\
+} run return run function crafting:craft/weapon/item {s: '1/bow'}
+
+# 焔晶の弓
+execute if data block ~ ~ ~ {Items: \
+    [\
+        {Slot: 0b, components: {"minecraft:repair_cost": 72002}, count: 1},\
+        {Slot: 1b, components: {"minecraft:repair_cost": 72001}, count: 1},\
+        {Slot: 3b, components: {"minecraft:repair_cost": 70703}, count: 1},\
+        {Slot: 5b, components: {"minecraft:repair_cost": 72001}, count: 1},\
+        {Slot: 6b, components: {"minecraft:repair_cost": 72002}, count: 1},\
+        {Slot: 7b, components: {"minecraft:repair_cost": 72001}, count: 1},\
+    ]\
+} run return run function crafting:craft/weapon/item {s: '3/bow'}
+
 # どれにも一致しないなら失敗処理
 function crafting:fail

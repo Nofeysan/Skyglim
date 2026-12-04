@@ -82,5 +82,60 @@ execute if data block ~ ~ ~ {Items: \
     ]\
 } run return run function crafting:craft/ingredient/5/parts
 
+# スパイダーファング
+execute if data block ~ ~ ~ {Items: \
+    [\
+        {Slot: 0b, components: {"minecraft:repair_cost": 72001}, count: 1},\
+        {Slot: 1b, components: {"minecraft:repair_cost": 71001}, count: 1},\
+        {Slot: 3b, components: {"minecraft:repair_cost": 71001}, count: 1},\
+        {Slot: 4b, components: {"minecraft:repair_cost": 70000}, count: 1},\
+        {Slot: 7b, components: {"minecraft:repair_cost": 70000}, count: 1},\
+    ]\
+} run return run function crafting:craft/weapon/item {s: '1/axe'}
+
+# 騎士の斧
+execute if data block ~ ~ ~ {Items: \
+    [\
+        {Slot: 0b, components: {"minecraft:custom_data": {data: {rarity: 2b}}}, count: 1},\
+        {Slot: 1b, components: {"minecraft:repair_cost": 71001}, count: 1},\
+        {Slot: 3b, components: {"minecraft:repair_cost": 72000}, count: 3},\
+        {Slot: 4b, components: {"minecraft:repair_cost": 70000}, count: 1},\
+        {Slot: 7b, components: {"minecraft:repair_cost": 70000}, count: 1},\
+    ]\
+} run return run function crafting:craft/weapon/item {s: '2/axe'}
+
+# 焔晶の斧
+execute if data block ~ ~ ~ {Items: \
+    [\
+        {Slot: 0b, components: {"minecraft:repair_cost": 70702}, count: 1},\
+        {Slot: 1b, components: {"minecraft:repair_cost": 70203}, count: 1},\
+        {Slot: 3b, components: {"minecraft:repair_cost": 70203}, count: 1},\
+        {Slot: 4b, components: {"minecraft:repair_cost": 72001}, count: 2},\
+        {Slot: 7b, components: {"minecraft:repair_cost": 72001}, count: 2},\
+    ]\
+} run return run function crafting:craft/weapon/item {s: '3/axe'}
+
+# コアヘルム
+execute if data block ~ ~ ~ {Items: \
+    [\
+        {Slot: 0b, components: {"minecraft:custom_data": {data: {rarity: 2b}}}, count: 1},\
+        {Slot: 1b, components: {"minecraft:custom_data": {data: {rarity: 2b}}}, count: 1},\
+        {Slot: 2b, components: {"minecraft:repair_cost": 1002}, count: 3},\
+        {Slot: 3b, components: {"minecraft:custom_data": {data: {rarity: 2b}}}, count: 1},\
+        {Slot: 5b, components: {"minecraft:custom_data": {data: {rarity: 2b}}}, count: 1},\
+    ]\
+} run return run function crafting:craft/weapon/item {s: '2/head'}
+
+# 焔晶のヘルメット
+execute if data block ~ ~ ~ {Items: \
+    [\
+        {Slot: 0b, components: {"minecraft:repair_cost": 1003}, count: 1},\
+        {Slot: 1b, components: {"minecraft:repair_cost": 1003}, count: 1},\
+        {Slot: 2b, components: {"minecraft:repair_cost": 70201}, count: 1},\
+        {Slot: 3b, components: {"minecraft:repair_cost": 1003}, count: 1},\
+        {Slot: 5b, components: {"minecraft:repair_cost": 1003}, count: 1},\
+    ]\
+} run return run function crafting:craft/weapon/item {s: '3/head'}
+
 # どれにも一致しないなら失敗処理
 function crafting:fail
