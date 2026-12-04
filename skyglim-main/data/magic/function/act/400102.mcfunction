@@ -5,7 +5,7 @@
 ###* 
 
 ###? 敵いるかチェック
-execute unless entity @e[predicate=entity:entity_enemy,distance=..12] run return run function magic:check/fail-noenemy
+execute unless entity @e[predicate=entity:entity_enemy,distance=..15] run return run function magic:check/fail-noenemy
 
 ###? MP 減らす
 scoreboard players operation @s[tag=!failed] CurrentMP -= req_mp _

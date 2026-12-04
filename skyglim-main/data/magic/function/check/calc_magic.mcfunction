@@ -38,6 +38,7 @@ execute if score @s occupation matches 4 run data modify storage km_solver: vars
     # 各種倍率
         # 魔法・ブースト (+20%)
             execute if predicate magic:is_magic_boost.1 run scoreboard players add _ _ 20
+            execute if predicate magic:is_magic_boost.2 run scoreboard players add _ _ 50
 
         # アイテム
             # reset

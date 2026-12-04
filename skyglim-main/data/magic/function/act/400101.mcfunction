@@ -11,8 +11,8 @@ scoreboard players operation @s CurrentMP -= req_mp _
 
 ###? 実行部分
 # 自分には +2000, 周りには +1000
-scoreboard players add @s CurrentHealth 2500
-scoreboard players add @a[distance=..5.0] CurrentHealth 1500
+scoreboard players add @s CurrentHealth 6000
+scoreboard players add @a[distance=..5.0] CurrentHealth 2000
 
 # 魔術師なら追加で +750
 execute if score @s occupation matches 4 run scoreboard players add @a[distance=..5.0] CurrentHealth 750
