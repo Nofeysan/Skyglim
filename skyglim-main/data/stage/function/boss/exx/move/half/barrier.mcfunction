@@ -36,7 +36,7 @@ summon minecraft:wither_skeleton ~ ~ ~ \
                                     \
                                     "xp": 118,\
                                     \
-                                    "lore": "entity.stage.11.boss.bariier.lore",\
+                                    "lore": "entity.stage.11.boss.barrier.lore",\
                                     \
                                     "loot": "11/barrier"\
                                 }\

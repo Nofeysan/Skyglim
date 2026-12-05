@@ -29,7 +29,9 @@ execute as @n[type=minecraft:armor_stand, tag=400204] at @s run damage @n[tag=ta
 
 # 演出
 execute at @n[tag=target] run playsound minecraft:entity.dragon_fireball.explode voice @a ~ ~ ~ 0.7 2
+execute at @n[tag=target] run playsound minecraft:entity.chicken.death voice @a ~ ~ ~ 0.1 2
 execute at @n[tag=target] run particle minecraft:lava ~ ~ ~ 0.2 1 0.2 1 30
+execute at @n[tag=target] run particle minecraft:dust{color: 11939409, scale: 1.2} ~ ~0.5 ~ 0.7 1.2 0.7 0.2 240
 
 # (攻撃)魔法使いました。
 scoreboard players set @s UseMagicCheck 2 

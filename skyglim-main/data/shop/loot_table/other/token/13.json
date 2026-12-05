@@ -14,7 +14,7 @@
                             "name": [
                                 [
                                     { "translate": "token.13.name", "color": "#d6adff", "italic": false, "bold": false },
-                                    { "translate": "token.shop.title", "color": "#94d3e6" }
+                                    { "translate": "", "color": "#94d3e6" }
                                 ]
                             ]
                         },

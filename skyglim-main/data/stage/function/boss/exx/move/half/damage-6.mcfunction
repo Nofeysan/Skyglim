@@ -5,7 +5,7 @@
 # 
 
 # damage
-scoreboard players operation _ _ = $5 exx.updown
+scoreboard players operation _ _ = $6 exx.updown
 function stage:boss/exx/move/half/damage-updown
 
 # title (1 -> 2)

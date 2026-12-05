@@ -10,9 +10,9 @@
         execute if score s12 BossMoves matches 200 as @a[distance=..75] at @s run playsound minecraft:entity.item.pickup voice @s ~ ~ ~ 1.2 1
 
     # target の直上に tp
+        execute if score s12 BossMoves matches 220..278 run tp @s @n[type=minecraft:item, tag=gimmick.s12.tp]
         execute if score s12 BossMoves matches 220 unless score $s12.boss.half _ matches 1 run function entity:aec_manager/summon/.cyl {r: 7, t: 60, dmg: 45, str: 32, id: 122}
         execute if score s12 BossMoves matches 220 if score $s12.boss.half _ matches 1 run function entity:aec_manager/summon/.cyl {r: 9, t: 60, dmg: 48, str: 35, id: 122}
-        execute if score s12 BossMoves matches 220..278 run tp @s @n[type=minecraft:item, tag=gimmick.s12.tp]
         execute if score s12 BossMoves matches 220..278 as @a[distance=..75] at @s run playsound minecraft:entity.experience_orb.pickup voice @s ~ ~ ~ 0.4 2
 
 # break

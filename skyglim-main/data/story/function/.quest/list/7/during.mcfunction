@@ -9,4 +9,4 @@
 
 # check
     scoreboard players enable @s story.trigger
-    tellraw @s [{translate: "quest.comp.check", color: '#42ffff', click_event: {action: "run_command", command: "trigger story.trigger set 1001"}}]
+    tellraw @s [{translate: "quest.comp.check", color: '#42ffff', click_event: {action: "run_command", command: "trigger story.trigger set 1007"}}]

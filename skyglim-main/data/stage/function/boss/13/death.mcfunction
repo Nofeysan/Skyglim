@@ -5,7 +5,7 @@
 # 
 
 # loot
-execute at @a[distance=..80] run loot spawn ~ ~ ~ loot entity:mob_drop/12/boss
+execute at @a[distance=..80] run loot spawn ~ ~ ~ loot entity:mob_drop/13/boss
 
 # kill
 effect give @e[predicate=entity:entity_enemy, distance=..80] minecraft:wind_charged 1 100

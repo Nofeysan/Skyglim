@@ -20,7 +20,7 @@ function entity:spawner/set {id: 'stage/ex4/19', xyz: '10199 36 -408', block: 'b
 function entity:spawner/set {id: 'stage/ex4/19', xyz: '10204 39 -432', block: 'iron_block'}
 function entity:spawner/set {id: 'stage/ex4/19', xyz: '10211 40 -443', block: 'obsidian'}
 function entity:spawner/set {id: 'stage/ex4/19', xyz: '10201 39 -448', block: 'iron_block'}
-function entity:spawner/set {id: 'stage/ex4/19', xyz: '10204 46 -440', block: 'obsidian'}
+function entity:spawner/set {id: 'stage/ex4/19', xyz: '10204 45 -440', block: 'obsidian'}
 function entity:spawner/set {id: 'stage/ex4/19', xyz: '10204 52 -440', block: 'bedrock'}
 
 fill 10203 54 -447 10205 52 -447 minecraft:iron_block

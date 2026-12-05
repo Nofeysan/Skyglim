@@ -10,6 +10,7 @@ execute unless score _ CanTalkWithMe matches 1.. if score $avelian_talks story.p
 
 # quest
     execute if score $quest.7 quest.check matches 1.. run return run function story:.quest/list/7/root
+    execute if score $quest.7 quest.check matches -1 run return run function story:.quest/list/7/root
 
 # reset
 data modify storage temp: talk set value {id: 1, name: "avelian"}

@@ -30,8 +30,12 @@ execute as @n[type=minecraft:armor_stand, tag=401007] at @s as @n[predicate=enti
 execute as @n[type=minecraft:armor_stand, tag=401007] at @s run damage @n[tag=target] 100 minecraft:magic by @s
 
 # 演出
-execute at @n[tag=target] run playsound minecraft:entity.dragon_fireball.explode voice @a ~ ~ ~ 0.7 2
-execute at @n[tag=target] run particle minecraft:lava ~ ~ ~ 0.2 1 0.2 1 30
+execute at @n[tag=target] run playsound minecraft:entity.firework_rocket.blast voice @a ~ ~ ~ 1.4 1
+execute at @n[tag=target] run playsound minecraft:item.axe.wax_off voice @a ~ ~ ~ 1.4 2
+execute at @n[tag=target] run playsound minecraft:item.trident.return voice @a ~ ~ ~ 1.4 2
+execute at @n[tag=target] run particle minecraft:end_rod ~ ~ ~ 0.2 2 0.2 0.3 60
+execute at @n[tag=target] run particle minecraft:dust{color: 16765500, scale: 1.2} ~ ~ ~ 0.2 3 0.2 0.3 240
+execute at @n[tag=target] run particle minecraft:dust{color: 11636988, scale: 1.2} ~ ~ ~ 0.7 1.2 0.7 0.3 240
 
 # (攻撃)魔法使いました。
 scoreboard players set @s UseMagicCheck 2 

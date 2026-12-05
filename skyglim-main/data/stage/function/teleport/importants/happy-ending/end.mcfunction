@@ -32,8 +32,6 @@
 
     scoreboard players set $happy_ending_done _ 1
 
-    tp @a 46 53 197 0 0
-
 # quest 設定
     scoreboard players set $quest.7 quest.check 1
 

@@ -46,12 +46,12 @@ $summon minecraft:spawner_minecart ~ ~ ~ \
                             CustomName: {translate: "entity.stage.ex7.1.name", color: "#ffffff", italic: false},\
                             data: {\
                                 "status": {\
-                                    "max_hp": $(hp),\
-                                    "current_hp": $(hp),\
+                                    "max_hp": $(hp1),\
+                                    "current_hp": $(hp1),\
                                     \
-                                    "dmg": $(dmg),\
-                                    "str": $(str),\
-                                    "def": $(def),\
+                                    "dmg": $(dmg1),\
+                                    "str": $(str1),\
+                                    "def": $(def1),\
                                     \
                                     "xp": 274,\
                                     \
@@ -164,12 +164,12 @@ $summon minecraft:spawner_minecart ~ ~ ~ \
                             CustomName: {translate: "entity.stage.ex7.2.name", color: "#ffffff", italic: false},\
                             data: {\
                                 "status": {\
-                                    "max_hp": $(hp),\
-                                    "current_hp": $(hp),\
+                                    "max_hp": $(hp2),\
+                                    "current_hp": $(hp2),\
                                     \
-                                    "dmg": $(dmg),\
-                                    "str": $(str),\
-                                    "def": $(def),\
+                                    "dmg": $(dmg2),\
+                                    "str": $(str2),\
+                                    "def": $(def2),\
                                     \
                                     "xp": 274,\
                                     \

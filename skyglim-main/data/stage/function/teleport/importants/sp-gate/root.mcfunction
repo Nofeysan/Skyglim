@@ -12,7 +12,7 @@
     execute unless score $sp.gate.open.cyan _ matches 1 positioned 10057 61 -60 if entity @s[distance=..4] run return run function stage:teleport/importants/sp-gate/gate/cyan
     execute unless score $sp.gate.open.pink _ matches 1 positioned 10793 185 77 if entity @s[distance=..4] run return run function stage:teleport/importants/sp-gate/gate/pink
     execute unless score $sp.gate.open.magenta _ matches 1 positioned 8034 75 -124 if entity @s[distance=..4] run return run function stage:teleport/importants/sp-gate/gate/magenta
-    execute unless score $sp.gate.open.black _ matches 1 positioned 6983 56 -17 if entity @s[distance=..4] run return run function stage:teleport/importants/sp-gate/gate/magenta
+    execute unless score $sp.gate.open.black _ matches 1 positioned 6983 56 -17 if entity @s[distance=..4] run return run function stage:teleport/importants/sp-gate/gate/black
 
 # どれにも合致しなければ fail
     function stage:teleport/importants/sp-gate/fail

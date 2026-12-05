@@ -5,7 +5,7 @@
 # 
 
 # fill
-    fill 6982 56 -16 6984 55 -18 minecraft:air destroy
+    fill 8035 77 -125 8037 75 -123 minecraft:air destroy
 
 # perform
     execute as @a at @s run playsound minecraft:entity.player.levelup voice @s ~ ~ ~ 0.7 1.2

@@ -5,7 +5,7 @@
 # 
 
 # already?
-execute if score $s16.boss.first _ matches 1 run return fail
+execute if score $s16.boss.slain _ matches 1 run return fail
 
 # forceload add
 forceload add 9550 -468 9478 -540

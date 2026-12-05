@@ -11,4 +11,4 @@
     $execute if score _ _ matches 1 run function entity:spawner/stage/ex4/11 {xyz: '$(xyz)'}
     $execute if score _ _ matches 2 run function entity:spawner/stage/ex4/12 {xyz: '$(xyz)'}
     $execute if score _ _ matches 3 run function entity:spawner/stage/ex4/13 {xyz: '$(xyz)'}
-    $execute if score _ _ matches 3 run function entity:spawner/stage/ex4/14 {xyz: '$(xyz)'}
+    $execute if score _ _ matches 4 run function entity:spawner/stage/ex4/14 {xyz: '$(xyz)'}
