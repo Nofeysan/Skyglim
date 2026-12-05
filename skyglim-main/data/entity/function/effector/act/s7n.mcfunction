@@ -11,7 +11,10 @@
     execute if score _ _ matches 0..69 run return fail
 
 #+ act
-    execute at @a[distance=..20] run function entity:aec_manager/summon/.square {r: 9, t: 60, dmg: 33, str: 27, id: 10700}
+    execute if score _ difficulty matches 1 at @a[distance=..20] run function entity:aec_manager/summon/.square {r: 9, t: 60, dmg: 27, str: 22, id: 10701}
+    execute if score _ difficulty matches 2 at @a[distance=..20] run function entity:aec_manager/summon/.square {r: 9, t: 60, dmg: 30, str: 22, id: 10701}
+    execute if score _ difficulty matches 3 at @a[distance=..20] run function entity:aec_manager/summon/.square {r: 9, t: 60, dmg: 32, str: 23, id: 10701}
+    execute if score _ difficulty matches 4 at @a[distance=..20] run function entity:aec_manager/summon/.square {r: 9, t: 60, dmg: 33, str: 24, id: 10701}
     playsound minecraft:item.trident.throw voice @a ~ ~ ~ 1.2 1.5
 
 # reset

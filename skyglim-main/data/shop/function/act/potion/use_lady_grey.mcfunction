@@ -11,6 +11,7 @@ effect clear @s minecraft:luck
 scoreboard players add @s CurrentHealth 10000
 
 # 通知と音
-execute at @s run playsound minecraft:block.brewing_stand.brew voice @s ~ ~ ~ 1 1
+    execute at @s run playsound minecraft:entity.experience_orb.pickup voice @s ~ ~ ~ 1.2 1
+    execute at @s run particle minecraft:dust{color: 15039709, scale: 1.6} ~ ~0.5 ~ 0.7 1.2 0.7 0 220
 
 tellraw @s [{text: "* HP +100",color: "gray"}]

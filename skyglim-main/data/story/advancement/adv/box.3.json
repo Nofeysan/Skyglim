@@ -9,11 +9,11 @@
             }
         },
         "title": {
-            "translate": "advancement.skyglim.box.2.name",
+            "translate": "advancement.skyglim.box.3.name",
             "color": "#fff6fe"
         },
         "description": {
-            "translate": "advancement.skyglim.box.2.lore",
+            "translate": "advancement.skyglim.box.3.lore",
             "color": "#fff6fe"
         },
         "announce_to_chat": true,

@@ -11,36 +11,10 @@
                         {
                             "function": "minecraft:set_name",
                             "name": {
-                                "translate": "quest.7.book.name",
-                                "color": "#94d3e6",
+                                "translate": "ending.replay.book.name",
+                                "color": "#beff77",
                                 "italic": false
                             }
-                        },
-                        {
-                            "function": "minecraft:set_lore",
-                            "lore": [
-                                {
-                                    "text": "",
-                                    "color": "dark_gray",
-                                    "italic": false
-                                },
-                                {
-                                    "translate": "quest.7.book.lore.1",
-                                    "color": "#ffffff",
-                                    "italic": false
-                                },
-                                {
-                                    "translate": "quest.7.book.lore.2",
-                                    "color": "#ffffff",
-                                    "italic": false
-                                },
-                                {
-                                    "translate": "common.lore.line.2",
-                                    "color": "dark_gray",
-                                    "italic": false
-                                }
-                            ],
-                            "mode": "replace_all"
                         },
                         {
                             "function": "minecraft:set_components",
