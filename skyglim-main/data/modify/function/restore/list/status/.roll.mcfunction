@@ -6,6 +6,7 @@
 
 # item check
     scoreboard players set $dispensing _ 0
+    scoreboard players set $dispensing_act _ 0
     execute if data entity @s equipment.offhand run function modify:restore/list/dispensing/root
 
 # 0: 通常

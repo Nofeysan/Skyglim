@@ -91,6 +91,5 @@
     # 8: end (tp to home)
         execute if score $normal_ending _ matches 3770 run effect give @a minecraft:blindness 8 0 true
         execute if score $normal_ending _ matches 3770 run title @a times 0 80 20
-        execute if score $normal_ending _ matches 3770 run title @a title ""
-        execute if score $normal_ending _ matches 3770 run title @a subtitle {text: 'Thank you for playing...?', underlined: true, color: '#c5edff', italic: true}
+        execute if score $normal_ending _ matches 3770 run title @a title {text: 'Thank you for playing...?', underlined: true, color: '#c5edff', italic: true}
         execute if score $normal_ending _ matches 3850 run function stage:teleport/importants/normal-ending/end

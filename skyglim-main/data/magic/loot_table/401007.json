@@ -39,7 +39,7 @@
                             "color": "gray"
                         },
                         {
-                            "text": "+62",
+                            "text": "+74",
                             "color": "#55ff55"
                         }
                     ],
@@ -159,7 +159,7 @@
                             "function": "minecraft:set_custom_data",
                             "tag": {
                                 "status": {
-                                    "damage": 62,
+                                    "damage": 74,
                                     "hp": 0,
                                     "str": 0,
                                     "cc": 0,
@@ -252,7 +252,7 @@
                                         "minecraft:repair_cost": 401007,
                                         "minecraft:custom_data": {
                                             "status": {
-                                                "damage": 62,
+                                                "damage": 74,
                                                 "hp": 0,
                                                 "str": 0,
                                                 "cc": 0,

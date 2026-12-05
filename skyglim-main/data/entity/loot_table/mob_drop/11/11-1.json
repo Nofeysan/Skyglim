@@ -47,18 +47,13 @@
             "entries": [
                 {
                     "type": "minecraft:loot_table",
-                    "value": "entity:mob_drop/9/restore/.all",
-                    "weight": 475
-                },
-                {
-                    "type": "minecraft:loot_table",
                     "value": "entity:mob_drop/10/restore/.all-r",
-                    "weight": 350
+                    "weight": 65
                 },
                 {
                     "type": "minecraft:loot_table",
                     "value": "entity:mob_drop/11/restore/.all-e",
-                    "weight": 175
+                    "weight": 35
                 }
             ],
             "conditions": [

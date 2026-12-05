@@ -207,8 +207,8 @@ execute if data block ~ ~ ~ {Items: \
 execute if data block ~ ~ ~ {Items: \
     [\
         {Slot: 0b, components: {"minecraft:custom_data": {data: {rarity: 2b}}}, count: 1},\
-        {Slot: 1b, components: {"minecraft:custom_data": {data: {rarity: 2b}}}, count: 1},\
-        {Slot: 2b, components: {"minecraft:repair_cost": 1002}, count: 3},\
+        {Slot: 1b, components: {"minecraft:repair_cost": 1002}, count: 3},\
+        {Slot: 2b, components: {"minecraft:custom_data": {data: {rarity: 2b}}}, count: 1},\
         {Slot: 3b, components: {"minecraft:custom_data": {data: {rarity: 2b}}}, count: 1},\
         {Slot: 5b, components: {"minecraft:custom_data": {data: {rarity: 2b}}}, count: 1},\
     ]\
