@@ -26,13 +26,13 @@ data modify block ~ ~-1 ~ Items[{Slot: 13b}].components."minecraft:lore" append 
 scoreboard players set rolls Temp 0
 scoreboard players set rolls_total Temp 0
 
-scoreboard players set base Temp 224
+scoreboard players set base Temp 210
 function modify:restore/list/status/dmg
 
 #scoreboard players set base Temp 
 #function modify:restore/list/status/hp
 
-scoreboard players set base Temp 127
+scoreboard players set base Temp 129
 function modify:restore/list/status/str
 
 #scoreboard players set base Temp 
@@ -65,7 +65,7 @@ data modify storage modify: restore.name set value 'stage.ex3.m-axe.3.name'
 function modify:restore/list/nums/type/axe {id: "iron_axe"}
 
 # エンチャント追加
-data modify block ~ ~-1 ~ Items[{Slot:13b}].components."minecraft:enchantments" merge value {"item:random_posion": 1}
+data modify block ~ ~-1 ~ Items[{Slot: 13b}].components."minecraft:enchantments" merge value {"item:random_poison": 1}
 
 #* もし avg. が 80 以上なら glint 付与
 execute if score rolls_total Temp matches 80.. run data modify block ~ ~-1 ~ Items[{Slot: 13b}].components."minecraft:enchantment_glint_override" set value true

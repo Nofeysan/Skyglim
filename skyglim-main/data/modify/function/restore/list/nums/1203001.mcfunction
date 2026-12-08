@@ -65,7 +65,7 @@ data modify storage modify: restore.name set value 'stage.ex3.m-s.sword.1.name'
 function modify:restore/list/nums/type/s.sword {id: "feather"}
 
 # エンチャント追加
-data modify block ~ ~-1 ~ Items[{Slot:13b}].components."minecraft:enchantments" merge value {"item:random_effect": 1}
+data modify block ~ ~-1 ~ Items[{Slot: 13b}].components."minecraft:enchantments" merge value {"item:random_effect": 1}
 
 # custom_model_data
 data modify block ~ ~-1 ~ Items[{Slot: 13b}].components."minecraft:custom_model_data".strings set value ["s.s.iron"]

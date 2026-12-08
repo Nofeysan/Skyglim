@@ -26,13 +26,13 @@ data modify block ~ ~-1 ~ Items[{Slot: 13b}].components."minecraft:lore" append 
 scoreboard players set rolls Temp 0
 scoreboard players set rolls_total Temp 0
 
-scoreboard players set base Temp 203
+scoreboard players set base Temp 196
 function modify:restore/list/status/dmg
 
 scoreboard players set base Temp 16
 function modify:restore/list/status/hp
 
-scoreboard players set base Temp 150
+scoreboard players set base Temp 142
 function modify:restore/list/status/str
 
 #scoreboard players set base Temp 
@@ -65,7 +65,7 @@ data modify storage modify: restore.name set value 'stage.ex3.m-axe.1.name'
 function modify:restore/list/nums/type/axe {id: "netherite_axe"}
 
 # エンチャント追加
-data modify block ~ ~-1 ~ Items[{Slot:13b}].components."minecraft:enchantments" merge value {"item:random_slow": 1}
+data modify block ~ ~-1 ~ Items[{Slot: 13b}].components."minecraft:enchantments" merge value {"item:random_slow": 1}
 
 #* もし avg. が 80 以上なら glint 付与
 execute if score rolls_total Temp matches 80.. run data modify block ~ ~-1 ~ Items[{Slot: 13b}].components."minecraft:enchantment_glint_override" set value true

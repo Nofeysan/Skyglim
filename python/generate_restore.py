@@ -36,11 +36,10 @@ def getItemId(rarity, type, count, stage):
     item_type = ["sword", "s.sword", "axe", "head", "chest", "legs", "boots", "", "shard", "crossbow", "bow", ""]
 
     return "stage." + stage + "." + rarity_head[rarity -1] + item_type[type -1] + "." + str(count) + ".name"
-
 #+#################
 
 ###% generate ###
-def createLines(id, stats, rarity, type, count, macro, model, trim, dyedcolor):
+def createLines(id, stats, rarity, type, count, macro, model, trim, dyedcolor, enc, attribute):
     lines = []
     
     # header
@@ -104,6 +103,16 @@ def createLines(id, stats, rarity, type, count, macro, model, trim, dyedcolor):
     ]
     
     lines.append(type_list[type])
+
+    # enchant
+    if not(enc == False):
+        lines.append(f'\n\n# エンチャント追加')
+        lines.append(f'\ndata modify block ~ ~-1 ~ Items[{{Slot: 13b}}].components."minecraft:enchantments" merge value {enc}')
+
+    # attribute
+    if not(attribute == False):
+        lines.append(f'\n\n# attribute')
+        lines.append(f'\ndata modify block ~ ~-1 ~ Items[{{Slot:13b}}].components."minecraft:attribute_modifiers" append value {attribute}')
     
     # custom_model_data
     if not(model == False):
@@ -155,6 +164,8 @@ for stage, data_list in item_database.items():
         __model__ = data.get("model", False)
         __trim__ = data.get("trim", False)
         __dyedcolor__ = data.get("color", False)
+        __enchant__ = data.get("enchant", False)
+        __attribute__ = data.get("attribute", False)
     
         # path
         path = namespace_path + str(__id__) + ".mcfunction"
@@ -163,7 +174,7 @@ for stage, data_list in item_database.items():
         createdir(path)
         
         # output
-        output = createLines(__id__, __status__, __rarity__, __type__, __count__, __macro__, __model__, __trim__, __dyedcolor__)
+        output = createLines(__id__, __status__, __rarity__, __type__, __count__, __macro__, __model__, __trim__, __dyedcolor__, __enchant__, __attribute__)
         
         # 書き込み
         with open(path, 'w', encoding= 'utf-8') as f:

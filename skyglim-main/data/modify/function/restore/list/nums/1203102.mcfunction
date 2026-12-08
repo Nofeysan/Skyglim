@@ -26,13 +26,13 @@ data modify block ~ ~-1 ~ Items[{Slot: 13b}].components."minecraft:lore" append 
 scoreboard players set rolls Temp 0
 scoreboard players set rolls_total Temp 0
 
-scoreboard players set base Temp 243
+scoreboard players set base Temp 237
 function modify:restore/list/status/dmg
 
 #scoreboard players set base Temp 
 #function modify:restore/list/status/hp
 
-scoreboard players set base Temp 107
+scoreboard players set base Temp 100
 function modify:restore/list/status/str
 
 scoreboard players set base Temp 8
@@ -65,7 +65,7 @@ data modify storage modify: restore.name set value 'stage.ex3.m-axe.2.name'
 function modify:restore/list/nums/type/axe {id: "feather"}
 
 # エンチャント追加
-data modify block ~ ~-1 ~ Items[{Slot:13b}].components."minecraft:enchantments" merge value {"item:random_effect": 1}
+data modify block ~ ~-1 ~ Items[{Slot: 13b}].components."minecraft:enchantments" merge value {"item:random_effect": 1}
 
 # custom_model_data
 data modify block ~ ~-1 ~ Items[{Slot: 13b}].components."minecraft:custom_model_data".strings set value ["1203102"]
