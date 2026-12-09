@@ -58,7 +58,7 @@
                                         "color": "gray"
                                     },
                                     {
-                                        "text": "+54",
+                                        "text": "+57",
                                         "color": "#55ff55"
                                     }
                                 ],
@@ -119,7 +119,7 @@
                                 "status": {
                                     "damage": 40,
                                     "hp": 0,
-                                    "str": 54,
+                                    "str": 57,
                                     "cc": 0,
                                     "cd": 35,
                                     "def": 0,

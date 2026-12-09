@@ -39,7 +39,7 @@
                                         "color": "gray"
                                     },
                                     { 
-                                        "text": "+131",
+                                        "text": "+129",
                                         "color": "#55ff55"
                                     }
                                 ],
@@ -117,7 +117,7 @@
                             "function": "minecraft:set_custom_data",
                             "tag": {
                                 "status": {
-                                    "damage": 131,
+                                    "damage": 129,
                                     "hp": 0,
                                     "str": 101,
                                     "cc": 0,

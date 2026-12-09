@@ -39,7 +39,7 @@
                                         "color": "gray"
                                     },
                                     { 
-                                        "text": "+25",
+                                        "text": "+36",
                                         "color": "#55ff55"
                                     }
                                 ],
@@ -58,7 +58,7 @@
                                         "color": "gray"
                                     },
                                     {
-                                        "text": "+12",
+                                        "text": "+17",
                                         "color": "#55ff55"
                                     }
                                 ],
@@ -118,11 +118,11 @@
                             "tag": {
                                 "status": {
                                     "damage": 0,
-                                    "hp": 25,
+                                    "hp": 36,
                                     "str": 0,
                                     "cc": 0,
                                     "cd": 0,
-                                    "def": 12,
+                                    "def": 17,
                                     "spd": 4,
                                     "mp": 0,
                                     "luck": 0
