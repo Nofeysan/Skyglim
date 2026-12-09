@@ -13,13 +13,21 @@ $dialog show @s \
     },\
     "body": {\
         "type": "minecraft:plain_message",\
-        "contents": {\
-            "text": "◆ テレポート先を選択してください ◆",\
-            "color": "#fff6fe",\
-            "underlined": true\
-        }\
+        "contents": [\
+            {\
+                "text": "◆ テレポート先を選択してください ◆",\
+                "color": "#fff6fe",\
+                "underlined": true\
+            },\
+            {\
+                "text": "\n\nEsc で戻る (アイテムは戻りません)",\
+                "color": "#c8c3dc",\
+                "underlined": false\
+            }\
+        ]\
     },\
     "after_action": "close",\
     "pause": true,\
+    "columns": 1,\
     "actions": $(tplist)\
 }

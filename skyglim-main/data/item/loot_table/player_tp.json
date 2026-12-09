@@ -14,7 +14,7 @@
                             "name": [
                                 {
                                     "translate": "item.player_tp.name",
-                                    "color": "#fff6fe",
+                                    "color": "#beff77",
                                     "italic": false,
                                     "bold": false
                                 }
@@ -73,7 +73,6 @@
                         {
                             "function": "minecraft:set_components",
                             "components": {
-                                "minecraft:item_model": "minecraft:heart_of_the_sea",
                                 "minecraft:enchantment_glint_override": true,
                                 "minecraft:attribute_modifiers": [
                                     {
@@ -105,6 +104,10 @@
                                             ]
                                         }
                                     ]
+                                },
+                                "minecraft:use_cooldown": {
+                                    "seconds": 30.0,
+                                    "cooldown_group": "player_tp"
                                 }
                             }
                         }

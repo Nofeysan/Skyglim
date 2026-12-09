@@ -50,6 +50,6 @@ tp @s 102 96 -311 0 0
 gamemode adventure
 execute unless entity @s[tag=debug] run clear @s
 
-    tellraw @a [{text: "◆ ", color: '#2887ff'}, {text: '-\uf200-\uf200-\uf200-\uf200-\uf200-\uf200-\uf200-\uf200-\uf200-\uf200-\uf200-\uf200-\uf200-\uf200-\uf200-\uf200-\uf200-\uf200-\uf200-\uf200-\uf200-\uf200-\uf200-\uf200-\uf200-\uf200-\uf200-\uf200-\uf200-\uf200-\uf200-\uf200-\uf200-\uf200-', color: '#c5edff'}]
-    tellraw @a {text: "\uf104[!] ステータスの初期設定が完了しました。", color: "#beff77"}
-    tellraw @a [{text: '-\uf200-\uf200-\uf200-\uf200-\uf200-\uf200-\uf200-\uf200-\uf200-\uf200-\uf200-\uf200-\uf200-\uf200-\uf200-\uf200-\uf200-\uf200-\uf200-\uf200-\uf200-\uf200-\uf200-\uf200-\uf200-\uf200-\uf200-\uf200-\uf200-\uf200-\uf200-\uf200-\uf200-\uf200-', color: '#c5edff'}, {text: " ◆", color: '#2887ff'}]
+    tellraw @s [{text: "◆ ", color: '#2887ff'}, {text: '-\uf200-\uf200-\uf200-\uf200-\uf200-\uf200-\uf200-\uf200-\uf200-\uf200-\uf200-\uf200-\uf200-\uf200-\uf200-\uf200-\uf200-\uf200-\uf200-\uf200-\uf200-\uf200-\uf200-\uf200-\uf200-\uf200-\uf200-\uf200-\uf200-\uf200-\uf200-\uf200-\uf200-\uf200-', color: '#c5edff'}]
+    tellraw @s {text: "\uf104[!] ステータスの初期設定が完了しました。", color: "#beff77"}
+    tellraw @s [{text: '-\uf200-\uf200-\uf200-\uf200-\uf200-\uf200-\uf200-\uf200-\uf200-\uf200-\uf200-\uf200-\uf200-\uf200-\uf200-\uf200-\uf200-\uf200-\uf200-\uf200-\uf200-\uf200-\uf200-\uf200-\uf200-\uf200-\uf200-\uf200-\uf200-\uf200-\uf200-\uf200-\uf200-\uf200-', color: '#c5edff'}, {text: " ◆", color: '#2887ff'}]

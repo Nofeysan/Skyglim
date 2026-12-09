@@ -11,4 +11,5 @@
 
 # 再帰する
     data remove storage items: tp.list[0]
-    execute if data storage items: tp.list run function item:player_tp/macro/root
+    scoreboard players remove $players _ 1
+    execute if score $players _ matches 1.. run function item:player_tp/macro/root
