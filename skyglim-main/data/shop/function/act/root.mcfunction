@@ -35,3 +35,6 @@ execute if predicate shop:potion/use_story_star run function story:0-tutorial/us
 
 # 帰還アイテム用
 execute if predicate shop:potion/use_return_pearl run function stage:player/return/root
+
+# 不思議なチケット
+execute if score _ _ matches 32 run function item:player_tp/use

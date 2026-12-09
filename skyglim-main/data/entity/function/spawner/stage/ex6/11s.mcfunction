@@ -8,7 +8,7 @@ $summon minecraft:spawner_minecart ~ ~ ~ \
 {\
     Delay: 0,\
     \
-    MinSpawnDelay: 300,\
+    MinSpawnDelay: 400,\
     MaxSpawnDelay: 750,\
     SpawnCount: 2,\
     SpawnRange: 4,\
