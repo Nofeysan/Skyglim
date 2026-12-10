@@ -78,7 +78,7 @@
                             "italic": false
                         },
                         {
-                            "text": "50",
+                            "text": "40",
                             "color": "#bce2e8"
                         }
                     ],
@@ -129,7 +129,7 @@
                             "function": "minecraft:set_custom_data",
                             "tag": {
                                 "status": {
-                                    "damage": 8,
+                                    "damage": 0,
                                     "hp": 0,
                                     "str": 0,
                                     "cc": 0,
@@ -154,7 +154,7 @@
                                         "mp": 0,
                                         "luck": 0
                                     },
-                                    "req_mp": {"i": 50},
+                                    "req_mp": {"i": 40},
                                     "mainhand": 1,
                                     "restore": -255,
                                     "enchantment": -255, 

@@ -39,7 +39,7 @@
                             "color": "gray"
                         },
                         {
-                            "text": "+74",
+                            "text": "+86",
                             "color": "#55ff55"
                         }
                     ],
@@ -159,7 +159,7 @@
                             "function": "minecraft:set_custom_data",
                             "tag": {
                                 "status": {
-                                    "damage": 74,
+                                    "damage": 86,
                                     "hp": 0,
                                     "str": 0,
                                     "cc": 0,
@@ -184,7 +184,7 @@
                                         "mp": 0,
                                         "luck": 0
                                     },
-                                    "req_mp": {"i": 50},
+                                    "req_mp": {"i": 28},
                                     "mainhand": 1,
                                     "restore": -255,
                                     "enchantment": -255, 
@@ -252,7 +252,7 @@
                                         "minecraft:repair_cost": 401007,
                                         "minecraft:custom_data": {
                                             "status": {
-                                                "damage": 74,
+                                                "damage": 86,
                                                 "hp": 0,
                                                 "str": 0,
                                                 "cc": 0,

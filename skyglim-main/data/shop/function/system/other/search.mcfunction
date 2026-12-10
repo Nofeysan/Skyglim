@@ -20,7 +20,6 @@ execute if items entity @s player.cursor *[repair_cost=230011] run function shop
 execute if items entity @s player.cursor *[repair_cost=230012] run function shop:system/.buy_check/id/230012
 execute if items entity @s player.cursor *[repair_cost=230013] run function shop:system/.buy_check/id/230013
 
-
 # カクテル (MP回復)
 execute if items entity @s player.cursor *[repair_cost=230020] run function shop:system/.buy_check/id/230020
 execute if items entity @s player.cursor *[repair_cost=230021] run function shop:system/.buy_check/id/230021
@@ -30,6 +29,9 @@ execute if items entity @s player.cursor *[repair_cost=230023] run function shop
 # 矢
 execute if items entity @s player.cursor *[repair_cost=230030] run function shop:system/.buy_check/id/230030
 execute if items entity @s player.cursor *[repair_cost=230031] run function shop:system/.buy_check/id/230031
+
+# 不思議なチケット
+execute if items entity @s player.cursor *[repair_cost=230032] run function shop:system/.buy_check/id/230032
 
 ###* アイテムを消しましょう
 clear @s *[\

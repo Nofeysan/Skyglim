@@ -108,7 +108,7 @@
                             "italic": false
                         },
                         {
-                            "text": "55",
+                            "text": "30",
                             "color": "#bce2e8"
                         }
                     ],
@@ -184,7 +184,7 @@
                                         "mp": 0,
                                         "luck": 0
                                     },
-                                    "req_mp": {"i": 55},
+                                    "req_mp": {"i": 30},
                                     "mainhand": 1,
                                     "restore": -255,
                                     "enchantment": -255, 
@@ -251,7 +251,7 @@
                                         "minecraft:repair_cost": 400102,
                                         "minecraft:custom_data": {
                                             "status": {
-                                                "damage": 68,
+                                                "damage": 91,
                                                 "hp": 0,
                                                 "str": 0,
                                                 "cc": 0,

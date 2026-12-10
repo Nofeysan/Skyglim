@@ -108,7 +108,7 @@
                             "italic": false
                         },
                         {
-                            "text": "55",
+                            "text": "28",
                             "color": "#bce2e8"
                         }
                     ],
@@ -184,7 +184,7 @@
                                         "mp": 0,
                                         "luck": 0
                                     },
-                                    "req_mp": {"i": 46},
+                                    "req_mp": {"i": 28},
                                     "mainhand": 1,
                                     "restore": -255,
                                     "enchantment": -255, 

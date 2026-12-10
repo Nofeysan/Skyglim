@@ -28,7 +28,7 @@
                                     {"text": "\uf102\uE008 ", "color": "#ffffff", "italic": false},
                                     {"translate": "common.status.dmg", "color": "#ff4141"},
                                     {"text": " \uE010 ","color": "gray"},
-                                    {"text": "+5", "color": "#55ff55"}
+                                    {"text": "+15", "color": "#55ff55"}
                                 ],
                                 [
                                     {"text": "\uf102\uE006 ", "color": "#ffffff", "italic": false},
@@ -85,7 +85,7 @@
                                         "italic": false
                                     },
                                     {
-                                        "text": "40",
+                                        "text": "13",
                                         "color": "#bce2e8"
                                     }
                                 ],
@@ -96,7 +96,7 @@
                                         "italic": false
                                     },
                                     {
-                                        "text": "3.00 sec.",
+                                        "text": "4.00 sec.",
                                         "color": "#bce2e8"
                                     }
                                 ],
