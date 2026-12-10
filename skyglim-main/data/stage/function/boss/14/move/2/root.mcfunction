@@ -13,7 +13,7 @@
         execute if score s14 BossMoves matches 200 run function stage:boss/14/move/2/summon
 
     # tp + sound
-        execute if score s14 BossMoves matches 200..239 run tp @s @n[type=minecraft:marker, tag=gimmick.break.s14]
+        execute if score s14 BossMoves matches 200..240 run tp @s @n[type=minecraft:marker, tag=gimmick.break.s14]
         execute if score s14 BossMoves matches 200 as @a at @s run playsound minecraft:block.note_block.bell voice @s ~ ~ ~ 0.7 1.0
         execute if score s14 BossMoves matches 220 as @a at @s run playsound minecraft:block.note_block.bell voice @s ~ ~ ~ 0.7 1.5
     
@@ -25,7 +25,7 @@
         execute if score s14 BossMoves matches 260 run function stage:boss/14/move/2/summon
 
     # tp + sound
-        execute if score s14 BossMoves matches 260..299 run tp @s @n[type=minecraft:marker, tag=gimmick.break.s14]
+        execute if score s14 BossMoves matches 260..300 run tp @s @n[type=minecraft:marker, tag=gimmick.break.s14]
         execute if score s14 BossMoves matches 260 as @a at @s run playsound minecraft:block.note_block.bell voice @s ~ ~ ~ 0.7 1.0
         execute if score s14 BossMoves matches 280 as @a at @s run playsound minecraft:block.note_block.bell voice @s ~ ~ ~ 0.7 1.5
     
@@ -37,7 +37,7 @@
         execute if score s14 BossMoves matches 320 run function stage:boss/14/move/2/summon
 
     # tp + sound
-        execute if score s14 BossMoves matches 320..359 run tp @s @n[type=minecraft:marker, tag=gimmick.break.s14]
+        execute if score s14 BossMoves matches 320..360 run tp @s @n[type=minecraft:marker, tag=gimmick.break.s14]
         execute if score s14 BossMoves matches 320 as @a at @s run playsound minecraft:block.note_block.bell voice @s ~ ~ ~ 0.7 1.0
         execute if score s14 BossMoves matches 340 as @a at @s run playsound minecraft:block.note_block.bell voice @s ~ ~ ~ 0.7 1.5
     
@@ -49,7 +49,7 @@
         execute if score s14 BossMoves matches 380 run function stage:boss/14/move/2/summon
 
     # tp + sound
-        execute if score s14 BossMoves matches 380..419 run tp @s @n[type=minecraft:marker, tag=gimmick.break.s14]
+        execute if score s14 BossMoves matches 380..420 run tp @s @n[type=minecraft:marker, tag=gimmick.break.s14]
         execute if score s14 BossMoves matches 380 as @a at @s run playsound minecraft:block.note_block.bell voice @s ~ ~ ~ 0.7 1.0
         execute if score s14 BossMoves matches 400 as @a at @s run playsound minecraft:block.note_block.bell voice @s ~ ~ ~ 0.7 1.5
     
@@ -61,7 +61,7 @@
         execute if score s14 BossMoves matches 440 run function stage:boss/14/move/2/summon
 
     # tp + sound
-        execute if score s14 BossMoves matches 440..479 run tp @s @n[type=minecraft:marker, tag=gimmick.break.s14]
+        execute if score s14 BossMoves matches 440..480 run tp @s @n[type=minecraft:marker, tag=gimmick.break.s14]
         execute if score s14 BossMoves matches 440 as @a at @s run playsound minecraft:block.note_block.bell voice @s ~ ~ ~ 0.7 1.0
         execute if score s14 BossMoves matches 460 as @a at @s run playsound minecraft:block.note_block.bell voice @s ~ ~ ~ 0.7 1.5
     

@@ -11,7 +11,7 @@
                         {
                             "function": "minecraft:set_name",
                             "name": {
-                                "translate": "magic.heal.2.name",
+                                "translate": "magic.heal.3.name",
                                 "color": "#92f3a4",
                                 "italic": false
                             }
@@ -39,7 +39,7 @@
                             "color": "gray"
                         },
                         {
-                            "text": "+7",
+                            "text": "+15",
                             "color": "#55ff55"
                         }
                     ],
@@ -58,7 +58,7 @@
                             "color": "gray"
                         },
                         {
-                            "text": "+7",
+                            "text": "+9",
                             "color": "#55ff55"
                         }
                     ],
@@ -77,7 +77,7 @@
                             "color": "gray"
                         },
                         {
-                            "text": "+24",
+                            "text": "+36",
                             "color": "#55ff55"
                         }
                     ],
@@ -93,13 +93,13 @@
                             "italic": false
                         },
                         {
-                            "translate": "magic.heal.2.magic",
+                            "translate": "magic.heal.3.magic",
                             "color": "#92f3a4"
                         }
                     ],
                     [
                         {
-                            "translate": "magic.heal.2.description",
+                            "translate": "magic.heal.3.description",
                             "color": "gray",
                             "italic": false
                         }
@@ -127,7 +127,7 @@
                             "italic": false
                         },
                         {
-                            "text": "28",
+                            "text": "40",
                             "color": "#bce2e8"
                         }
                     ],
@@ -148,12 +148,12 @@
                         "italic": false
                     },
                     {
-                        "translate": "magic.heal.2.lore.1",
+                        "translate": "magic.heal.3.lore.1",
                         "color": "#ffffff",
                         "italic": false
                     },
                     {
-                        "translate": "magic.heal.2.lore.2",
+                        "translate": "magic.heal.3.lore.2",
                         "color": "#ffffff",
                         "italic": false
                     },
