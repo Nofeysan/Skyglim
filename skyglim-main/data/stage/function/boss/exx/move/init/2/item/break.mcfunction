@@ -15,6 +15,8 @@
     execute if score _ difficulty matches 3 run effect give @a[distance=..1.5] minecraft:wind_charged 1 24
     execute if score _ difficulty matches 4 run effect give @a[distance=..1.5] minecraft:wind_charged 1 36
 
+    execute if score _ difficulty matches 2..4 run effect give @a[distance=..1.5] minecraft:bad_omen 4 0
+
 # AoE
     execute if score _ difficulty matches 1 run function entity:aec_manager/summon/.cyl {r: 5, t: 60, dmg: 92, str: 85, id: 291}
     execute if score _ difficulty matches 2 run function entity:aec_manager/summon/.cyl {r: 5, t: 60, dmg: 96, str: 89, id: 291}

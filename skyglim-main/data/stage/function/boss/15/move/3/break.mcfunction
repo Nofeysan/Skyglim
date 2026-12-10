@@ -19,5 +19,8 @@
     execute if score $s15.boss.half _ matches 1 if score _ difficulty matches 3 run effect give @a[distance=..1.5] minecraft:wind_charged 1 30
     execute if score $s15.boss.half _ matches 1 if score _ difficulty matches 4 run effect give @a[distance=..1.5] minecraft:wind_charged 1 50
 
+    execute if score $s15.boss.half _ matches 0 if score _ difficulty matches 2..4 run effect give @a[distance=..1.5] minecraft:bad_omen 5 0
+    execute if score $s15.boss.half _ matches 1 if score _ difficulty matches 2..4 run effect give @a[distance=..1.5] minecraft:bad_omen 7 0
+
 # kill
     kill @s

@@ -10,13 +10,15 @@
 scoreboard players operation @s CurrentMP -= req_mp _
 
 ###? 実行部分
-# 自分には +2000, 周りには +1000
-scoreboard players add @s CurrentHealth 4000
-scoreboard players add @a[distance=..5.0] CurrentHealth 1500
+tag @s add healer
 
-# 魔術師なら追加で +500
-execute if score @s occupation matches 4 run scoreboard players add @a[distance=..5.0] CurrentHealth 500
+execute unless score @s occupation matches 4 run function magic:act/add_health {h: 4000}
+execute unless score @s occupation matches 4 as @a[tag=!healer, distance=..5] run function magic:act/add_health {h: 1500}
 
+execute if score @s occupation matches 4 run function magic:act/add_health {h: 4500}
+execute if score @s occupation matches 4 as @a[tag=!healer, distance=..5] run function magic:act/add_health {h: 1800}
+
+tag @s remove healer
 
 # 演出
 playsound minecraft:entity.player.levelup voice @a ~ ~ ~ 0.7 2

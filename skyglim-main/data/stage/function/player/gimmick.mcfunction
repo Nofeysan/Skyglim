@@ -20,6 +20,7 @@ execute if block ~ ~-0.3 ~ minecraft:clay run advancement grant @s only stage:bl
 #- 怠惰床
 execute if block ~ ~-0.3 ~ minecraft:mycelium run effect give @s minecraft:mining_fatigue 1 0
 execute if block ~ ~-0.3 ~ minecraft:mycelium run effect give @s minecraft:hunger 1 55
+execute if block ~ ~-0.3 ~ minecraft:mycelium run effect give @s minecraft:bad_omen 5 0
 execute if block ~ ~-0.3 ~ minecraft:mycelium run advancement grant @s only stage:block/lazy
 
 #- 呪い床

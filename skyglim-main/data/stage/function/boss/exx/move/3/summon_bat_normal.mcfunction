@@ -73,7 +73,8 @@ summon minecraft:bat ~ ~ ~ \
                                                             "minecraft:potion_contents": {\
                                                                 custom_effects: [\
                                                                     {id: "minecraft:slowness", amplifier: 2, duration: 100},\
-                                                                    {id: "minecraft:blindness", amplifier: 2, duration: 60}\
+                                                                    {id: "minecraft:blindness", amplifier: 2, duration: 60},\
+                                                                    {id: "minecraft:bad_omen", amplifier: 0, duration: 100}\
                                                                 ]\
                                                             }, "minecraft:enchantment_glint_override": true\
                                                         }\

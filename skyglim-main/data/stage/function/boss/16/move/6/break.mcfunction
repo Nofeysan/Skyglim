@@ -20,6 +20,9 @@
     execute if score $s16.boss.half _ matches 1 if score _ difficulty matches 3 run effect give @a[distance=..1.5] minecraft:wind_charged 1 32
     execute if score $s16.boss.half _ matches 1 if score _ difficulty matches 4 run effect give @a[distance=..1.5] minecraft:wind_charged 1 48
 
+    execute if score $s16.boss.half _ matches 0 if score _ difficulty matches 2..4 run effect give @a[distance=..1.5] minecraft:bad_omen 4 0
+    execute if score $s16.boss.half _ matches 1 if score _ difficulty matches 2..4 run effect give @a[distance=..1.5] minecraft:bad_omen 4 0
+
 # AoE
     execute if score $s16.boss.half _ matches 0 run function entity:aec_manager/summon/.cyl {r: 4, t: 60, dmg: 1, str: 1, id: 162}
     execute if score $s16.boss.half _ matches 1 run function entity:aec_manager/summon/.cyl {r: 6, t: 60, dmg: 1, str: 1, id: 162}

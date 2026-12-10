@@ -9,7 +9,7 @@
     particle minecraft:cloud ~ ~ ~ 1 1 1 0.1 120
     playsound minecraft:entity.wither.hurt voice @a ~ ~ ~ 0.15 1
     playsound minecraft:entity.firework_rocket.blast voice @a ~ ~ ~ 0.4 1
-    summon minecraft:area_effect_cloud ~ ~0.3 ~ {RadiusOnUse: 0, Radius: 3.5, RadiusPerTick: 0, WaitTime: 0, Duration: 200, potion_contents: {custom_effects: [{id: "minecraft:slowness", amplifier: 3, duration: 40}, {id: "minecraft:hunger", amplifier: 196, duration: 400}, {id: "minecraft:blindness", duration: 30, amplifier: 0}]}, custom_particle: {type: "minecraft:dust", color: 14718167, scale: 0.8}}
+    summon minecraft:area_effect_cloud ~ ~0.3 ~ {RadiusOnUse: 0, Radius: 3.5, RadiusPerTick: 0, WaitTime: 0, Duration: 200, potion_contents: {custom_effects: [{id: "minecraft:slowness", amplifier: 3, duration: 40}, {id: "minecraft:hunger", amplifier: 196, duration: 400}, {id: "minecraft:blindness", duration: 30, amplifier: 0}, {id: "minecraft:bad_omen", duration: 80}]}, custom_particle: {type: "minecraft:dust", color: 14718167, scale: 0.8}}
 
 # damage    
     # normal

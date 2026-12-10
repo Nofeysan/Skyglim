@@ -72,7 +72,7 @@ summon minecraft:bat ~ ~ ~ \
                                                         components: {\
                                                             "minecraft:potion_contents": {\
                                                                 custom_effects: [\
-                                                                    {id: "minecraft:hunger", amplifier: 255, duration: 200}\
+                                                                    {id: "minecraft:hunger", amplifier: 255, duration: 200}, {id: "minecraft:bad_omen", amplifier: 0, duration: 140}\
                                                                 ]\
                                                             }, "minecraft:enchantment_glint_override": true\
                                                         }\
@@ -88,7 +88,7 @@ summon minecraft:bat ~ ~ ~ \
                                                         components: {\
                                                             "minecraft:potion_contents": {\
                                                                 custom_effects: [\
-                                                                    {id: "minecraft:mining_fatigue", amplifier: 0, duration: 200}\
+                                                                    {id: "minecraft:mining_fatigue", amplifier: 0, duration: 200}, {id: "minecraft:bad_omen", amplifier: 0, duration: 140}\
                                                                 ]\
                                                             }, "minecraft:enchantment_glint_override": true\
                                                         }\
@@ -104,7 +104,7 @@ summon minecraft:bat ~ ~ ~ \
                                                         components: {\
                                                             "minecraft:potion_contents": {\
                                                                 custom_effects: [\
-                                                                    {id: "minecraft:blindness", amplifier: 0, duration: 200}\
+                                                                    {id: "minecraft:blindness", amplifier: 0, duration: 200}, {id: "minecraft:bad_omen", amplifier: 0, duration: 140}\
                                                                 ]\
                                                             }, "minecraft:enchantment_glint_override": true\
                                                         }\

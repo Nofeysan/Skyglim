@@ -140,7 +140,8 @@
                 "minecraft:potion_contents": {\
                     custom_effects: [ \
                         {id: "minecraft:weakness", amplifier: 10, duration: 80},\
-                        {id: "minecraft:hunger", amplifier: 255, duration: 40}\
+                        {id: "minecraft:hunger", amplifier: 255, duration: 40},\
+                        {id: "minecraft:bad_omen", amplifier: 0, duration: 100}\
                     ], \
                     custom_color: 12444123}\
             }\
@@ -156,7 +157,8 @@
                     custom_effects: [ \
                         {id: "minecraft:weakness", amplifier: 10, duration: 80},\
                         {id: "minecraft:hunger", amplifier: 255, duration: 40},\
-                        {id: "minecraft:blindness", amplifier: 0, duration: 20}\
+                        {id: "minecraft:blindness", amplifier: 0, duration: 20},\
+                        {id: "minecraft:bad_omen", amplifier: 0, duration: 100}\
                     ], \
                     custom_color: 12444123}\
             }\
@@ -171,7 +173,8 @@
                 "minecraft:potion_contents": {\
                     custom_effects: [ \
                         {id: "minecraft:weakness", amplifier: 10, duration: 80},\
-                        {id: "minecraft:hunger", amplifier: 255, duration: 40}\
+                        {id: "minecraft:hunger", amplifier: 255, duration: 40},\
+                        {id: "minecraft:bad_omen", amplifier: 0, duration: 100}\
                     ], \
                     custom_color: 12444123}\
             }\
@@ -187,7 +190,8 @@
                     custom_effects: [ \
                         {id: "minecraft:slowness", amplifier: 10, duration: 80},\
                         {id: "minecraft:hunger", amplifier: 255, duration: 40},\
-                        {id: "minecraft:blindness", amplifier: 0, duration: 40}\
+                        {id: "minecraft:blindness", amplifier: 0, duration: 40},\
+                        {id: "minecraft:bad_omen", amplifier: 0, duration: 100}\
                     ], \
                     custom_color: 12444123}\
             }\
@@ -203,7 +207,8 @@
                     custom_effects: [ \
                         {id: "minecraft:slowness", amplifier: 10, duration: 80},\
                         {id: "minecraft:hunger", amplifier: 255, duration: 40},\
-                        {id: "minecraft:blindness", amplifier: 0, duration: 60}\
+                        {id: "minecraft:blindness", amplifier: 0, duration: 60},\
+                        {id: "minecraft:bad_omen", amplifier: 0, duration: 100}\
                     ], \
                     custom_color: 12444123}\
             }\
@@ -219,7 +224,8 @@
                     custom_effects: [ \
                         {id: "minecraft:slowness", amplifier: 10, duration: 80},\
                         {id: "minecraft:hunger", amplifier: 255, duration: 40},\
-                        {id: "minecraft:blindness", amplifier: 0, duration: 60}\
+                        {id: "minecraft:blindness", amplifier: 0, duration: 60},\
+                        {id: "minecraft:bad_omen", amplifier: 0, duration: 100}\
                     ], \
                     custom_color: 12444123}\
             }\
@@ -235,7 +241,8 @@
                     custom_effects: [ \
                         {id: "minecraft:slowness", amplifier: 10, duration: 80},\
                         {id: "minecraft:hunger", amplifier: 255, duration: 40},\
-                        {id: "minecraft:blindness", amplifier: 0, duration: 60}\
+                        {id: "minecraft:blindness", amplifier: 0, duration: 60},\
+                        {id: "minecraft:bad_omen", amplifier: 0, duration: 100}\
                     ], \
                     custom_color: 12444123}\
             }\
@@ -251,7 +258,8 @@
                     custom_effects: [ \
                         {id: "minecraft:slowness", amplifier: 10, duration: 80},\
                         {id: "minecraft:hunger", amplifier: 255, duration: 40},\
-                        {id: "minecraft:blindness", amplifier: 0, duration: 60}\
+                        {id: "minecraft:blindness", amplifier: 0, duration: 60},\
+                        {id: "minecraft:bad_omen", amplifier: 0, duration: 100}\
                     ], \
                     custom_color: 12444123}\
             }\
@@ -267,7 +275,8 @@
                     custom_effects: [ \
                         {id: "minecraft:slowness", amplifier: 10, duration: 80},\
                         {id: "minecraft:hunger", amplifier: 255, duration: 40},\
-                        {id: "minecraft:blindness", amplifier: 0, duration: 60}\
+                        {id: "minecraft:blindness", amplifier: 0, duration: 60},\
+                        {id: "minecraft:bad_omen", amplifier: 0, duration: 100}\
                     ], \
                     custom_color: 12444123}\
             }\

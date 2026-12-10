@@ -5,8 +5,8 @@
 # 
 
 ###* 一旦ガラスに置き換える
-loot replace block ~ ~-1 ~ container.0 loot modify:gray_glass
-loot replace block ~ ~-1 ~ container.1 loot shop:other/food/chicken
+loot replace block ~ ~-1 ~ container.0 loot shop:other/food/chicken
+loot replace block ~ ~-1 ~ container.1 loot shop:other/food/steak
 loot replace block ~ ~-1 ~ container.2 loot shop:other/food/heart_berry
 loot replace block ~ ~-1 ~ container.3 loot shop:other/food/yellow_berry
 loot replace block ~ ~-1 ~ container.4 loot modify:gray_glass

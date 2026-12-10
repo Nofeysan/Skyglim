@@ -43,5 +43,5 @@
             }
         }
     },
-    "parent": "stage:block/rate"
+    "parent": "stage:block/cant_heal"
 }

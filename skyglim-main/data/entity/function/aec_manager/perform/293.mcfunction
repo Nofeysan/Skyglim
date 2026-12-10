@@ -9,7 +9,7 @@
     particle minecraft:block{block_state: {Name: "minecraft:ice"}} ~ ~1 ~ 2 2 2 0.1 240
     playsound minecraft:entity.zombie.attack_wooden_door voice @a ~ ~ ~ 0.2 1
     playsound minecraft:block.glass.break voice @a ~ ~ ~ 0.4 1
-    summon minecraft:area_effect_cloud ~ ~0.3 ~ {RadiusOnUse: 0, Radius: 3.5, RadiusPerTick: 0, WaitTime: 0, Duration: 200, potion_contents: {custom_effects: [{id: "minecraft:slowness", amplifier: 3, duration: 40}, {id: "minecraft:hunger", duration: 400, amplifier: 196}, {id: "minecraft:blindness", duration: 30, amplifier: 0}]}, custom_particle: {type: "minecraft:dust", color: 12378856, scale: 0.8}}
+    summon minecraft:area_effect_cloud ~ ~0.3 ~ {RadiusOnUse: 0, Radius: 3.5, RadiusPerTick: 0, WaitTime: 0, Duration: 200, potion_contents: {custom_effects: [{id: "minecraft:slowness", amplifier: 3, duration: 40}, {id: "minecraft:hunger", duration: 400, amplifier: 196}, {id: "minecraft:blindness", duration: 30, amplifier: 0}, {id: "minecraft:bad_omen", duration: 80}]}, custom_particle: {type: "minecraft:dust", color: 12378856, scale: 0.8}}
 
 # damage    
     # normal

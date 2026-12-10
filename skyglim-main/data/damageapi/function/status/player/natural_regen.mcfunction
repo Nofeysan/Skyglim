@@ -4,6 +4,8 @@
 # 
 # 
 
+#% 阻害中ならしない
+    execute if predicate entity:is_bad_omen run return fail
 
 #* HP: 0.5% を回復
     scoreboard players operation @s Temp = @s MaxHealth

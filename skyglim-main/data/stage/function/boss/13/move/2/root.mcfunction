@@ -39,6 +39,9 @@
     execute if score s13 BossMoves matches 260 at @e[type=minecraft:item, tag=gimmick.tnt.s13] if score _ difficulty matches 3 if score $s13.boss.half _ matches 1 run effect give @a[distance=..5] minecraft:wind_charged 1 70
     execute if score s13 BossMoves matches 260 at @e[type=minecraft:item, tag=gimmick.tnt.s13] if score _ difficulty matches 4 if score $s13.boss.half _ matches 1 run effect give @a[distance=..5] minecraft:wind_charged 1 80
 
+    execute if score s13 BossMoves matches 260 at @e[type=minecraft:item, tag=gimmick.tnt.s13] if score _ difficulty matches 2..3 if score $s13.boss.half _ matches 1 run effect give @a[distance=..5] minecraft:bad_omen 10 0
+    execute if score s13 BossMoves matches 260 at @e[type=minecraft:item, tag=gimmick.tnt.s13] if score _ difficulty matches 4 if score $s13.boss.half _ matches 1 run effect give @a[distance=..5] minecraft:bad_omen 15 0
+
 # reset
     execute if score s13 BossMoves matches 260.. run kill @e[type=minecraft:item, tag=gimmick.tnt.s13]
     execute if score s13 BossMoves matches 260.. run scoreboard players set s13 BossMoves 100
