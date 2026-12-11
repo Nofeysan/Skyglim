@@ -12,7 +12,7 @@ scoreboard players remove @s token 1
 scoreboard players add @s token.useto.luck 1
 
 # LUCK+
-scoreboard players add @s Luck 3
+scoreboard players add @s Luck 1
 
 # reload
 function damageapi:status/player/check

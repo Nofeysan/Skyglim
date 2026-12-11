@@ -5,7 +5,7 @@
 # 
 
 # tp
-    tp @s @a[sort= furthest, limit= 1]
+    tp @s @a[sort= furthest, limit= 1, distance=..50]
 
     playsound minecraft:entity.player.teleport voice @a ~ ~ ~ 0.7 1
     particle minecraft:dragon_breath ~ ~ ~ 0.7 1.4 0.7 0.1 180 force @a

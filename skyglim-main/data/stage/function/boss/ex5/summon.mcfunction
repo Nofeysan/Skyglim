@@ -9,10 +9,10 @@ fill ~ ~ ~ ~ ~2 ~ minecraft:air
 setblock ~ ~ ~ minecraft:deepslate
 
 # summon
-execute if score _ difficulty matches 1 positioned ~ ~2 ~ run function stage:boss/ex5/boss {hp: 1705000, dmg: 82, str: 70, def: 102}
-execute if score _ difficulty matches 2 positioned ~ ~2 ~ run function stage:boss/ex5/boss {hp: 1821000, dmg: 85, str: 72, def: 105}
-execute if score _ difficulty matches 3 positioned ~ ~2 ~ run function stage:boss/ex5/boss {hp: 1964800, dmg: 87, str: 74, def: 106}
-execute if score _ difficulty matches 4 positioned ~ ~2 ~ run function stage:boss/ex5/boss {hp: 2135000, dmg: 89, str: 75, def: 107}
+execute if score _ difficulty matches 1 positioned ~ ~2 ~ run function stage:boss/ex5/boss {hp: 3503000, dmg: 82, str: 70, def: 102}
+execute if score _ difficulty matches 2 positioned ~ ~2 ~ run function stage:boss/ex5/boss {hp: 4602300, dmg: 85, str: 72, def: 105}
+execute if score _ difficulty matches 3 positioned ~ ~2 ~ run function stage:boss/ex5/boss {hp: 5725000, dmg: 87, str: 74, def: 106}
+execute if score _ difficulty matches 4 positioned ~ ~2 ~ run function stage:boss/ex5/boss {hp: 6836800, dmg: 89, str: 75, def: 107}
 scoreboard players set ex5 BossMoves 120
 scoreboard players set $ex5.boss.half _ 0
 scoreboard players set $ex5.boss.half.moved _ 0

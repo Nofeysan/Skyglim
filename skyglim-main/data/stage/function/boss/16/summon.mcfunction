@@ -9,10 +9,10 @@ fill ~ ~ ~ ~ ~2 ~ minecraft:air
 setblock ~ ~ ~ minecraft:gray_stained_glass
 
 # summon
-execute if score _ difficulty matches 1 positioned ~ ~2 ~ run function stage:boss/16/boss {hp: 1420000, dmg: 66, str: 50, def: 92}
-execute if score _ difficulty matches 2 positioned ~ ~2 ~ run function stage:boss/16/boss {hp: 1582000, dmg: 71, str: 53, def: 95}
-execute if score _ difficulty matches 3 positioned ~ ~2 ~ run function stage:boss/16/boss {hp: 1630000, dmg: 73, str: 54, def: 96}
-execute if score _ difficulty matches 4 positioned ~ ~2 ~ run function stage:boss/16/boss {hp: 1780000, dmg: 74, str: 56, def: 97}
+execute if score _ difficulty matches 1 positioned ~ ~2 ~ run function stage:boss/16/boss {hp: 2700000, dmg: 66, str: 50, def: 92}
+execute if score _ difficulty matches 2 positioned ~ ~2 ~ run function stage:boss/16/boss {hp: 3164000, dmg: 71, str: 53, def: 95}
+execute if score _ difficulty matches 3 positioned ~ ~2 ~ run function stage:boss/16/boss {hp: 3780000, dmg: 73, str: 54, def: 96}
+execute if score _ difficulty matches 4 positioned ~ ~2 ~ run function stage:boss/16/boss {hp: 4420000, dmg: 74, str: 56, def: 97}
 scoreboard players set s16 BossMoves 140
 scoreboard players set $s16.boss.half _ 0
 scoreboard players set $s16.boss.half.moved _ 0

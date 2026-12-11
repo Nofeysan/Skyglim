@@ -9,10 +9,10 @@ fill ~ ~ ~ ~ ~2 ~ minecraft:air
 setblock ~ ~ ~ minecraft:red_terracotta
 
 # summon
-execute if score _ difficulty matches 1 positioned ~ ~2 ~ run function stage:boss/ex2/boss {hp: 1536000, dmg: 75, str: 62, def: 99}
-execute if score _ difficulty matches 2 positioned ~ ~2 ~ run function stage:boss/ex2/boss {hp: 1610000, dmg: 79, str: 65, def: 102}
-execute if score _ difficulty matches 3 positioned ~ ~2 ~ run function stage:boss/ex2/boss {hp: 1692000, dmg: 81, str: 67, def: 104}
-execute if score _ difficulty matches 4 positioned ~ ~2 ~ run function stage:boss/ex2/boss {hp: 1812000, dmg: 83, str: 70, def: 105}
+execute if score _ difficulty matches 1 positioned ~ ~2 ~ run function stage:boss/ex2/boss {hp: 3173700, dmg: 75, str: 62, def: 99}
+execute if score _ difficulty matches 2 positioned ~ ~2 ~ run function stage:boss/ex2/boss {hp: 4168800, dmg: 79, str: 65, def: 102}
+execute if score _ difficulty matches 3 positioned ~ ~2 ~ run function stage:boss/ex2/boss {hp: 5160000, dmg: 81, str: 67, def: 104}
+execute if score _ difficulty matches 4 positioned ~ ~2 ~ run function stage:boss/ex2/boss {hp: 6161800, dmg: 83, str: 70, def: 105}
 scoreboard players set ex2 BossMoves 120
 scoreboard players set $ex2.boss.half _ 0
 scoreboard players set $ex2.boss.half.moved _ 0

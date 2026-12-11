@@ -35,9 +35,9 @@ execute if score $7 s13.updown matches 1 run data modify storage stage: s13.updo
 data modify storage stage: ? set value "?"
 
 # title
-title @a[distance=..30] times 0 60 10
-title @a[distance=..30] title {text: "[!]", color: "#d94262"}
-title @a[distance=..30] subtitle \
+title @a[distance=..60] times 0 60 10
+title @a[distance=..60] title {text: "[!]", color: "#d94262"}
+title @a[distance=..60] subtitle \
 [\
     {storage: "stage:", nbt: "s13.updown[0]", color: "#e9b530"},\
     {storage: "stage:", nbt: "s13.updown[1]", color: "#fff6fe"},\

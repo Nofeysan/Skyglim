@@ -147,7 +147,7 @@ execute if score DealtDamage Temp matches ..-1 run scoreboard players set DealtD
 
 # 防具効果：攻撃時のやつ
 execute on attacker if entity @s[type=minecraft:player] run function damageapi:calc_damage/enemy/armor/when_damage
-execute on attacker if entity @s[type=minecraft:armor_stand] as @p run function damageapi:calc_damage/enemy/armor/when_damage
+execute on attacker if entity @s[type=minecraft:armor_stand] as @p[distance=..20] run function damageapi:calc_damage/enemy/armor/when_damage
 
 
 
