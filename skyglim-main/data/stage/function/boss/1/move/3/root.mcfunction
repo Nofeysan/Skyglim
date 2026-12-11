@@ -11,7 +11,7 @@ effect give @n[predicate=entity:entity_enemy, tag=boss, tag=s1] minecraft:slowne
 # particle
 execute at @n[predicate=entity:entity_enemy, tag=boss, tag=s1] run particle minecraft:sweep_attack ~ ~ ~ 1 2 1 0.1 120 force @a
 execute at @n[predicate=entity:entity_enemy, tag=boss, tag=s1] run particle minecraft:dust{color: [0.266666666666667, 0.866666666666667, 0.956862745098039], scale: 0.95} ~ ~ ~ 1 2 1 0.1 360 force @a
-execute as @a at @s run playsound minecraft:entity.wither.shoot voice @s ~ ~ ~ 0.8 1.5
+execute as @a[distance=..50] at @s run playsound minecraft:entity.wither.shoot voice @s ~ ~ ~ 0.8 1.5
 
 # score
 scoreboard players set s1 BossMoves 0

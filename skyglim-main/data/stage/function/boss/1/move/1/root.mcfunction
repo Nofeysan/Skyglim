@@ -8,7 +8,7 @@
 effect give @n[predicate=entity:entity_enemy, tag=boss, tag=s1] minecraft:slowness 5 9
 
 # sound
-    execute as @a at @s[distance=..50] run playsound minecraft:entity.experience_orb.pickup voice @s ~ ~ ~ 1.2 1
+    execute as @a[distance=..50] at @s run playsound minecraft:entity.experience_orb.pickup voice @s ~ ~ ~ 1.2 1
 
 # aec
 execute at @n[predicate=entity:entity_enemy, tag=boss, tag=s1] positioned ~ 12 ~ if score _ difficulty matches 1 run function entity:aec_manager/summon/.square {r: 30, t: 100, dmg: 12, str: 8, id: 10}

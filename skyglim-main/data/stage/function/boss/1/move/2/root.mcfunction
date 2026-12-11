@@ -11,7 +11,7 @@ execute at @n[predicate=entity:entity_enemy, tag=boss, tag=s1] at @a[distance=..
 execute at @n[predicate=entity:entity_enemy, tag=boss, tag=s1] at @a[distance=..30] positioned ~ 12 ~ if score _ difficulty matches 4 run function entity:aec_manager/summon/.square {r: 20, t: 80, dmg: 18, str: 13, id: 11}
 
 # sound
-execute at @n[predicate=entity:entity_enemy, tag=boss, tag=s1] as @a at @s run playsound minecraft:entity.firework_rocket.launch voice @a ~ ~ ~ 1 1.5
+execute at @n[predicate=entity:entity_enemy, tag=boss, tag=s1] as @a[distance=..50] at @s run playsound minecraft:entity.firework_rocket.launch voice @a ~ ~ ~ 1 1.5
 
 # score
 scoreboard players set s1 BossMoves 40
