@@ -17,5 +17,11 @@ execute if score $players _ matches 3.. positioned 11071 229 -74 run function st
 execute if score $players _ matches 4.. positioned 11048 229 -74 run function stage:boss/12/move/4/random_spawn
 execute if score $players _ matches 4.. positioned 11070 229 -89 run function stage:boss/12/move/4/random_spawn
 
+# playsound
+    execute as @a[distance=..80] at @s run playsound minecraft:item.wolf_armor.damage voice @s ~ ~ ~ 0.7 1
+    execute as @a[distance=..80] at @s run playsound minecraft:item.firecharge.use voice @s ~ ~ ~ 0.7 1
+    execute as @a[distance=..80] at @s run playsound minecraft:entity.wither.ambient voice @a ~ ~ ~ 0.3 1
+    execute as @a[distance=..80] at @s run particle minecraft:witch ~ ~ ~ 0.5 0.7 0.5 0.1 120
+
 # score
 scoreboard players set s12 BossMoves -20

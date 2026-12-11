@@ -20,5 +20,11 @@ execute if score $players _ matches 3.. positioned 9287 147 -413 run function st
 execute if score $players _ matches 4.. positioned 9287 147 -397 run function stage:boss/exx/move/15/random_spawn
 execute if score $players _ matches 4.. positioned 9303 147 -413 run function stage:boss/exx/move/15/random_spawn
 
+# playsound
+    execute as @a[distance=..80] at @s run playsound minecraft:item.wolf_armor.damage voice @s ~ ~ ~ 0.7 1
+    execute as @a[distance=..80] at @s run playsound minecraft:item.firecharge.use voice @s ~ ~ ~ 0.7 1
+    execute as @a[distance=..80] at @s run playsound minecraft:entity.wither.ambient voice @a ~ ~ ~ 0.3 1
+    execute as @a[distance=..80] at @s run particle minecraft:witch ~ ~ ~ 0.5 0.7 0.5 0.1 120
+
 # score
 scoreboard players set exx BossMoves 0

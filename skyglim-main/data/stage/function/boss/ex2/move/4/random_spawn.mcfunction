@@ -4,10 +4,6 @@
 # 
 # 
 
-# playsound
-    execute as @a[distance=..80] at @s run playsound minecraft:item.wolf_armor.damage voice @s ~ ~ ~ 0.7 1
-    execute as @a[distance=..80] at @s run playsound minecraft:item.firecharge.use voice @s ~ ~ ~ 0.7 1
-
 # 一定数居たら召喚しない
     # 数を取得
     execute store result score $enemy_count _ if entity @e[tag= gimmick.enemy.ex2, distance=..80, predicate=entity:entity_enemy]
@@ -31,7 +27,3 @@ execute if score _ _ matches 1 if score _ difficulty matches 1 run function stag
 execute if score _ _ matches 1 if score _ difficulty matches 2 run function stage:boss/ex2/move/4/blue {hp: 72000, dmg: 73, str: 64, def: 50}
 execute if score _ _ matches 1 if score _ difficulty matches 3 run function stage:boss/ex2/move/4/blue {hp: 79000, dmg: 75, str: 66, def: 52}
 execute if score _ _ matches 1 if score _ difficulty matches 4 run function stage:boss/ex2/move/4/blue {hp: 89000, dmg: 77, str: 68, def: 54}
-
-# sound
-playsound minecraft:entity.wither.ambient voice @a ~ ~ ~ 0.3 1
-particle minecraft:witch ~ ~ ~ 0.5 0.7 0.5 0.1 120
