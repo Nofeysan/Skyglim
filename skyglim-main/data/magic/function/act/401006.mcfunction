@@ -11,7 +11,7 @@ scoreboard players operation @s CurrentMP -= req_mp _
 
 ###? 実行部分
 # effect
-effect give @a[distance=..5] minecraft:unluck 60 3 true
+effect give @a[distance=..5] minecraft:unluck 60 4 true
 
 # 演出
 playsound minecraft:block.brewing_stand.brew voice @a ~ ~ ~ 0.7 1

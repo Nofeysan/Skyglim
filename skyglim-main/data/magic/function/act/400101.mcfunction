@@ -12,11 +12,11 @@ scoreboard players operation @s CurrentMP -= req_mp _
 ###? 実行部分
 tag @s add healer
 
-execute unless score @s occupation matches 4 run function magic:act/add_health {h: 6000}
-execute unless score @s occupation matches 4 as @a[tag=!healer, distance=..5] run function magic:act/add_health {h: 2000}
+execute unless score @s occupation matches 4 run function magic:act/add_health {h: 8000}
+execute unless score @s occupation matches 4 as @a[tag=!healer, distance=..5] run function magic:act/add_health {h: 2500}
 
-execute if score @s occupation matches 4 run function magic:act/add_health {h: 7000}
-execute if score @s occupation matches 4 as @a[tag=!healer, distance=..5] run function magic:act/add_health {h: 2500}
+execute if score @s occupation matches 4 run function magic:act/add_health {h: 9000}
+execute if score @s occupation matches 4 as @a[tag=!healer, distance=..5] run function magic:act/add_health {h: 3000}
 
 tag @s remove healer
 

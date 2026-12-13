@@ -16,7 +16,7 @@ tag @s add aec_dealt
 
 # 引数設定
 $data modify storage km_bounding: arguments.cylinder set value \
-{selector: "@a[distance=..100]", radius: $(half_r), y_plus: 16.0, y_minus: 0.1}
+{selector: "@a[distance=..100]", radius: $(half_r), y_plus: 5.0, y_minus: 0.1}
 
 # 対象特定
 execute at @s run function km_bounding:cylinder/

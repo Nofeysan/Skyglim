@@ -20,7 +20,7 @@
 # reword
     scoreboard players add @a CurrentXp 30000
     execute at @a run function item:currency/summon {pos: "~ ~ ~", l: 0, lb: 0, el: 0, elb: 12}
-    loot give @p loot story:quest/7/ore
+    loot give @a loot story:quest/7/ore
     loot give @a loot story:quest/7/protect
 
 # 報酬説明
