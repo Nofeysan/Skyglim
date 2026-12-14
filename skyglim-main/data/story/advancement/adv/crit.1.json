@@ -1,0 +1,25 @@
+{
+    "display": {
+        "icon": {
+            "id": "minecraft:nether_star"
+        },
+        "title": {
+            "translate": "advancement.skyglim.crit.count.1.name",
+            "color": "#fff6fe"
+        },
+        "description": {
+            "translate": "advancement.skyglim.crit.count.1.lore",
+            "color": "#fff6fe"
+        },
+        "announce_to_chat": true,
+        "show_toast": true,
+        "frame": "task",
+        "hidden": false
+    },
+    "criteria": {
+        "main": {
+            "trigger": "minecraft:impossible"
+        }
+    },
+    "parent": "story:adv/root"
+}

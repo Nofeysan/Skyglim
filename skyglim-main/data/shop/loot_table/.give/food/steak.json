@@ -1,0 +1,71 @@
+{
+    "type": "minecraft:generic",
+    "pools": [
+        {
+            "rolls": 1,
+            "entries": [
+                {
+                    "type": "minecraft:item",
+                    "name": "minecraft:cooked_beef",
+                    "functions": [
+                        {
+                            "function": "minecraft:set_name",
+                            "entity": "this",
+                            "name": [
+                                {
+                                    "translate": "shop.item.other.food.steak.name",
+                                    "color": "#94d3e6",
+                                    "italic": false,
+                                    "bold": false
+                                }
+                            ]
+                        },
+                        {
+                            "function": "minecraft:set_lore",
+                            "lore": [
+                                {
+                                    "translate": "common.lore.line.1",
+                                    "color": "dark_gray",
+                                    "italic": false
+                                },
+                                [
+                                    {
+                                        "translate": "shop.item.other.food.steak.lore.1",
+                                        "color": "#ffffff",
+                                        "italic": false
+                                    }
+                                ],
+                                [
+                                    {
+                                        "translate": "shop.item.other.food.steak.lore.2",
+                                        "color": "#ffffff",
+                                        "italic": false
+                                    }
+                                ]
+                            ],
+                            "mode": "replace_all"
+                        },
+                        {
+                            "function": "minecraft:set_components",
+                            "components": {
+                                "minecraft:enchantment_glint_override": false,
+                                "minecraft:max_stack_size": 64,
+                                "minecraft:food": {
+                                    "nutrition": 8,
+                                    "saturation": 7.2,
+                                    "can_always_eat": false
+                                },
+                                "minecraft:repair_cost": 230103
+                            }
+                        },
+                        {
+                            "function": "minecraft:set_count",
+                            "count": 4
+                        }
+                    ],
+                    "conditions": []
+                }
+            ]
+        }
+    ]
+}

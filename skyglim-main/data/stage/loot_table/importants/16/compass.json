@@ -1,0 +1,100 @@
+{
+    "type": "minecraft:generic",
+    "pools": [
+        {
+            "rolls": 1,
+            "entries": [
+                {
+                    "type": "minecraft:item",
+                    "name": "minecraft:carrot_on_a_stick",
+                    "functions": [
+                        {
+                            "function": "minecraft:set_name",
+                            "entity": "this",
+                            "name": [
+                                { "text": "= ", "color": "#6157aa", "italic": true, "bold": false },
+                                { "text": "終", "color": "#6f66b1" },
+                                { "text": "焉", "color": "#7d73be" },
+                                { "text": "の", "color": "#8980d4" },
+                                { "text": "コ", "color": "#948ce8" },
+                                { "text": "ン", "color": "#9f98f6" },
+                                { "text": "パ", "color": "#aaa3ff" },
+                                { "text": "ス", "color": "#b3aeff" },
+                                { "text": " =", "color": "#bcb7fd" }
+                            ]
+                        },
+                        {
+                            "function": "minecraft:set_lore",
+                            "lore": [
+                                {
+                                    "translate": "common.lore.line.1",
+                                    "color": "dark_gray",
+                                    "italic": false
+                                },
+                                [
+                                    {
+                                        "translate": "stage.16.compass.lore.1",
+                                        "color": "#ffffff",
+                                        "italic": false
+                                    }
+                                ],
+                                [
+                                    {
+                                        "translate": "stage.16.compass.lore.2",
+                                        "color": "#ffffff",
+                                        "italic": false
+                                    }
+                                ],
+                                {
+                                    "text": ""
+                                },
+                                [
+                                    {
+                                        "translate": "stage.16.compass.lore.3",
+                                        "color": "#aaaaaa",
+                                        "italic": false
+                                    }
+                                ]
+                            ],
+                            "mode": "replace_all"
+                        },
+                        {
+                            "function": "minecraft:set_custom_data",
+                            "tag": {}
+                        },
+                        {
+                            "function": "minecraft:set_components",
+                            "components": {
+                                "minecraft:enchantment_glint_override": true,
+                                "minecraft:item_model": "minecraft:compass",
+                                "minecraft:attribute_modifiers": [
+                                    {
+                                        "id": "item.anarise",
+                                        "type": "minecraft:attack_damage",
+                                        "amount": -1024,
+                                        "operation": "add_value",
+                                        "slot": "mainhand"
+                                    }
+                                ],
+                                "minecraft:tooltip_display": {
+                                    "hidden_components": [
+                                        "minecraft:attribute_modifiers"
+                                    ]
+                                },
+                                "minecraft:repair_cost": 301602,
+                                "minecraft:lodestone_tracker": {
+                                    "target": {
+                                        "dimension": "minecraft:overworld",
+                                        "pos": [9982, 82, -267]
+                                    },
+                                    "tracked": true
+                                }
+                            }
+                        }
+                    ],
+                    "conditions": []
+                }
+            ]
+        }
+    ]
+}

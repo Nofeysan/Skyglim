@@ -4,10 +4,10 @@
 # 
 # 
 
-summon minecraft:spawner_minecart 9878 24 -84 \
+$summon minecraft:spawner_minecart 9878 24 -84 \
 {\
-    SpawnCount: 70, Delay: 0, MinSpawnDelay: 1000, MaxSpawnDelay: 1000, MaxNearbyEntities: 1000, \
-    SpawnRange: 16, \
+    SpawnCount: $(i), Delay: 0, MinSpawnDelay: 1000, MaxSpawnDelay: 1000, MaxNearbyEntities: 1000, \
+    SpawnRange: 20, \
     SpawnData: { \
         entity: { \
             id: "minecraft:item", \

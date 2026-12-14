@@ -5,7 +5,7 @@
 # 
 
 # loot
-loot give @a[distance=..30] loot entity:mob_drop/9/boss
+execute at @a[distance=..30] run loot spawn ~ ~ ~ loot entity:mob_drop/9/boss
 
 # kill
 effect give @e[predicate=entity:entity_enemy, distance=..30] minecraft:wind_charged 1 100
@@ -23,6 +23,9 @@ execute as @a at @s run playsound minecraft:entity.player.levelup voice @s ~ ~ ~
 fill 10428 -3 305 10428 -6 307 minecraft:air destroy
 
 # 次の道
+forceload add 10044 -7 10044 -14
+fill 10044 95 -7 10044 89 -14 minecraft:air destroy
+forceload remove 10044 -7 10044 -14
 
 # story
 #execute unless score $talks_4 CanTalkWithMe matches 1 run scoreboard players set _ CanTalkWithMe 1
@@ -35,5 +38,4 @@ fill 10428 -3 305 10428 -6 307 minecraft:air destroy
 #scoreboard players set $stage_progress _ 3
 
 # shop
-#execute unless score $boss_slain_6 story.progress matches 1 run function shop:token/open/6
-#scoreboard players set $boss_slain_6 story.progress 1
+function shop:token/open/root {i: 9}

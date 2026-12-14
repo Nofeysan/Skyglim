@@ -11,7 +11,7 @@
                 "function": "minecraft:set_name",
                 "name": [
                     {
-                        "text": "token - LUCK+3 (x5)",
+                        "text": "token - LUCK+1 (x5)",
                         "color": "aqua",
                         "italic": false,
                         "bold": false,
@@ -41,7 +41,7 @@
                                         "color": "#bfe493"
                                     }
                                 ],                                
-                                "+3 (x5)",
+                                "+1 (x5)",
                                 ""
                             ],
                             "has_glowing_text": true,

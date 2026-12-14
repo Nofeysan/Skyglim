@@ -24,3 +24,6 @@ tellraw @a {translate: "tp.open", color: "#f5de84"}
 schedule function story:avelian/5/-2 40t
 scoreboard players set $magic_progress story.progress 3
 scoreboard players set $stage_progress story.progress 3
+
+# quest 設定
+scoreboard players set $quest.2 quest.check 1

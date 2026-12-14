@@ -4,7 +4,7 @@
 # 
 # 
 
-summon minecraft:skeleton ~ ~ ~ \
+$summon minecraft:skeleton ~ ~ ~ \
                         {\
                             attributes: [\
                                 {id: "minecraft:armor", base: -1024},\
@@ -25,12 +25,12 @@ summon minecraft:skeleton ~ ~ ~ \
                             CustomName: {translate: "entity.stage.4.boss.friend.name", color: "#ffffff", italic: false},\
                             data: {\
                                 "status": {\
-                                    "max_hp": 18200,\
-                                    "current_hp": 18200,\
+                                    "max_hp": $(hp),\
+                                    "current_hp": $(hp),\
                                     \
-                                    "dmg": 21,\
-                                    "str": 27,\
-                                    "def": 12,\
+                                    "dmg": $(dmg),\
+                                    "str": $(str),\
+                                    "def": $(def),\
                                     \
                                     "xp": 12,\
                                     \

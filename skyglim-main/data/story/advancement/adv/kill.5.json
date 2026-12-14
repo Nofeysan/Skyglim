@@ -1,0 +1,25 @@
+{
+    "display": {
+        "icon": {
+            "id": "minecraft:netherite_sword"
+        },
+        "title": {
+            "translate": "advancement.skyglim.enemy.count.5.name",
+            "color": "#fff6fe"
+        },
+        "description": {
+            "translate": "advancement.skyglim.enemy.count.5.lore",
+            "color": "#fff6fe"
+        },
+        "announce_to_chat": true,
+        "show_toast": true,
+        "frame": "challenge",
+        "hidden": false
+    },
+    "criteria": {
+        "main": {
+            "trigger": "minecraft:impossible"
+        }
+    },
+    "parent": "story:adv/kill.4"
+}

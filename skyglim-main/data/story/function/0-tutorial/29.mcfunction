@@ -5,7 +5,7 @@
 # 
 
 # tellraw
-tellraw @a [{translate: "story.kalmia"}, {translate: "story.tutorial.29"}]
+tellraw @a [{text: ''}, {translate: "story.kalmia", color: '#e5a8e5'}, {translate: "story.tutorial.29"}]
 
 # 武器をあげる
 loot give @a loot shop:.give/weapon/tier1/sword

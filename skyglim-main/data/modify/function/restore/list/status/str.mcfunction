@@ -3,7 +3,8 @@
 ###*
 
 # 乱数を *100 で出力し、調整用の値に [+] +30 して 30~130 / [-] +60 して 60~160 にそろえる
-execute store result score rate Temp run random value 0..100
+function modify:restore/list/status/.roll
+
 scoreboard players operation times Temp = rate Temp 
 execute if score base Temp matches 0.. run scoreboard players operation times Temp += #30 num
 execute unless score base Temp matches 0.. run scoreboard players operation times Temp += #60 num

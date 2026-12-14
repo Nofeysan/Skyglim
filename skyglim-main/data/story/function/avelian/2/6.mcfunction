@@ -5,7 +5,7 @@
 # 
 
 # tellraw
-tellraw @a [{translate: "story.avelian"}, {translate: "story.avelian.2-6"}]
+tellraw @a [{text: ''}, {translate: "story.avelian", color: '#b54064'}, {translate: "story.avelian.2-6"}]
 
 # score
 scoreboard players set $avelian_talks story.progress 0

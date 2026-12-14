@@ -5,7 +5,7 @@
 # 
 
 # tellraw
-tellraw @a [{translate: "story.kalmia"}, {translate: "story.tutorial.38"}]
+tellraw @a [{text: ''}, {translate: "story.kalmia", color: '#e5a8e5'}, {translate: "story.tutorial.38"}]
 
 # player に選ばせる時間
 # player 全数を取得
@@ -16,7 +16,7 @@ scoreboard players set $progress story.progress 0
 clone 58 56 -235 79 62 -217 103 94 -249
 
 execute positioned 114 96 -241 run playsound minecraft:entity.player.levelup voice @a ~ ~ ~ 0.5 2
-execute positioned 114 96 -241 run particle minecraft:end_rod ~ ~ ~ 0.3 2 3 0.1 240
+execute positioned 114 96 -241 run particle minecraft:end_rod ~ ~ ~ 3 2 3 0.1 240
 
 # 自動進行
 #schedule function story:0-tutorial/2 60t

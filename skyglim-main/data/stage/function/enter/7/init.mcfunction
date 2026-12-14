@@ -25,7 +25,7 @@ data modify block 9885 14 -320 LootTable set value "entity:mob_drop/7/chest"
 setblock 9879 16 -353 minecraft:air
 setblock 9952 16 -319 minecraft:polished_blackstone_button[face=floor, facing=west]
 setblock 9878 17 -356 minecraft:air
-setblock 9952 16 -319 minecraft:polished_blackstone_button[face=floor, facing=south]
+setblock 9879 12 -294 minecraft:polished_blackstone_button[face=floor, facing=south]
 setblock 9878 17 -360 minecraft:air
 setblock 9883 24 -399 minecraft:polished_blackstone_button[face=floor, facing=south]
 setblock 9879 16 -363 minecraft:air

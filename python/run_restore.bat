@@ -1,2 +1,2 @@
-py generate_restore.py
+python generate_restore.py
 pause

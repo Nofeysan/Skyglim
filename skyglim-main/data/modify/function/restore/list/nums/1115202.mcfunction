@@ -26,13 +26,13 @@ data modify block ~ ~-1 ~ Items[{Slot: 13b}].components."minecraft:lore" append 
 scoreboard players set rolls Temp 0
 scoreboard players set rolls_total Temp 0
 
-scoreboard players set base Temp 109
+scoreboard players set base Temp 104
 function modify:restore/list/status/dmg
 
 #scoreboard players set base Temp 
 #function modify:restore/list/status/hp
 
-scoreboard players set base Temp 269
+scoreboard players set base Temp 261
 function modify:restore/list/status/str
 
 scoreboard players set base Temp 2
@@ -63,6 +63,9 @@ data modify storage modify: restore.name set value 'stage.15.l-axe.3.name'
 
 ##* 武器種ごとの共通設定
 function modify:restore/list/nums/type/axe {id: "diamond_axe"}
+
+# エンチャント追加
+data modify block ~ ~-1 ~ Items[{Slot: 13b}].components."minecraft:enchantments" merge value {"item:random_effect": 1}
 
 #* もし avg. が 80 以上なら glint 付与
 execute if score rolls_total Temp matches 80.. run data modify block ~ ~-1 ~ Items[{Slot: 13b}].components."minecraft:enchantment_glint_override" set value true

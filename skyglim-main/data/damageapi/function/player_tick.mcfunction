@@ -9,7 +9,7 @@ execute unless score @s StatusRegister matches -2147483648..2147483647 run funct
 
 ##? ショップ, restore, refinement: アイテムピックアップ
 execute store success score @s RepaircostBoolen run clear @s *[minecraft:lock={components:{"minecraft:repair_cost":255}}] 0
-execute if entity @s[scores={RepaircostBoolen=1}] run function modify:modify_playertick
+execute if entity @s[scores={RepaircostBoolen=1}] at @s run function modify:modify_playertick
 
 ##? ステータス関連
 # 経験値
@@ -27,12 +27,6 @@ scoreboard players operation @s LastSelectedSlot = @s CurrentSelectSlot
 
 #// メインハンドのステータス計算
 #//function damageapi:status/player/calc/mainhand
-
-# ステータスを有効化
-function damageapi:status/player/set_status
-
-# ステータス表示
-function damageapi:status/player/show_status
 
 ###? 職業関連
 # scoreboard 表示 (adventure のみ)
@@ -57,8 +51,17 @@ execute if entity @s[scores={DeathCount=3..}] run function damageapi:status/when
 # 選択用アイテムを消す
 clear @s *[minecraft:lock={components:{"minecraft:repair_cost": 255}}]
 
+# ステータスを有効化
+function damageapi:status/player/set_status
+
+# ステータス表示
+function damageapi:status/player/show_status
+
 #* ステージギミック
 function stage:player/gimmick
+
+# enchant: recharge
+execute if entity @s[tag=recharge_act] run function item:enc/recharge_remove
 
 # 寝たときの回復
 execute if predicate damageapi:go_bed run function damageapi:status/player/regen_comp

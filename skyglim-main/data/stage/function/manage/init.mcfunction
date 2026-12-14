@@ -30,6 +30,7 @@ scoreboard objectives add stage.ex.5 dummy
 scoreboard objectives add stage.ex.6 dummy
 scoreboard objectives add stage.ex.7 dummy
 scoreboard objectives add stage.ex.8 dummy
+scoreboard objectives add stage.ex.x dummy
 
 # 初期値の設定
 scoreboard players set _ stage.1 1
@@ -58,13 +59,30 @@ scoreboard players set _ stage.ex.6 1
 scoreboard players set _ stage.ex.7 1
 scoreboard players set _ stage.ex.8 1
 
+scoreboard players set $s8.button.1 _ 0
+scoreboard players set $s8.button.2 _ 0
+scoreboard players set $s8.button.3 _ 0
+scoreboard players set $s8.question.phase _ 1
+
 # 入場時のやつ
 scoreboard objectives add stage.enter dummy
 
 scoreboard objectives add s4.updown dummy
 scoreboard objectives add s5.gimmick dummy
 scoreboard objectives add s7.gimmick dummy
-
+scoreboard objectives add s10.gimmick dummy
+scoreboard objectives add s11.gimmick dummy
+scoreboard objectives add s13.gimmick dummy
+scoreboard players set $all s13.gimmick 0
+scoreboard objectives add s13.updown dummy
+scoreboard objectives add s16.gimmick dummy
+scoreboard objectives add ex2.updown dummy
+scoreboard objectives add ex5.froze.timer dummy
+scoreboard objectives add ex5.froze.count dummy
+scoreboard objectives add ex5.froze.count.all dummy
+scoreboard objectives add ex5.campfire dummy
+scoreboard objectives add exx.updown dummy
+scoreboard objectives add exx.gimmick dummy
 
 # ついでに街の初期設定
 forceload add 60 168 138 202
@@ -75,11 +93,14 @@ forceload add 60 168 138 202
     summon minecraft:armor_stand 98 52 198 {Tags: ["shop", "armor"], Invisible: true, Invulnerable: true}
     summon minecraft:armor_stand 96 52 198 {Tags: ["shop", "other"], Invisible: true, Invulnerable: true}
     summon minecraft:armor_stand 75 53 172 {Tags: ["shop", "magic"], Invisible: true, Invulnerable: true}
+    summon minecraft:armor_stand 135 52 195 {Tags: ["shop", "fishing"], Invisible: true, Invulnerable: true}
+    summon minecraft:armor_stand 10795 185 55 {Tags: ["shop", "cloud"], Invisible: true, Invulnerable: true}
 
     # restore, refinement, enchant
     summon minecraft:armor_stand 98 52 174 {Tags: ["shop", "restore"], Invisible: true, Invulnerable: true}
     summon minecraft:armor_stand 109 52 194 {Tags: ["shop", "refinement"], Invisible: true, Invulnerable: true}
     summon minecraft:armor_stand 109 52 174 {Tags: ["shop", "enchantment"], Invisible: true, Invulnerable: true}
+    summon minecraft:armor_stand 90 63 263 {Tags: ["shop", "token"], Invisible: true, Invulnerable: true, NoGravity: true}
 
     # sell
     summon minecraft:armor_stand 116 50 191 {Tags: ["shop", "sell"], Invisible: true, Invulnerable: true}
@@ -93,6 +114,9 @@ scoreboard players set $magic_progress story.progress 1
 # gamerule
 gamerule sendCommandFeedback false
 gamerule pvp false
+gamerule mobGriefing false
+gamerule doDaylightCycle false
+time set midnight
 
 # status reset
 scoreboard objectives remove StatusRegister

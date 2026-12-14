@@ -4,8 +4,8 @@
 # at @n[predicate=entity:entity_enemy,tag=boss,tag=s1]
 # 
 
-# random
-execute store result score s4-type BossMoves run random value 1..5
+#+ 行動選択
+    function stage:boss/4/move/select
 
 # 1: 上下移動
 #execute if score s4-type BossMoves matches 1 run function stage:boss/4/move/1/root

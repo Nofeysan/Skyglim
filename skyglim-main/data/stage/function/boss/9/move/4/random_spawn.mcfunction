@@ -18,9 +18,12 @@
 execute store result score _ _ run random value 0..1
 
 # summon
-execute if score _ _ matches 0 run function stage:boss/9/move/4/pickaxe
-execute if score _ _ matches 1 run function stage:boss/9/move/4/shovel
+execute if score _ _ matches 0 if score _ difficulty matches 1 run function stage:boss/9/move/4/pickaxe {hp: 28000, dmg: 27, str: 22, def: 15}
+execute if score _ _ matches 0 if score _ difficulty matches 2 run function stage:boss/9/move/4/pickaxe {hp: 32000, dmg: 30, str: 24, def: 17}
+execute if score _ _ matches 0 if score _ difficulty matches 3 run function stage:boss/9/move/4/pickaxe {hp: 36000, dmg: 32, str: 26, def: 18}
+execute if score _ _ matches 0 if score _ difficulty matches 4 run function stage:boss/9/move/4/pickaxe {hp: 41000, dmg: 34, str: 30, def: 19}
 
-# sound
-playsound minecraft:entity.wither.ambient voice @a ~ ~ ~ 0.3 1
-particle minecraft:witch ~ ~ ~ 0.5 0.7 0.5 0.1 120
+execute if score _ _ matches 1 if score _ difficulty matches 1 run function stage:boss/9/move/4/shovel {hp: 28000, dmg: 26, str: 19, def: 15}
+execute if score _ _ matches 1 if score _ difficulty matches 2 run function stage:boss/9/move/4/shovel {hp: 32000, dmg: 29, str: 21, def: 17}
+execute if score _ _ matches 1 if score _ difficulty matches 3 run function stage:boss/9/move/4/shovel {hp: 36000, dmg: 31, str: 23, def: 18}
+execute if score _ _ matches 1 if score _ difficulty matches 4 run function stage:boss/9/move/4/shovel {hp: 41000, dmg: 33, str: 25, def: 20}

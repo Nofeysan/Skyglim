@@ -5,7 +5,7 @@
 # 
 
 # loot
-loot give @a[distance=..30] loot entity:mob_drop/2/boss
+execute at @a[distance=..30] run loot spawn ~ ~ ~ loot entity:mob_drop/2/boss
 
 # kill
 effect give @e[predicate=entity:entity_enemy, distance=..30] minecraft:wind_charged 1 100
@@ -35,5 +35,4 @@ forceload remove 9931 -36 9931 -36
 scoreboard players set $stage_progress _ 2
 
 # shop
-execute unless score $boss_slain_2 story.progress matches 1 run function shop:token/open/2
-scoreboard players set $boss_slain_2 story.progress 1
+function shop:token/open/root {i: 2}

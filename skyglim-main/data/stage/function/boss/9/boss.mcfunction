@@ -4,7 +4,7 @@
 # 
 # 
 
-summon minecraft:zombie ~ ~ ~ \
+$summon minecraft:zombie ~ ~ ~ \
                         {\
                             attributes: [\
                                 {id: "minecraft:armor", base: -1024},\
@@ -30,12 +30,12 @@ summon minecraft:zombie ~ ~ ~ \
                             CustomName: {translate: "entity.stage.9.boss.name", color: "#be2152", italic: false},\
                             data: {\
                                 "status": {\
-                                    "max_hp": 725000,\
-                                    "current_hp": 725000,\
+                                    "max_hp": $(hp),\
+                                    "current_hp": $(hp),\
                                     \
-                                    "dmg": 32,\
-                                    "str": 26,\
-                                    "def": 67,\
+                                    "dmg": $(dmg),\
+                                    "str": $(str),\
+                                    "def": $(def),\
                                     \
                                     "xp": 1500,\
                                     \

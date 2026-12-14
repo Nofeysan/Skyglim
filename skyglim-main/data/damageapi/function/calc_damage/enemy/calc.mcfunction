@@ -126,8 +126,15 @@ execute store result storage km_solver: vars.E float 0.001 run random value 900.
 # 実行
 execute at @p run function km_solver:solve
 
+# tag: crit.only の場合、攻撃を無効化
+execute if entity @s[tag=crit.only] unless score c_did Temp matches 1 run data modify storage km_solver: outputs[0] set value 0.01d
+
 ##* true-damage 処理（防御貫通）
 execute if predicate entity:is_wind_charged run function damageapi:calc_damage/true-damage/enemy
+
+# ダメージだめだよ
+execute if entity @s[tag=boss, tag=exx] if score $cant_damage _ matches 1 run data modify storage km_solver: outputs[0] set value 0.1f
+
 
 #! debug
 #-tellraw @a [{text:"\ue010 与ダメージ(軽減後) float: ",color: "#92f3a4"},{"storage": "km_solver:","nbt": "outputs[0]"}]
@@ -140,7 +147,7 @@ execute if score DealtDamage Temp matches ..-1 run scoreboard players set DealtD
 
 # 防具効果：攻撃時のやつ
 execute on attacker if entity @s[type=minecraft:player] run function damageapi:calc_damage/enemy/armor/when_damage
-execute on attacker if entity @s[type=minecraft:armor_stand] as @p run function damageapi:calc_damage/enemy/armor/when_damage
+execute on attacker if entity @s[type=minecraft:armor_stand] as @p[distance=..20] run function damageapi:calc_damage/enemy/armor/when_damage
 
 
 
@@ -173,7 +180,7 @@ execute at @s if score current Temp matches ..0 run function damageapi:calc_dama
 execute on attacker run scoreboard players reset @s UseBow
 scoreboard players set cc_r Temp 0
 scoreboard players set cd Temp 0
-scoreboard players reset c_did Temp
+scoreboard players set c_did Temp 0
 execute on attacker run scoreboard players reset @s ChargeRate
 
 # 最後にタグをとる

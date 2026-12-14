@@ -1,70 +1,10 @@
-#> entity:spawner/stage/3/1
+#> entity:spawner/stage/1/11
 # 
-# {"xyz": "~ ~ ~"} で場所を指定する
-# equipment: head, chest, legs, feet, mainhand, offhand, saddle, (body)
+# input: 
+#   xyz: position
 # 
 
-summon minecraft:spawner_minecart ~ ~ ~ \
-{\
-    Delay: 0,\
-    \
-    MinSpawnDelay: 300,\
-    MaxSpawnDelay: 500,\
-    SpawnCount: 3,\
-    SpawnRange: 4,\
-    \
-    MaxNearbyEntities: 4,\
-    RequiredPlayerRange: 16,\
-    \
-    SpawnPotentials: [\
-        {\
-            data: {\
-                entity: {\
-                    id: "minecraft:villager", Health: -1, DeathTime: 20,\
-                    attributes: [{id: "minecraft:scale", base: 0}],\
-                    Passengers: [\
-                        {\
-                            id: "minecraft:spider",\
-                            attributes: [\
-                                {id: "minecraft:armor", base: -1024},\
-                                {id: "minecraft:max_health", base: 1024},\
-                                {id: "minecraft:max_absorption", base: 1024},\
-                                {id: "minecraft:knockback_resistance", base: 1024},\
-                                \
-                                {id:"minecraft:movement_speed", base: 0.245}\
-                            ],\
-                            Health: 1024,\
-                            AbsorptionAmount: 1024,\
-                            equipment: {},\
-                            drop_chances: {\
-                                head: 0.0f, chest: 0.0f, legs: 0.0f, feet: 0.0f, mainhand: 0.0f, offhand: 0.0f\
-                            },\
-                            CustomName: {translate: "entity.stage.3.3.name", color: "#ffffff", italic: false},\
-                            data: {\
-                                "status": {\
-                                    "max_hp": 7500,\
-                                    "current_hp": 7500,\
-                                    \
-                                    "dmg": 17,\
-                                    "str": 27,\
-                                    "def": 5,\
-                                    \
-                                    "xp": 20,\
-                                    \
-                                    "lore": "entity.stage.3.3.lore",\
-                                    \
-                                    "loot": "3/3-3"\
-                                }\
-                            },\
-                            active_effects: [\
-                                {id: "minecraft:hero_of_the_village", duration: 2, amplifier: 1, show_icon: false, show_particles: false}\
-                            ],\
-                            Team: "enemy"\
-                        }\
-                    ]\
-                }\
-            },\
-            weight: 1\
-        }\
-    ], Tags: ["Spawner"], Invulnerable: true, NoGravity: true\
-}
+$execute if score _ difficulty matches 1 positioned $(xyz) run function entity:spawner/stage/3/13s {hp: 6200, dmg: 15, str: 24, def: 4}
+$execute if score _ difficulty matches 2 positioned $(xyz) run function entity:spawner/stage/3/13s {hp: 7500, dmg: 17, str: 27, def: 5}
+$execute if score _ difficulty matches 3 positioned $(xyz) run function entity:spawner/stage/3/13s {hp: 8800, dmg: 18, str: 28, def: 6}
+$execute if score _ difficulty matches 4 positioned $(xyz) run function entity:spawner/stage/3/13s {hp: 9700, dmg: 20, str: 29, def: 7}

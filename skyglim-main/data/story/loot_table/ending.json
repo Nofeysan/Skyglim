@@ -1,0 +1,45 @@
+{
+    "type": "minecraft:chest",
+    "pools": [
+        {
+            "rolls": 1,
+            "entries": [
+                {
+                    "type": "minecraft:item",
+                    "name": "minecraft:written_book",
+                    "functions": [
+                        {
+                            "function": "minecraft:set_name",
+                            "name": {
+                                "translate": "ending.replay.book.name",
+                                "color": "#beff77",
+                                "italic": false
+                            }
+                        },
+                        {
+                            "function": "minecraft:set_components",
+                            "components": {
+                                "minecraft:written_book_content": {
+                                    "title": {
+                                        "raw": "鍵の作り方"
+                                    },
+                                    "author": "§k@@@@@",
+                                    "pages": [
+                                        {
+                                            "raw": [
+                                                {"text": "\n\n\n"},
+                                                {"translate": "ending.book.normal", "color": "#58535e", "click_event": {"action": "run_command", "command": "trigger story.trigger set 2000"}},
+                                                {"text": "\n\n\n\n"},
+                                                {"translate": "ending.book.happy", "color": "#e57cdd", "click_event": {"action": "run_command", "command": "trigger story.trigger set 2001"}}
+                                            ]
+                                        }
+                                    ]
+                                }
+                            }
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}

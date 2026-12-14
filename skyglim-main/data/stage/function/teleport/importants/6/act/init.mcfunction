@@ -13,6 +13,4 @@ playsound minecraft:entity.item.break voice @a ~ ~ ~ 0.7 1
 
 # score
 scoreboard players set $s6.gate.key.use _ 1
-
-# tick score
 scoreboard players set $s6.gate.effect _ -1

@@ -9,9 +9,13 @@ fill ~ ~ ~ ~ ~2 ~ minecraft:air
 setblock ~ ~ ~ minecraft:polished_diorite
 
 # summon
-execute positioned ~ ~3 ~ run function stage:boss/9/boss
+execute if score _ difficulty matches 1 positioned ~ ~2 ~ run function stage:boss/9/boss {hp: 728300, dmg: 30, str: 24, def: 62}
+execute if score _ difficulty matches 2 positioned ~ ~2 ~ run function stage:boss/9/boss {hp: 891000, dmg: 32, str: 26, def: 67}
+execute if score _ difficulty matches 3 positioned ~ ~2 ~ run function stage:boss/9/boss {hp: 965200, dmg: 34, str: 28, def: 68}
+execute if score _ difficulty matches 4 positioned ~ ~2 ~ run function stage:boss/9/boss {hp: 1073000, dmg: 36, str: 30, def: 70}
 scoreboard players set s9 BossMoves 120
 scoreboard players set $s9.boss.half _ 0
+scoreboard players set $s9.brain _ 0
 
 # title
 title @a[distance=..30] times 10 40 20

@@ -1,0 +1,40 @@
+{
+    "display": {
+        "icon": {
+            "id": "minecraft:bell",
+            "components": {
+                "minecraft:enchantment_glint_override": false
+            }
+        },
+        "title": {
+            "translate": "quest.advancement.quest.7.name",
+            "color": "#fff6fe"
+        },
+        "description": [
+            {
+                "translate": "",
+                "color": "#fff6fe"
+            },
+            {
+                "translate": "quest.advancement.quest.7.lore.1",
+                "color": "#ffd728",
+                "underlined": true
+            },
+            "",
+            {
+                "translate": "quest.advancement.quest.7.lore.2",
+                "color": "#fff6fe"
+            }
+        ],
+        "announce_to_chat": false,
+        "show_toast": true,
+        "frame": "task",
+        "hidden": true
+    },
+    "criteria": {
+        "main": {
+            "trigger": "minecraft:impossible"
+        }
+    },
+    "parent": "story:quest/list"
+}

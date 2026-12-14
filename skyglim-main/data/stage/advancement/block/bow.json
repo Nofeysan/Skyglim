@@ -31,5 +31,5 @@
             }
         }
     },
-    "parent": "stage:block/root"
+    "parent": "stage:block/damage"
 }

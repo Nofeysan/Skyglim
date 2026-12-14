@@ -1,0 +1,25 @@
+{
+    "display": {
+        "icon": {
+            "id": "minecraft:diamond_horse_armor"
+        },
+        "title": {
+            "translate": "quest.advancement.root.name",
+            "color": "#fff6fe"
+        },
+        "description": {
+            "translate": "quest.advancement.root.lore",
+            "color": "#fff6fe"
+        },
+        "announce_to_chat": false,
+        "show_toast": false,
+        "frame": "task",
+        "hidden": false,
+        "background": "minecraft:block/blue_stained_glass"
+    },
+    "criteria": {
+        "main": {
+            "trigger": "minecraft:tick"
+        }
+    }
+}

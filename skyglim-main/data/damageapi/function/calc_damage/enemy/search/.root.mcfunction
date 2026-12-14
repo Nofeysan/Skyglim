@@ -30,3 +30,15 @@
 
     # 戦神の加護: +12%
         execute if score $shard_id_calc _ matches 1203010 run scoreboard players add _ _ 12
+
+    # 魚のチャーム: +8%
+        execute if score $shard_id_calc _ matches 320404 run scoreboard players add _ _ 8
+
+    # 紅玉の矢: +50%
+        execute if score $shard_id_calc _ matches 320604 run scoreboard players add _ _ 50
+
+    # 蒼玉の矢: -40%
+        execute if score $shard_id_calc _ matches 320605 run scoreboard players remove _ _ 40
+
+    # 紫晶の矢: -30%
+        execute if score $shard_id_calc _ matches 320606 run scoreboard players remove _ _ 30

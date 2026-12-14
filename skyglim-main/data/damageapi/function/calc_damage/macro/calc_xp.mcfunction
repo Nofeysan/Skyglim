@@ -12,8 +12,18 @@
         # デフォ
         execute store result score randint Temp run random value 80..120
 
-        # 経験値のしおり (xp +5%)
-        execute if predicate damageapi:item/has_1110110 store result score randint Temp run random value 85..125
+        # shard check
+            # 取得
+                data modify storage damageapi: calc.shard set from entity @s Inventory
+
+                execute store result score $shard_id_calc _ run data get storage damageapi: calc.shard[{Slot: 9b}].components."minecraft:repair_cost"
+                function damageapi:calc_damage/macro/search/.root
+
+                execute store result score $shard_id_calc _ run data get storage damageapi: calc.shard[{Slot: 10b}].components."minecraft:repair_cost"
+                function damageapi:calc_damage/macro/search/.root
+
+                execute store result score $shard_id_calc _ run data get storage damageapi: calc.shard[{Slot: 11b}].components."minecraft:repair_cost"
+                function damageapi:calc_damage/macro/search/.root
 
     scoreboard players operation _ _ *= randint Temp
     scoreboard players operation _ _ /= #100 num

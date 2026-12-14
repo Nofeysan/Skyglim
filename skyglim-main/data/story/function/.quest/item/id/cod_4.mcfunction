@@ -1,0 +1,21 @@
+#> story:.quest/item/id/zouni
+# 
+# 
+# 
+# 
+
+# 幸運を消す
+    effect clear @s minecraft:luck
+
+# 緩衝体力 add
+    scoreboard players operation _ _ = @s MaxHealth
+    scoreboard players operation _ _ *= #16 num
+    scoreboard players operation _ _ /= #100 num
+    scoreboard players operation @s Absorption += _ _
+
+# 通知と音
+    execute at @s run playsound minecraft:entity.experience_orb.pickup voice @s ~ ~ ~ 1.2 1
+    execute at @s run particle minecraft:dust{color: 15316272, scale: 1.6} ~ ~0.5 ~ 0.7 1.2 0.7 0 220
+
+    tellraw @s [{text: "◆ 緩衝体力 +16%", color: "gray"}]
+

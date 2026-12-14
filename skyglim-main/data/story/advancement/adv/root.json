@@ -1,0 +1,25 @@
+{
+    "display": {
+        "icon": {
+            "id": "minecraft:map"
+        },
+        "title": {
+            "translate": "advancement.skyglim.root.name",
+            "color": "#fff6fe"
+        },
+        "description": {
+            "translate": "advancement.skyglim.root.lore",
+            "color": "#fff6fe"
+        },
+        "announce_to_chat": false,
+        "show_toast": false,
+        "frame": "task",
+        "hidden": false,
+        "background": "minecraft:block/lime_stained_glass"
+    },
+    "criteria": {
+        "main": {
+            "trigger": "minecraft:tick"
+        }
+    }
+}

@@ -32,12 +32,18 @@ execute if score @s occupation matches 3 run function entity:scoreboard/level/ta
 execute if score @s occupation matches 4 run function entity:scoreboard/level/magic
 execute if score @s occupation matches 5 run function entity:scoreboard/level/zuishou
 
-# ステータスを有効化
-function damageapi:status/player/check
-
 # 全回復
 scoreboard players operation @s CurrentHealth = @s MaxHealth
 scoreboard players operation @s CurrentMP = @s MaxMP
+
+# ステータスを有効化
+function damageapi:status/player/check
+
+# adv
+execute if score @s CurrentLv matches 10.. run advancement grant @s only story:adv/lv.1
+execute if score @s CurrentLv matches 30.. run advancement grant @s only story:adv/lv.2
+execute if score @s CurrentLv matches 50.. run advancement grant @s only story:adv/lv.3
+execute if score @s CurrentLv matches 100.. run advancement grant @s only story:adv/lv.4
 
 # もし、まだ超えてたら再帰
 execute if score @s NextXp <= @s CurrentXp run function entity:scoreboard/level/root

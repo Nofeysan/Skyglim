@@ -35,8 +35,6 @@
 
     # LUCK
     scoreboard players operation @s Luck -= @s token.useto.luck
-    scoreboard players operation @s Luck -= @s token.useto.luck
-    scoreboard players operation @s Luck -= @s token.useto.luck
     scoreboard players operation @s token += @s token.useto.luck
     scoreboard players set @s token.useto.luck 0
 

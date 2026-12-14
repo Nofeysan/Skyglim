@@ -9,8 +9,12 @@ fill ~ ~ ~ ~ ~2 ~ minecraft:air
 setblock ~ ~ ~ minecraft:oak_log
 
 # summon
-execute positioned ~ ~2 ~ run function stage:boss/2/boss
+execute if score _ difficulty matches 1 positioned ~ ~2 ~ run function stage:boss/2/boss {hp: 174400, dmg: 13, str: 15, def: 30}
+execute if score _ difficulty matches 2 positioned ~ ~2 ~ run function stage:boss/2/boss {hp: 201600, dmg: 15, str: 18, def: 35}
+execute if score _ difficulty matches 3 positioned ~ ~2 ~ run function stage:boss/2/boss {hp: 248300, dmg: 16, str: 20, def: 37}
+execute if score _ difficulty matches 4 positioned ~ ~2 ~ run function stage:boss/2/boss {hp: 293700, dmg: 17, str: 21, def: 39}
 scoreboard players set s2 BossMoves 120
+scoreboard players set $s2.brain _ 0
 
 # title
 title @a[distance=..30] times 10 40 20
@@ -29,11 +33,3 @@ bossbar add minecraft:stage2.boss {translate: "entity.stage.2.boss.name", color:
 bossbar set minecraft:stage2.boss color green
 bossbar set minecraft:stage2.boss visible true
 bossbar set minecraft:stage2.boss players @a
-
-# team
-team add bomb.1
-team modify bomb.1 color red
-team add bomb.2
-team modify bomb.2 color yellow
-team add bomb.3
-team modify bomb.3 color green

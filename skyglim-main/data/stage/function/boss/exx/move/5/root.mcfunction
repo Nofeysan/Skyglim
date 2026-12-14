@@ -1,0 +1,15 @@
+#> stage:boss/6/move/2/root
+# 
+# スポナーからランダムに浮かせてAoE
+# 
+# 
+
+# AoE + sword
+    execute if score exx BossMoves matches 200 as @a[distance=..50] at @s run playsound minecraft:entity.experience_orb.pickup voice @s ~ ~ ~ 0.4 2
+    execute if score exx BossMoves matches 200 at @a[distance=..50] positioned ~ 147 ~ run function stage:boss/exx/move/5/aoe {r: 19}
+    execute if score exx BossMoves matches 200 at @a[distance=..50] positioned ~ ~5 ~ run function stage:boss/exx/move/5/summon_sword
+
+# 落下とかは全部剣側で別で動きます
+
+# reset
+execute if score exx BossMoves matches 260.. run scoreboard players set exx BossMoves 100

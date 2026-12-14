@@ -6,7 +6,7 @@
 
 # tellraw
 tellraw @a ""
-tellraw @a [{translate: "story.kalmia"}, {translate: "story.tutorial.32"}]
+tellraw @a [{text: ''}, {translate: "story.kalmia", color: '#e5a8e5'}, {translate: "story.tutorial.32"}]
 
 # 自動進行
 schedule function story:0-tutorial/33 60t

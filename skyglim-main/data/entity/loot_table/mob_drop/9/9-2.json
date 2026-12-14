@@ -19,7 +19,7 @@
                 },
                 {
                     "type": "minecraft:loot_table",
-                    "value": "item:currency/lb",
+                    "value": "item:currency/el",
                     "weight": 1
                 }
             ]
@@ -43,22 +43,35 @@
             ]
         },
         {
+            "rolls": {
+                "min": 0,
+                "max": 2
+            },
+            "entries": [
+                {
+                    "type": "minecraft:loot_table",
+                    "value": "crafting:ingredients/mob/spider_eye",
+                    "weight": 975
+                },
+                {
+                    "type": "minecraft:loot_table",
+                    "value": "crafting:ingredients/mob/e_spider_eye",
+                    "weight": 25
+                }
+            ]
+        },
+        {
             "rolls": 1,
             "entries": [
                 {
                     "type": "minecraft:loot_table",
-                    "value": "entity:mob_drop/9/restore/.all",
-                    "weight": 625
-                },
-                {
-                    "type": "minecraft:loot_table",
                     "value": "entity:mob_drop/10/restore/.all-r",
-                    "weight": 250
+                    "weight": 75
                 },
                 {
                     "type": "minecraft:loot_table",
                     "value": "entity:mob_drop/11/restore/.all-e",
-                    "weight": 125
+                    "weight": 25
                 }
             ],
             "conditions": [

@@ -5,6 +5,7 @@
 # 
 
 # tellraw
+scoreboard players enable @a story.trigger
 tellraw @a [{translate: "story.???"}, {translate: "story.tutorial.6", click_event: {action: "run_command", command: "trigger story.trigger set 20"}}]
 
 # 自動進行

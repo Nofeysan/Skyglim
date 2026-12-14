@@ -21,6 +21,7 @@ scoreboard objectives add act_MagicPoint dummy "魔力(防具・オフハンド)
 scoreboard objectives add act_Luck dummy "運(防具・オフハンド)"
 
 scoreboard objectives add multi dummy "倍率"
+scoreboard objectives add WateraBreathingApplied dummy "waterbreathing applied"
 
 scoreboard objectives add DamageTemp dummy "計算用"
 scoreboard objectives add IsChangedStatus dummy "メインハンド検知用"
@@ -57,6 +58,7 @@ scoreboard players set #2 num 2
 scoreboard players set #3 num 3
 scoreboard players set #4 num 4
 scoreboard players set #5 num 5
+scoreboard players set #7 num 7
 scoreboard players set #8 num 8
 scoreboard players set #9 num 9
 scoreboard players set #10 num 10

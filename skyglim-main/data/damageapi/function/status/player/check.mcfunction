@@ -101,5 +101,12 @@
         execute if score @s act_Speed matches ..-1 run scoreboard players set @s act_Speed 0
         execute if score @s act_Luck matches ..-1 run scoreboard players set @s act_Luck 0
 
+# crit adv
+    execute if score @s act_CritChance matches ..-1 run advancement grant @s only story:adv/crit.rate.0
+    execute if score @s act_CritChance matches 100.. run advancement grant @s only story:adv/crit.rate.100
+
+# luck set
+    execute if score @s act_Luck matches 401.. run scoreboard players set @s act_Luck 400
+
 #! debug
 #-tellraw @s {text: "\uE010 Status Checked!"}

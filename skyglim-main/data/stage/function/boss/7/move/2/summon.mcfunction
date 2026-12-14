@@ -4,9 +4,9 @@
 # 
 # 
 
-summon minecraft:spawner_minecart 9798 3 -358 \
+$summon minecraft:spawner_minecart 9798 3 -358 \
 {\
-    SpawnCount: 16, Delay: 0, MinSpawnDelay: 1000, MaxSpawnDelay: 1000, MaxNearbyEntities: 1000, \
+    SpawnCount: $(i), Delay: 0, MinSpawnDelay: 1000, MaxSpawnDelay: 1000, MaxNearbyEntities: 1000, \
     SpawnRange: 20, \
     SpawnData: { \
         entity: { \

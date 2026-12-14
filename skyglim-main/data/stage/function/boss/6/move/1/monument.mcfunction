@@ -25,12 +25,12 @@ summon minecraft:skeleton ~ ~ ~ \
                             CustomName: {translate: "entity.stage.6.3.name", color: "#ffffff", italic: false},\
                             data: {\
                                 "status": {\
-                                    "max_hp": 7000,\
-                                    "current_hp": 7000,\
+                                    "max_hp": 12000,\
+                                    "current_hp": 12000,\
                                     \
                                     "dmg": 25,\
                                     "str": 40,\
-                                    "def": 15,\
+                                    "def": 10,\
                                     \
                                     "xp": 9,\
                                     \

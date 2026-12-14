@@ -37,7 +37,7 @@
             "entries": [
                 {
                     "type": "minecraft:loot_table",
-                    "value": "entity:mob_drop/1/restore/.all"
+                    "value": "entity:mob_drop/1/restore/.all-armor"
                 }
             ],
             "conditions": [
@@ -59,7 +59,7 @@
             "conditions": [
                 {
                     "condition": "minecraft:random_chance",
-                    "chance": 0.0075
+                    "chance": 0.002
                 }
             ]
         }

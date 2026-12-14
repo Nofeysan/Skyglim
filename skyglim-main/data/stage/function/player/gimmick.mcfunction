@@ -20,6 +20,7 @@ execute if block ~ ~-0.3 ~ minecraft:clay run advancement grant @s only stage:bl
 #- 怠惰床
 execute if block ~ ~-0.3 ~ minecraft:mycelium run effect give @s minecraft:mining_fatigue 1 0
 execute if block ~ ~-0.3 ~ minecraft:mycelium run effect give @s minecraft:hunger 1 55
+execute if block ~ ~-0.3 ~ minecraft:mycelium run effect give @s minecraft:bad_omen 5 0
 execute if block ~ ~-0.3 ~ minecraft:mycelium run advancement grant @s only stage:block/lazy
 
 #- 呪い床
@@ -39,5 +40,23 @@ execute unless block ~ ~-0.75 ~ minecraft:dead_brain_coral_block if entity @s[ta
 execute if entity @s[tag=cant_jump] run function stage:player/cant_jump/act
 execute if block ~ ~-0.3 ~ minecraft:dead_brain_coral_block run advancement grant @s only stage:block/not_jump
 
+# 浮遊床
+execute if block ~ ~-0.3 ~ minecraft:white_shulker_box run effect give @s minecraft:levitation 1 9
+execute if block ~ ~-0.3 ~ minecraft:white_shulker_box run advancement grant @s only stage:block/levi
+
 # 帰還用
 execute if score @s ReturnPearl matches 0.. run function stage:player/return/every
+
+# gimmick
+    # S10 go to the sky
+        execute if score @s s10.gimmick matches -1.. at @s run function stage:teleport/importants/10/root
+
+    # S11 落ちたら初期地点に戻る
+        execute positioned 10416 244 -465 if entity @s[dx=261, dy=75, dz=181] at @s if block ~ ~-0.3 ~ minecraft:light_gray_stained_glass run function stage:player/cant_jump/fall/s11
+
+    # SP5: 松明のやつ
+        execute positioned 10240 8 -288 if entity @s[dx=70, dy=48, dz=234] run function stage:player/sp5/root
+        execute positioned 10240 8 -288 unless entity @s[dx=70, dy=48, dz=234] run clear @s *[minecraft:repair_cost=310501]
+
+    # SP7: 落ちたら初期地点に戻る
+        execute positioned 10936 226 273 if entity @s[dx=172, dy=93, dz=141] at @s if block ~ ~-0.3 ~ minecraft:light_gray_stained_glass run function stage:player/cant_jump/fall/sp6

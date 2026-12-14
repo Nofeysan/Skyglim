@@ -1,2 +1,2 @@
-py generate_item.py
+python generate_item.py
 pause

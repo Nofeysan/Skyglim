@@ -1,0 +1,123 @@
+{
+    "type": "minecraft:chest",
+    "pools": [
+        {
+            "rolls": 1,
+            "entries": [
+                {
+                    "type": "minecraft:item",
+                    "name": "minecraft:magma_cream",
+                    "functions": [
+                        {
+                            "function": "minecraft:set_name",
+                            "name": {
+                                "translate": "quest.4.item.food.salmon.name",
+                                "color": "#fff6fe",
+                                "italic": false
+                            }
+                        },
+                        {
+                            "function": "minecraft:set_lore",
+                            "lore": [
+                                {
+                                    "text": ""
+                                },
+                                {
+                                    "translate": "quest.4.item.food.salmon.lore.1",
+                                    "color": "#ffffff",
+                                    "italic": false
+                                },
+                                {
+                                    "translate": "quest.4.item.food.salmon.lore.2",
+                                    "color": "#ffffff",
+                                    "italic": false
+                                },
+                                {
+                                    "translate": "common.lore.line.2",
+                                    "color": "dark_gray",
+                                    "italic": false
+                                },
+                                [
+                                    {
+                                        "translate": "common.effect",
+                                        "color": "gray",
+                                        "italic": false
+                                    },
+                                    {
+                                        "text": "HP +13%",
+                                        "color": "#e094d7"
+                                    }
+                                ],
+                                [
+                                    {
+                                        "translate": "common.effect.2",
+                                        "color": "gray",
+                                        "italic": false
+                                    },
+                                    {
+                                        "text": "緩衝体力 +10%",
+                                        "color": "#e9b530"
+                                    }
+                                ],
+                                [
+                                    {
+                                        "translate": "magic.cooldown",
+                                        "color": "gray",
+                                        "italic": false
+                                    },
+                                    {
+                                        "text": "45.00 sec.",
+                                        "color": "#bce2e8"
+                                    }
+                                ],
+                                {
+                                    "translate": "common.lore.line.2",
+                                    "color": "dark_gray",
+                                    "italic": false
+                                }
+                            ],
+                            "mode": "replace_all"
+                        },
+                        {
+                            "function": "minecraft:set_components",
+                            "components": {
+                                "minecraft:item_model": "minecraft:cooked_salmon",
+                                "minecraft:max_stack_size": 4,
+                                "minecraft:food": {
+                                    "saturation": 1,
+                                    "nutrition": 1,
+                                    "can_always_eat": true
+                                },
+                                "minecraft:use_cooldown": {
+                                    "seconds": 45.0,
+                                    "cooldown_group": "absorption"
+                                },
+                                "minecraft:consumable": {
+                                    "on_consume_effects": [
+                                        {
+                                            "type": "minecraft:apply_effects",
+                                            "effects": [
+                                                {
+                                                    "id": "minecraft:luck",
+                                                    "amplifier": 102,
+                                                    "duration": 2,
+                                                    "show_icon": false,
+                                                    "show_particles": false
+                                                }
+                                            ]
+                                        }
+                                    ]
+                                },
+                                "minecraft:repair_cost": 320402
+                            }
+                        },
+                        {
+                            "function": "minecraft:set_count",
+                            "count": 2
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}

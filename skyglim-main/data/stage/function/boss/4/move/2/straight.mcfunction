@@ -8,7 +8,10 @@
 scoreboard players remove $count _ 1
 
 # damage
-execute if entity @a[distance=..2.5, tag=!s4.damaged] run effect give @a[distance=..2.5, tag=!s4.damaged] minecraft:wind_charged 1 40
+execute if entity @a[distance=..2.5, tag=!s4.damaged] if score _ difficulty matches 1 run effect give @a[distance=..2.5, tag=!s4.damaged] minecraft:wind_charged 1 15
+execute if entity @a[distance=..2.5, tag=!s4.damaged] if score _ difficulty matches 2 run effect give @a[distance=..2.5, tag=!s4.damaged] minecraft:wind_charged 1 40
+execute if entity @a[distance=..2.5, tag=!s4.damaged] if score _ difficulty matches 3 run effect give @a[distance=..2.5, tag=!s4.damaged] minecraft:wind_charged 1 60
+execute if entity @a[distance=..2.5, tag=!s4.damaged] if score _ difficulty matches 4 run effect give @a[distance=..2.5, tag=!s4.damaged] minecraft:wind_charged 1 90
 execute if entity @a[distance=..2.5, tag=!s4.damaged] run tag @a[distance=..2.5, tag=!s4.damaged] add s4.damaged
 
 # particle

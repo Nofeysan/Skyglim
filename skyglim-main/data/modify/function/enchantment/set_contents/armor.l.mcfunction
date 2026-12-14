@@ -19,7 +19,8 @@ loot replace block ~ ~-1 ~ container.16 loot modify:orange_glass
 loot replace block ~ ~-1 ~ container.17 loot modify:white_glass
 loot replace block ~ ~-1 ~ container.18 loot modify:enchantment/armor-l/thonos
 loot replace block ~ ~-1 ~ container.19 loot modify:white_glass
-loot replace block ~ ~-1 ~ container.20 loot modify:enchantment/armor-l/tough
+#loot replace block ~ ~-1 ~ container.20 loot modify:enchantment/armor-l/tough
+loot replace block ~ ~-1 ~ container.20 loot modify:white_glass
 loot replace block ~ ~-1 ~ container.21 loot modify:green_glass
 loot replace block ~ ~-1 ~ container.22 loot modify:green_glass
 loot replace block ~ ~-1 ~ container.23 loot modify:green_glass
