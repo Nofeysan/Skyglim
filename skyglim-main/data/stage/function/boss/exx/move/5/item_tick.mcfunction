@@ -19,36 +19,36 @@
 
 # 80~: ダメージ 1
     execute if score @s exx.gimmick matches 80 run function stage:boss/exx/move/5/aoe {r: 15}
-    execute if score @s exx.gimmick matches 80 run playsound minecraft:block.note_block.pling voice @a ~ ~ ~ 2 0.5
+    execute if score @s exx.gimmick matches 80 run playsound minecraft:block.note_block.pling voice @a ~ ~ ~ 1 0.5
     execute if score @s exx.gimmick matches 80 run function stage:boss/exx/move/5/particle {color: 3301326}
 
     execute if score @s exx.gimmick matches 100 run function stage:boss/exx/move/5/particle {color: 16766760}
-    execute if score @s exx.gimmick matches 100 run playsound minecraft:block.note_block.pling voice @a ~ ~ ~ 2 1.0
+    execute if score @s exx.gimmick matches 100 run playsound minecraft:block.note_block.pling voice @a ~ ~ ~ 1 1.0
 
     execute if score @s exx.gimmick matches 120 run function stage:boss/exx/move/5/particle {color: 12652105}
-    execute if score @s exx.gimmick matches 120 run playsound minecraft:block.note_block.pling voice @a ~ ~ ~ 2 2.0
+    execute if score @s exx.gimmick matches 120 run playsound minecraft:block.note_block.pling voice @a ~ ~ ~ 1 2.0
 
 # 180~: ダメージ 2
     execute if score @s exx.gimmick matches 180 run function stage:boss/exx/move/5/aoe {r: 15}
-    execute if score @s exx.gimmick matches 180 run playsound minecraft:block.note_block.pling voice @a ~ ~ ~ 2 0.5
+    execute if score @s exx.gimmick matches 180 run playsound minecraft:block.note_block.pling voice @a ~ ~ ~ 1 0.5
     execute if score @s exx.gimmick matches 180 run function stage:boss/exx/move/5/particle {color: 3301326}
 
     execute if score @s exx.gimmick matches 200 run function stage:boss/exx/move/5/particle {color: 16766760}
-    execute if score @s exx.gimmick matches 200 run playsound minecraft:block.note_block.pling voice @a ~ ~ ~ 2 1.0
+    execute if score @s exx.gimmick matches 200 run playsound minecraft:block.note_block.pling voice @a ~ ~ ~ 1 1.0
 
     execute if score @s exx.gimmick matches 220 run function stage:boss/exx/move/5/particle {color: 12652105}
-    execute if score @s exx.gimmick matches 220 run playsound minecraft:block.note_block.pling voice @a ~ ~ ~ 2 2.0
+    execute if score @s exx.gimmick matches 220 run playsound minecraft:block.note_block.pling voice @a ~ ~ ~ 1 2.0
 
 # 280~: ダメージ 3
     execute if score @s exx.gimmick matches 280 run function stage:boss/exx/move/5/aoe {r: 15}
-    execute if score @s exx.gimmick matches 280 run playsound minecraft:block.note_block.pling voice @a ~ ~ ~ 2 0.5
+    execute if score @s exx.gimmick matches 280 run playsound minecraft:block.note_block.pling voice @a ~ ~ ~ 1 0.5
     execute if score @s exx.gimmick matches 280 run function stage:boss/exx/move/5/particle {color: 3301326}
 
     execute if score @s exx.gimmick matches 300 run function stage:boss/exx/move/5/particle {color: 16766760}
-    execute if score @s exx.gimmick matches 300 run playsound minecraft:block.note_block.pling voice @a ~ ~ ~ 2 1.0
+    execute if score @s exx.gimmick matches 300 run playsound minecraft:block.note_block.pling voice @a ~ ~ ~ 1 1.0
 
     execute if score @s exx.gimmick matches 320 run function stage:boss/exx/move/5/particle {color: 12652105}
-    execute if score @s exx.gimmick matches 320 run playsound minecraft:block.note_block.pling voice @a ~ ~ ~ 2 2.0
+    execute if score @s exx.gimmick matches 320 run playsound minecraft:block.note_block.pling voice @a ~ ~ ~ 1 2.0
 
 # 340: kill
     execute if score @s exx.gimmick matches 340 run kill @n[type=minecraft:item_display, tag=gimmick]
