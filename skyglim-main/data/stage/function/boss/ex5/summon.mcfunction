@@ -17,6 +17,7 @@ scoreboard players set ex5 BossMoves 120
 scoreboard players set $ex5.boss.half _ 0
 scoreboard players set $ex5.boss.half.moved _ 0
 scoreboard players set $ex5.campfire ex5.campfire 360
+scoreboard players set $ex5.brain _ 0
 
 # title
 title @a[distance=..100] times 10 40 20

@@ -14,6 +14,7 @@ execute if score _ difficulty matches 2 positioned ~ ~2 ~ run function stage:bos
 execute if score _ difficulty matches 3 positioned ~ ~2 ~ run function stage:boss/4/boss {hp: 390000, dmg: 26, str: 29, def: 47}
 execute if score _ difficulty matches 4 positioned ~ ~2 ~ run function stage:boss/4/boss {hp: 410000, dmg: 27, str: 30, def: 48}
 scoreboard players set s4 BossMoves 120
+scoreboard players set $s4.brain _ 0
 
 # title
 title @a[distance=..30] times 10 40 20

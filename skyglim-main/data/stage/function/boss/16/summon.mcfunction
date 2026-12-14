@@ -16,6 +16,7 @@ execute if score _ difficulty matches 4 positioned ~ ~2 ~ run function stage:bos
 scoreboard players set s16 BossMoves 140
 scoreboard players set $s16.boss.half _ 0
 scoreboard players set $s16.boss.half.moved _ 0
+scoreboard players set $s16.brain _ 0
 
 execute positioned 9514 143 -504 as @e[tag=aj.skyglim.cecile.root, distance=..50] at @s run function aj:skyglim/cecile/remove/this
 execute positioned ~ ~3 ~ run function aj:skyglim/cecile/summon {args: {animation: 'stand', start_animation: false}}

@@ -4,8 +4,8 @@
 # at @n[predicate=entity:entity_enemy,tag=boss,tag=s1]
 # 
 
-# random
-execute store result score s15-type BossMoves run random value 1..4
+#+ 行動選択
+    function stage:boss/15/move/select
 
 # init
 execute unless score $s15.boss.init _ matches 1 run scoreboard players set s15-type BossMoves 9

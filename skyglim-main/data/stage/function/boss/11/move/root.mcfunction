@@ -4,8 +4,8 @@
 # at @n[predicate=entity:entity_enemy,tag=boss,tag=s1]
 # 
 
-# random
-execute store result score s11-type BossMoves run random value 1..4
+#+ 行動選択
+    function stage:boss/11/move/select
 
 # 半分以下になった次の行動は特殊
 execute if score $s11.boss.half _ matches 1 unless score $s11.boss.half.moved _ matches 1 run scoreboard players set s11-type BossMoves 10

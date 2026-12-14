@@ -4,8 +4,8 @@
 # at @n[predicate=entity:entity_enemy,tag=boss,tag=s1]
 # 
 
-# random
-execute store result score s2-type BossMoves run random value 1..5
+#+ 行動選択
+    function stage:boss/2/move/select
 
 # 1: デバフ付与
 # 別途 tick で実行

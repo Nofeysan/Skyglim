@@ -17,6 +17,7 @@ scoreboard players set exx BossMoves 180
 scoreboard players set $exx.boss.half _ 0
 scoreboard players set $exx.boss.half.moved _ 0
 scoreboard players set $exx.boss.init _ 0
+scoreboard players set $exx.brain _ 0
 
 function aj:skyglim/cecile/remove/all
 execute positioned ~ ~3 ~ run function aj:skyglim/cecile/summon {args: {}}

@@ -4,8 +4,8 @@
 # at @n[predicate=entity:entity_enemy,tag=boss,tag=s1]
 # 
 
-# random
-execute store result score ex3-type BossMoves run random value 1..4
+#+ 行動選択
+    function stage:boss/ex3/move/select
 
 execute unless score $ex3.init _ matches 1 run scoreboard players set ex3-type BossMoves 9
 

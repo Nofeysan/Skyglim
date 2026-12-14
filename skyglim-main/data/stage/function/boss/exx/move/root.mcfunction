@@ -4,9 +4,8 @@
 # at @n[predicate=entity:entity_enemy,tag=boss,tag=s1]
 # 
 
-# random
-    execute unless score $exx.boss.half _ matches 1 store result score exx-type BossMoves run random value 1..6
-    execute if score $exx.boss.half _ matches 1 store result score exx-type BossMoves run random value 11..15
+#+ 行動選択
+    function stage:boss/exx/move/select
 
 # init, half
     execute unless score $exx.boss.init _ matches 1 run scoreboard players set exx-type BossMoves 90

@@ -17,6 +17,7 @@ execute if score _ difficulty matches 4 positioned ~ ~2 ~ run function stage:bos
 scoreboard players set s11 BossMoves 120
 scoreboard players set $s11.boss.half _ 0
 scoreboard players set $s11.boss.half.moved _ 0
+scoreboard players set $s11.brain _ 0
 
 # title
 title @a[distance=..50] times 10 40 20

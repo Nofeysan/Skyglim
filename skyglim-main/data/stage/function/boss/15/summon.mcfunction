@@ -18,6 +18,7 @@ scoreboard players set $s15.boss.half _ 0
 scoreboard players set $s15.boss.half.moved _ 0
 scoreboard players set $s15.boss.init _ 0
 scoreboard players set s15-breath BossMoves 200
+scoreboard players set $s15.brain _ 0
 
 # title
 title @a[distance=..100] times 10 40 20

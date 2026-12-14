@@ -4,8 +4,8 @@
 # at @n[predicate=entity:entity_enemy,tag=boss,tag=s1]
 # 
 
-# random
-execute store result score s1-type BossMoves run random value 1..5
+#+ 行動選択
+    function stage:boss/1/move/select
 
 # 1: 自身の足元にでっかくAEC
 execute if score s1-type BossMoves matches 1 run function stage:boss/1/move/1/root
