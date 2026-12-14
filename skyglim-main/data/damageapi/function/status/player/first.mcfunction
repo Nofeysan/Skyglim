@@ -26,6 +26,8 @@ scoreboard players set @s token.useto.def 0
 scoreboard players set @s token.useto.mp 0
 scoreboard players set @s token.useto.luck 0
 
+scoreboard players set @s PlayTime 0
+
 team leave @s
 team join none
 

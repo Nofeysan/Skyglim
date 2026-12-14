@@ -329,10 +329,24 @@ minecraft:lore=[\
     ],\
     [\
         {\
+            translate: "",\
+            color: "dark_gray",\
+            italic: false\
+        }\
+    ],\
+    [\
+        {\
+            translate: "status-book.show-stats",\
+            color: "#aaaaaa",\
+            italic: false\
+        }\
+    ],\
+    [\
+        {\
             translate: "common.lore.line.2",\
             color: "dark_gray",\
             italic: false\
         }\
     ]\
 ],\
-minecraft:custom_data={"show_stats": 1}]
+minecraft:custom_data={"show_stats": 1}, minecraft:repair_cost=1000, minecraft:lock={components: {"minecraft:repair_cost": 255}}]

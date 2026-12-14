@@ -9,9 +9,9 @@ fill ~ ~ ~ ~ ~2 ~ minecraft:air
 setblock ~ ~ ~ minecraft:deepslate
 
 # summon
-execute if score _ difficulty matches 1 positioned ~ ~2 ~ run function stage:boss/ex3/boss {hp: 3257200, dmg: 78, str: 64, def: 100}
-execute if score _ difficulty matches 2 positioned ~ ~2 ~ run function stage:boss/ex3/boss {hp: 4278800, dmg: 81, str: 67, def: 103}
-execute if score _ difficulty matches 3 positioned ~ ~2 ~ run function stage:boss/ex3/boss {hp: 5322300, dmg: 83, str: 69, def: 104}
+execute if score _ difficulty matches 1 positioned ~ ~2 ~ run function stage:boss/ex3/boss {hp: 3981100, dmg: 78, str: 64, def: 100}
+execute if score _ difficulty matches 2 positioned ~ ~2 ~ run function stage:boss/ex3/boss {hp: 5066800, dmg: 81, str: 67, def: 103}
+execute if score _ difficulty matches 3 positioned ~ ~2 ~ run function stage:boss/ex3/boss {hp: 5677100, dmg: 83, str: 69, def: 104}
 execute if score _ difficulty matches 4 positioned ~ ~2 ~ run function stage:boss/ex3/boss {hp: 6324800, dmg: 84, str: 71, def: 106}
 scoreboard players set ex3 BossMoves 120
 scoreboard players set $ex3.boss.half _ 0

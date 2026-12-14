@@ -6,6 +6,7 @@
 
 # timer
 scoreboard players add _ Timer 1
+scoreboard players add @a PlayTime 1
 execute if score _ Timer matches 20.. run function damageapi:status/every_1sec
 
 # entity_type かつ tag 付いてたら設定する

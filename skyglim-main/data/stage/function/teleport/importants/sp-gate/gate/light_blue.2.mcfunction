@@ -10,7 +10,7 @@
 # perform
     execute as @a at @s run playsound minecraft:entity.player.levelup voice @s ~ ~ ~ 0.7 1.2
 
-    tellraw @a {translate: 'stage.sp.gate.open.light_blue', color: '#44ddf4'}
+    #tellraw @a {translate: 'stage.sp.gate.open.light_blue', color: '#44ddf4'}
 
 # score
-    scoreboard players set $sp.gate.open.light_blue _ 1
+    scoreboard players set $sp.gate.open.light_blue.2 _ 1

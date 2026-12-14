@@ -11,7 +11,7 @@
                         {
                             "function": "minecraft:set_name",
                             "name": {
-                                "translate": "magic.fire.2.name",
+                                "translate": "magic.fire.9.name",
                                 "color": "#c10e49",
                                 "italic": false
                             }
@@ -74,13 +74,13 @@
                             "italic": false
                         },
                         {
-                            "translate": "magic.fire.2.magic",
+                            "translate": "magic.fire.9.magic",
                             "color": "#92f3a4"
                         }
                     ],
                     [
                         {
-                            "translate": "magic.fire.2.description",
+                            "translate": "magic.fire.9.description",
                             "color": "gray",
                             "italic": false
                         }
@@ -129,12 +129,12 @@
                         "italic": false
                     },
                     {
-                        "translate": "magic.fire.2.lore.1",
+                        "translate": "magic.fire.9.lore.1",
                         "color": "#ffffff",
                         "italic": false
                     },
                     {
-                        "translate": "magic.fire.2.lore.2",
+                        "translate": "magic.fire.9.lore.2",
                         "color": "#ffffff",
                         "italic": false
                     },
@@ -142,8 +142,8 @@
                         "text": ""
                     },
                     {
-                        "text": "Rare",
-                        "color": "#2f7bea",
+                        "text": "Legendary",
+                        "color": "#ffd728",
                         "italic": false,
                         "bold": true
                     },

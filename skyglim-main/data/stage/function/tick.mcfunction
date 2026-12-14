@@ -25,3 +25,8 @@ execute if score $happy_ending _ matches -1.. run function stage:teleport/import
 
 # boss
 execute if entity @e[tag=boss] run function stage:boss/main
+
+# button
+    execute if block 10010 3 -342 minecraft:polished_blackstone_button[powered=true] positioned 10010 3 -342 run function stage:teleport/importants/8/bt/press-1
+    execute if block 10011 3 -342 minecraft:polished_blackstone_button[powered=true] positioned 10011 3 -342 run function stage:teleport/importants/8/bt/press-2
+    execute if block 10012 3 -342 minecraft:polished_blackstone_button[powered=true] positioned 10012 3 -342 run function stage:teleport/importants/8/bt/press-3

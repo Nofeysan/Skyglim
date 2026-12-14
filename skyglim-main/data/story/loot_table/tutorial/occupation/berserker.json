@@ -37,7 +37,11 @@
                                     }
                                 },                                
                                 "",
-                                ""
+                                {
+                                    "text": "◆ click ◆",
+                                    "color": "#fff6fe",
+                                    "italic": false
+                                }
                             ],
                             "has_glowing_text": true,
                             "color": "white"

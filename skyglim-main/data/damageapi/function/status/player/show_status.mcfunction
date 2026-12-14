@@ -188,8 +188,8 @@ title @s actionbar [\
         # 代入
             execute store result storage status: book.xpp int 1 run scoreboard players get xpp Temp
             execute store result storage status: book.attack int 1 run scoreboard players get attack Temp
-            execute if score guard Temp matches 0.. run data modify storage status: book.pm_attack set value '+'
-            execute if score guard Temp matches ..-1 run data modify storage status: book.pm_attack set value '§c'
+            execute if score attack Temp matches 0.. run data modify storage status: book.pm_attack set value '+'
+            execute if score attack Temp matches ..-1 run data modify storage status: book.pm_attack set value '§c'
             execute store result storage status: book.guard int 1 run scoreboard players get guard Temp
             execute if score guard Temp matches 1.. run data modify storage status: book.pm_guard set value '§c+'
             execute if score guard Temp matches ..0 run data modify storage status: book.pm_guard set value ''
@@ -202,4 +202,4 @@ clear @s *[minecraft:custom_data={"show_stats": 1}]
 function damageapi:status/player/macro/stat.list with storage status: book
 
 # リログとか死んだときとか用に消します
-execute at @s run kill @e[type=minecraft:item, distance=..2, predicate=entity:is_stats_book]
+#execute at @s run kill @e[type=minecraft:item, distance=..2, predicate=entity:is_stats_book]

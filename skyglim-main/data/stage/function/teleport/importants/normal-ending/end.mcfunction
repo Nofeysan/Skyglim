@@ -12,7 +12,9 @@
 # player
     kill @n[type=minecraft:armor_stand, tag=normal.ending]
     gamemode adventure @a
-    tp @a 46 53 197 0 0
+    execute unless score $normal_ending_done _ matches 1 run tp @a 46 53 197 0 0
+    execute if score $normal_ending_done _ matches 1 run tp @a 166 92 603.0 90 0
+
 
 # item
     execute unless score $normal_ending_done _ matches 1 run loot spawn 45 54.25 206.0 loot stage:importants/houmotsuko/key

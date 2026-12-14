@@ -15,4 +15,4 @@
     #tellraw @a [{text: ''}, {translate: "story.cecile", color: '#4cb5ae'}, {translate: "quest.7.conv."}]
 
 # score
-    scoreboard players set $quest.1 quest.check 99
+    scoreboard players set $quest.7 quest.check 99

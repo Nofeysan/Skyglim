@@ -5,6 +5,9 @@
 ##*
 ##* 
 
+# stats
+execute if items entity @s player.cursor *[repair_cost=1000] run function damageapi:status/player/show_adv
+
 ##+ 共通 : ガラス
 execute if items entity @s player.cursor *[repair_cost=10000] run function modify:common/glass
 

@@ -54,7 +54,7 @@
                                         "italic": false
                                     },
                                     {
-                                        "text": "30.00 sec.",
+                                        "text": "40.00 sec.",
                                         "color": "#bce2e8"
                                     }
                                 ],
@@ -106,7 +106,7 @@
                                     ]
                                 },
                                 "minecraft:use_cooldown": {
-                                    "seconds": 30.0,
+                                    "seconds": 40.0,
                                     "cooldown_group": "player_tp"
                                 }
                             }

@@ -9,10 +9,10 @@ fill ~ ~ ~ ~ ~2 ~ minecraft:air
 setblock ~ ~ ~ minecraft:oak_log
 
 # summon
-execute if score _ difficulty matches 1 positioned ~ ~2 ~ run function stage:boss/2/boss {hp: 160000, dmg: 13, str: 15, def: 30}
-execute if score _ difficulty matches 2 positioned ~ ~2 ~ run function stage:boss/2/boss {hp: 175000, dmg: 15, str: 18, def: 35}
-execute if score _ difficulty matches 3 positioned ~ ~2 ~ run function stage:boss/2/boss {hp: 190000, dmg: 16, str: 20, def: 37}
-execute if score _ difficulty matches 4 positioned ~ ~2 ~ run function stage:boss/2/boss {hp: 200000, dmg: 17, str: 21, def: 39}
+execute if score _ difficulty matches 1 positioned ~ ~2 ~ run function stage:boss/2/boss {hp: 174400, dmg: 13, str: 15, def: 30}
+execute if score _ difficulty matches 2 positioned ~ ~2 ~ run function stage:boss/2/boss {hp: 201600, dmg: 15, str: 18, def: 35}
+execute if score _ difficulty matches 3 positioned ~ ~2 ~ run function stage:boss/2/boss {hp: 248300, dmg: 16, str: 20, def: 37}
+execute if score _ difficulty matches 4 positioned ~ ~2 ~ run function stage:boss/2/boss {hp: 293700, dmg: 17, str: 21, def: 39}
 scoreboard players set s2 BossMoves 120
 scoreboard players set $s2.brain _ 0
 

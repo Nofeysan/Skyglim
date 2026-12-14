@@ -28,12 +28,6 @@ scoreboard players operation @s LastSelectedSlot = @s CurrentSelectSlot
 #// メインハンドのステータス計算
 #//function damageapi:status/player/calc/mainhand
 
-# ステータスを有効化
-function damageapi:status/player/set_status
-
-# ステータス表示
-function damageapi:status/player/show_status
-
 ###? 職業関連
 # scoreboard 表示 (adventure のみ)
 #data modify storage status: player.uuid set from entity @s UUID[0]
@@ -56,6 +50,12 @@ execute if entity @s[scores={DeathCount=3..}] run function damageapi:status/when
 
 # 選択用アイテムを消す
 clear @s *[minecraft:lock={components:{"minecraft:repair_cost": 255}}]
+
+# ステータスを有効化
+function damageapi:status/player/set_status
+
+# ステータス表示
+function damageapi:status/player/show_status
 
 #* ステージギミック
 function stage:player/gimmick

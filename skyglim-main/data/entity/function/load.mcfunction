@@ -5,6 +5,8 @@ scoreboard objectives add BeforeTrans dummy "Transportationまでの時間"
 scoreboard objectives add EffectorCount dummy
 scoreboard objectives add ArrowLiveTime dummy ""
 
+scoreboard objectives add PlayTime dummy
+
 # team
 team add enemy
 team modify enemy color red
