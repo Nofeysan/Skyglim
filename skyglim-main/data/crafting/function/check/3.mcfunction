@@ -50,6 +50,15 @@ execute if data block ~ ~ ~ {Items: \
     ]\
 } run return run function crafting:craft/ingredient/3/blue_drink
 
+# 青色ハーブティー x3
+execute if data block ~ ~ ~ {Items: \
+    [\
+        {Slot: 1b, components: {"minecraft:repair_cost": 230101}, count: 3},\
+        {Slot: 4b, components: {"minecraft:repair_cost": 320100}, count: 3},\
+        {Slot: 7b, components: {"minecraft:repair_cost": 70003}, count: 3},\
+    ]\
+} run return run function crafting:craft/ingredient/3/blue_drink_3
+
 # 疾風の知恵
 execute if data block ~ ~ ~ {Items: \
     [\

@@ -22,6 +22,7 @@
     execute if score $s16.boss.slain.perform _ matches 240 run function story:cecile/1-after/root {id: '1-after-3'}
     execute if score $s16.boss.slain.perform _ matches 360 run function story:cecile/1-after/root {id: '1-after-4'}
     execute if score $s16.boss.slain.perform _ matches 460 run function story:cecile/1-after/root {id: '1-after-5'}
+    execute if score $s16.boss.slain.perform _ matches 560 run tellraw @a {translate: 'story.cecile.1-after-6', color: '#e9b530'}
 
 # particle
     scoreboard players operation $per20 _ = $s16.boss.slain.perform _

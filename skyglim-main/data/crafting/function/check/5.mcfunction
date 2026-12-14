@@ -148,6 +148,17 @@ execute if data block ~ ~ ~ {Items: \
     ]\
 } run return run function crafting:craft/ingredient/5/zouni
 
+# 三色お団子雑煮 x4
+execute if data block ~ ~ ~ {Items: \
+    [\
+        {Slot: 1b, components: {"minecraft:repair_cost": 230102}, count: 4},\
+        {Slot: 3b, components: {"minecraft:repair_cost": 320302}, count: 4},\
+        {Slot: 4b, components: {"minecraft:repair_cost": 320303}, count: 4},\
+        {Slot: 5b, components: {"minecraft:repair_cost": 320304}, count: 4},\
+        {Slot: 7b, components: {"minecraft:repair_cost": 70002}, count: 4}\
+    ]\
+} run return run function crafting:craft/ingredient/5/zouni_4
+
 # フグ盛り
 execute if data block ~ ~ ~ {Items: \
     [\

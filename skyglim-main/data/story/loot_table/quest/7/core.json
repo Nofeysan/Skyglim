@@ -54,7 +54,7 @@
                                 },
                                 [
                                     {
-                                        "translate": "quest.item.common",
+                                        "translate": "quest.7.item.common.lore",
                                         "color": "#aaaaaa",
                                         "italic": false
                                     }

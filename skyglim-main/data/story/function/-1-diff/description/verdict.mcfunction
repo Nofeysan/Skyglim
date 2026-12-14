@@ -13,6 +13,7 @@ tellraw @s \
 ]
 
 tellraw @s [{translate: "difficulty.verdict.description"}, "\n"]
+tellraw @s [{translate: "difficulty.can_be_changed", color: "#aaaaaa"}, "\n"]
 
 tellraw @s {translate: "difficulty.select.button", click_event: {action: "run_command", command: "trigger story.trigger set 2"}}
 

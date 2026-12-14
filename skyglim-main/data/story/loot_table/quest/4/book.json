@@ -35,6 +35,16 @@
                                     "italic": false
                                 },
                                 {
+                                    "text": ""
+                                },
+                                [
+                                    {
+                                        "translate": "quest.4.item.common.lore",
+                                        "color": "#aaaaaa",
+                                        "italic": false
+                                    }
+                                ],
+                                {
                                     "translate": "common.lore.line.2",
                                     "color": "dark_gray",
                                     "italic": false
