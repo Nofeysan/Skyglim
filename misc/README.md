@@ -29,7 +29,7 @@
 #### マルチプレイの場合
 ワールドデータと、同封されている `server.properties` を入れてください。  
 リソースパックも指定してありますが、上手く読み込めない場合は各プレイヤーごとに導入をお願いします。  
-[リソースパックのダウンロード先](https://github.com/Nofeysan/skyglim-resources/releases/tag/latest)
+[リソースパックのダウンロード先](https://github.com/Nofeysan/skyglim-resources/releases/latest)
 
 <br>
 
