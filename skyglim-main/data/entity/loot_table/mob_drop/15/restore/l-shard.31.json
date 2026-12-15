@@ -36,6 +36,25 @@
 								},
 								[
 									{
+										"text": " ",
+										"color": "#ffffff",
+										"italic": false
+									},
+									{
+										"translate": "common.status.dmg",
+										"color": "#ff4141"
+									},
+									{
+										"text": "  ",
+										"color": "gray"
+									},
+									{
+										"text": "-3...?",
+										"color": "#aaaaaa"
+									}
+								],
+								[
+									{
 										"text": " ",
 										"color": "#ffffff",
 										"italic": false

@@ -50,7 +50,7 @@ scoreboard players set rolls_total Temp 0
 #scoreboard players set base Temp 
 #function modify:restore/list/status/mp
 
-scoreboard players set base Temp 100
+scoreboard players set base Temp 50
 function modify:restore/list/status/luck
 
 ##* アイテム名変更
