@@ -1,14 +1,14 @@
 「Skyglim」をダウンロードしていただきありがとうございます。  
-プレイすることでこの内容を読んだとします。みたいな
+以下の内容をお読みの上、プレイをお願いいたします。
 
 <br>
 
 ### 基本情報
 - 推定クリア時間: 12時間～
 - version: **JE 1.21.10 (Vanilla)**
-（Mod環境はサポート外ですが、Fabric環境では動作確認をしています）
-- プレイ人数: 1~5人推奨　　
-（6人以上何人でもプレイ自体は可能ですが、想定と異なるゲームバランスになる可能性があります。）
+<br>（Mod環境はサポート外ですが、Fabric環境では動作確認をしています）
+- プレイ人数: 1~5人推奨
+<br>（6人以上何人でもプレイ自体は可能ですが、想定と異なるゲームバランスになる可能性があります。）
 
 <br>
 
@@ -20,17 +20,46 @@
 
 <br>
 
+### プレイ方法
+#### シングルプレイの場合
+`../saves/` にワールドデータを入れてください。リソースパックは自動で読み込まれます。
+
+<br>
+
+#### マルチプレイの場合
+ワールドデータと、同封されている `server.properties` を入れてください。  
+リソースパックも指定してありますが、上手く読み込めない場合は各プレイヤーごとに導入をお願いします。  
+[リソースパックのダウンロード先](https://github.com/Nofeysan/skyglim-resources/releases/tag/latest)
+
+<br>
+
 ### 動画投稿・配信について
 動画投稿・配信は歓迎いたします。許可取りなどは必要なく、自由に行っていただいて構いません。  
 動画投稿・配信をする際は、タイトルに「Skyglim」、説明欄等に配布サイトへのURL等記載していただければ嬉しいです。
 
+また、透過ロゴとサムネイル（高画質版）を [ドライブ](https://drive.google.com/drive/folders/10I0b0sPwaz2y_O3TGxaugqozZUUGe56v) に上げていますのでご自由にお使いください。
+
+<br>
+
+### 感想・バグ報告について
+配布サイトおよび以下の都合のよい媒体でお知らせください。  
+Twitter: https://x.com/square_Nofey  
+GitHub(datapack): https://github.com/Nofeysan/Skyglim  
+Github(resources): https://github.com/Nofeysan/Skyglim  
+
 <br>
 
 ### 困ったときは
-進行に詰まった・素材が分からないなどの時は [こちら]() をご覧ください
+進行に詰まった・素材が分からないなどの時は [こちら](https://github.com/Nofeysan/Skyglim/blob/main/misc/wiki.md) をご覧ください
 
 <br>
 
-### credits
-企画：Nofey
-建築：Nofey, TKfairy3_shin, Holyholly05...
+### Credits
+企画：Nofey  
+建築：Nofey, TKfairy3_shin, Holyholly55  
+ストーリー：Nofey  
+コマンド：Nofey  
+リソースパック：Nofey  
+3Dテクスチャ：Nofey  
+謎解き制作：outer. (https://x.com/outer_128)  
+プレイテスト：TKfairy3_shin, Holyholly55, konakona5735, akatuki__, Ham_Punch, DoscoiG36, kat8128
