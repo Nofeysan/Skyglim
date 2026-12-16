@@ -5,7 +5,7 @@
 # 
 
 # random
-execute store result storage temp: random.id int 1 run random value 0..29
+execute store result storage temp: random.id int 1 run random value 0..40
 
 # macro
 function story:tips/tips_macro with storage temp: random

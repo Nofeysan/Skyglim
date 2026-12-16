@@ -10,7 +10,7 @@ execute as @a run function damageapi:status/player/natural_regen
 # 地面に着いた矢を消す
 kill @e[type=minecraft:arrow, predicate=entity:is_in_ground]
 execute as @e[type=minecraft:arrow] run scoreboard players add @s ArrowLiveTime 1
-execute as @e[type=minecraft:arrow] if score @s ArrowLiveTime matches 30.. run kill @s
+execute as @e[type=minecraft:arrow] if score @s ArrowLiveTime matches 10.. run kill @s
 
 # forceload
 forceload add 0 0 0 0

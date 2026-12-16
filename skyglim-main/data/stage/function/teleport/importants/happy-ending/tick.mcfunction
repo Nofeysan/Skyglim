@@ -68,7 +68,7 @@
 
         execute if score $happy_ending _ matches 1930 run title @a times 20 150 20
         execute if score $happy_ending _ matches 1930 run title @a title {text: '\ue010\uf100テストプレイ\uf106\uf103\uf100', color: '#5dccab', italic: true}
-        execute if score $happy_ending _ matches 1930 run title @a subtitle {text: '◆ akatuki__, HaM_Punch, DoscoiG36, kat8128\uf105\uf103', color: '#bfcfd8', italic: true}
+        execute if score $happy_ending _ matches 1930 run title @a subtitle {text: '◆ akatuki__, HAM_Punch, DosukoiG36, kat8128\uf105\uf103', color: '#bfcfd8', italic: true}
 
         execute if score $happy_ending _ matches 2246 run title @a times 20 164 20
         execute if score $happy_ending _ matches 2246 run title @a title {text: '\ue010\uf100リミックスした音楽\uf105\uf104', color: '#5dccab', italic: true}
@@ -92,9 +92,9 @@
         execute if score $happy_ending _ matches 2795 positioned -207 88 151 facing -212 87 143 rotated ~ 0 rotated ~ 15 run function aj:skyglim/kalmia/summon {args: {animation: 'hover', start_animation: false}}
         execute if score $happy_ending _ matches 2795 positioned -207 88 151 run particle minecraft:dust{color: 15050981, scale: 2.4} ~ ~0.5 ~ 0.8 1.4 0.8 0 480 force
 
-        execute if score $happy_ending _ matches 2800..2999 positioned -207 85 149 run particle minecraft:dust{color: 11878500, scale: 1.2} ~ ~0.5 ~ 0.8 1.4 0.8 0 7 force
-        execute if score $happy_ending _ matches 2800..2999 positioned -217 85 149 run particle minecraft:dust{color: 5027246, scale: 1.2} ~ ~0.5 ~ 0.8 1.4 0.8 0 7 force
-        execute if score $happy_ending _ matches 2800..2999 positioned -207 88 151 run particle minecraft:dust{color: 15050981, scale: 1.2} ~ ~0.5 ~ 0.8 1.4 0.8 0 7 force
+        execute if score $happy_ending _ matches 2800..2999 positioned -207 85 149 run particle minecraft:dust{color: 11878500, scale: 1.2} ~ ~0.5 ~ 0.8 1.4 0.8 0 6 force
+        execute if score $happy_ending _ matches 2800..2999 positioned -217 85 149 run particle minecraft:dust{color: 5027246, scale: 1.2} ~ ~0.5 ~ 0.8 1.4 0.8 0 6 force
+        execute if score $happy_ending _ matches 2800..2999 positioned -207 88 151 run particle minecraft:dust{color: 15050981, scale: 1.2} ~ ~0.5 ~ 0.8 1.4 0.8 0 6 force
 
 #* actionbar
     # stage
