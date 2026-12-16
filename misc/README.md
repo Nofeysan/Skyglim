@@ -47,7 +47,7 @@
 配布サイトおよび以下の都合のよい媒体でお知らせください。  
 Twitter: https://x.com/square_Nofey  
 GitHub(datapack): https://github.com/Nofeysan/Skyglim  
-Github(resources): https://github.com/Nofeysan/Skyglim  
+Github(resources): https://github.com/Nofeysan/skyglim-resources  
 
 <br>
 
@@ -64,4 +64,14 @@ Github(resources): https://github.com/Nofeysan/Skyglim
 リソースパック：Nofey  
 3Dテクスチャ：Nofey  
 謎解き制作：outer. (https://x.com/outer_128)  
-プレイテスト：TKfairy3_shin, Holyholly55, konakona5735, akatuki__, Ham_Punch, DoscoiG36, kat8128
+プレイテスト：TKfairy3_shin, Holyholly55, konakona5735, akatuki__, HAM_Punch, DosukoiG36, kat8128
+<details><summary>使用した音楽（ネタバレ注意）</summary>
+  
+Chronoexplorers (Nofey's Crafted Ver.) - [LICENSE](https://github.com/Nofeysan/skyglim-resources/blob/main/assets/skyglim/sounds/LICENSE)  
+Original: Chronoexplorers / takehirotei ft. Finite Limit (音ゲーROULETTE Vol 2. (NotThatRecords))
+</details>
+
+<br>
+
+ライセンス：各READMEをご覧ください（[データパック](https://github.com/Nofeysan/Skyglim/blob/main/README.md)・[リソースパック](https://github.com/Nofeysan/skyglim-resources/blob/main/README.md)）  
+使用ツール：Blockbench, WorldEdit, Minecraft Heads, Minecraft Note Block Studio
