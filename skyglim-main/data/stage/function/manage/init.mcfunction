@@ -124,3 +124,5 @@ scoreboard objectives add StatusRegister dummy "初期設定用"
 
 # attribute
 execute as @a run attribute @s minecraft:safe_fall_distance base reset
+execute as @a run attribute @s minecraft:block_interaction_range base reset
+execute as @a run attribute @s minecraft:entity_interaction_range base reset
