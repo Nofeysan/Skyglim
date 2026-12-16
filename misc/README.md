@@ -49,6 +49,8 @@ Twitter: https://x.com/square_Nofey
 GitHub(datapack): https://github.com/Nofeysan/Skyglim  
 Github(resources): https://github.com/Nofeysan/skyglim-resources  
 
+既知の不具合は [こちら](https://github.com/Nofeysan/Skyglim/tree/main/misc)
+
 <br>
 
 ### 困ったときは
