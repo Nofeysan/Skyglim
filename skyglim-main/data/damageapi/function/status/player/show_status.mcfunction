@@ -146,7 +146,7 @@ title @s actionbar [\
                 execute if score @s occupation matches 2 run scoreboard players add guard Temp 8
 
             # 護神
-                execute if score @s occupation matches 3 run scoreboard players remove guard Temp 13
+                execute if score @s occupation matches 3 run scoreboard players remove guard Temp 7
 
             # 瑞祥
                 execute if score @s occupation matches 5 run data modify storage status: book.ccp set value '§3(+5%)'

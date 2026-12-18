@@ -93,8 +93,12 @@ data modify storage km_solver: vars.G set from storage damageapi: damage.value
             # 狂戦士 (+8%)
                 execute if score @s occupation matches 2 run scoreboard players add _ _ 8
 
-            # 護神 (-13%)
-                execute if score @s occupation matches 3 run scoreboard players remove _ _ 13
+            # 護神 (-7%)
+                execute if score @s occupation matches 3 run scoreboard players remove _ _ 7
+
+        # 難易度
+                execute if score _ difficulty matches 1 run scoreboard players remove _ _ 7
+                execute if score _ difficulty matches 2 run scoreboard players remove _ _ 3
 
     # 代入
         execute store result storage km_solver: vars.M float 0.01 run scoreboard players get _ _
