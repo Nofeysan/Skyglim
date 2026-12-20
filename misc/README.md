@@ -44,12 +44,16 @@
 <br>
 
 ### 感想・バグ報告について
-配布サイトおよび以下の都合のよい媒体でお知らせください。  
+感想はTwitter等で「Skyglim」を入れて投稿してもらえると嬉しいです。
+
+バグや不具合があった場合、まずは [既知の不具合](https://github.com/Nofeysan/Skyglim/blob/main/misc/issues.md) をご覧ください。  
+それに載っていない場合、申し訳ありませんがバグの報告をしていただけますと非常に助かります。
+
+可能であればTwitterのDMでの報告をお願いします。  
 Twitter: https://x.com/square_Nofey  
 GitHub(datapack): https://github.com/Nofeysan/Skyglim  
 Github(resources): https://github.com/Nofeysan/skyglim-resources  
-
-既知の不具合は [こちら](https://github.com/Nofeysan/Skyglim/tree/main/misc)
+配布ページ: https://minecraft-mcworld.com/282210/  
 
 <br>
 
