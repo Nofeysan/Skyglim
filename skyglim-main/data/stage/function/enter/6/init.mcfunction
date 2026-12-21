@@ -26,6 +26,7 @@ function entity:spawner/set {id: 'stage/6/12', xyz: '10028 69 -219', block: 'bea
 
 # チェスト配置
 data modify block 9971 95 -173 LootTable set value "entity:mob_drop/6/chest"
+data modify block 9995 69 -189 LootTable set value "entity:mob_drop/6/chest"
 data modify block 10045 60 -177 LootTable set value "entity:mob_drop/6/chest"
 data modify block 10021 70 -219 LootTable set value "entity:mob_drop/6/chest"
 

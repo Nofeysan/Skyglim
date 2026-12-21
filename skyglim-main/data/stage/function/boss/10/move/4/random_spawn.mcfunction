@@ -27,3 +27,7 @@ execute if score _ _ matches 8..9 if score _ difficulty matches 1 run function s
 execute if score _ _ matches 8..9 if score _ difficulty matches 2 run function stage:boss/10/move/4/elite {hp: 42000, dmg: 32, str: 29, def: 17}
 execute if score _ _ matches 8..9 if score _ difficulty matches 3 run function stage:boss/10/move/4/elite {hp: 48000, dmg: 33, str: 31, def: 18}
 execute if score _ _ matches 8..9 if score _ difficulty matches 4 run function stage:boss/10/move/4/elite {hp: 55000, dmg: 35, str: 32, def: 20}
+
+# particle
+    particle minecraft:witch ~ ~ ~ 0.5 0.7 0.5 0.1 120
+    particle minecraft:dust{color: 14069247, scale: 1.6} ~ ~1 ~ 0.7 1.2 0.7 0.1 160

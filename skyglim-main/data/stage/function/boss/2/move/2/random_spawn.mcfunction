@@ -27,3 +27,7 @@ execute if score _ _ matches 1 if score _ difficulty matches 1 run function stag
 execute if score _ _ matches 1 if score _ difficulty matches 2 run function stage:boss/2/move/2/range {hp: 3900, dmg: 8, str: 18, def: 3}
 execute if score _ _ matches 1 if score _ difficulty matches 3 run function stage:boss/2/move/2/range {hp: 5100, dmg: 10, str: 20, def: 3}
 execute if score _ _ matches 1 if score _ difficulty matches 4 run function stage:boss/2/move/2/range {hp: 5900, dmg: 12, str: 22, def: 4}
+
+# particle
+    particle minecraft:witch ~ ~ ~ 0.5 0.7 0.5 0.1 120
+    particle minecraft:dust{color: 14069247, scale: 1.6} ~ ~1 ~ 0.7 1.2 0.7 0.1 160
