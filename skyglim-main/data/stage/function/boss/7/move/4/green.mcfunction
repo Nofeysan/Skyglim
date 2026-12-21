@@ -47,6 +47,6 @@ $summon minecraft:magma_cube ~ ~ ~ \
                                 {id: "minecraft:hero_of_the_village", duration: 2, amplifier: 1, show_icon: false, show_particles: false}\
                             ],\
                             Team: "enemy", Size: 2,\
-                            Tags: ["gimmick", "gimmick.enemy.s7"]\
+                            Tags: ["gimmick.enemy.s7"]\
                         }
 

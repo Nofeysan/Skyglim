@@ -21,6 +21,9 @@ execute at @a if entity @e[type=minecraft:villager, distance=..10] as @e[type=mi
 # stage
 function stage:reset/second
 
+# nether_star
+execute if score $stage_progress story.progress matches 2.. run clear @a minecraft:nether_star
+
 # score enable
 scoreboard players enable @a story.trigger
 

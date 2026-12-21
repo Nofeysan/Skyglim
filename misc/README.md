@@ -12,15 +12,11 @@
 
 <br>
 
-### 必須・推奨設定・注意事項
+### 必須・推奨設定
 - 言語: **日本語必須**
 - 描画距離: 12チャンク推奨（8チャンク以上16チャンク未満**必須**）
 - 演算距離: 12チャンク推奨（8チャンク以上**必須**）
 - パーティクルの量: 「全て」推奨（「少し」以上**必須**）
-<br>
-
-- アイテムは基本的にメインハンドに持って使ってください（主に武器・魔法）
-- **ショップや鑑定など、すでに物が置かれてる部分にアイテムを置かないでください。消えます。**
 
 <br>
 
@@ -48,12 +44,16 @@
 <br>
 
 ### 感想・バグ報告について
-配布サイトおよび以下の都合のよい媒体でお知らせください。  
+感想はTwitter等で「Skyglim」を入れて投稿してもらえると嬉しいです。
+
+バグや不具合があった場合、まずは [既知の不具合](https://github.com/Nofeysan/Skyglim/blob/main/misc/issues.md) をご覧ください。  
+それに載っていない場合、申し訳ありませんがバグの報告をしていただけますと非常に助かります。
+
+可能であればTwitterのDMでの報告をお願いします。  
 Twitter: https://x.com/square_Nofey  
 GitHub(datapack): https://github.com/Nofeysan/Skyglim  
 Github(resources): https://github.com/Nofeysan/skyglim-resources  
-
-既知の不具合は [こちら](https://github.com/Nofeysan/Skyglim/tree/main/misc)
+配布ページ: https://minecraft-mcworld.com/282210/  
 
 <br>
 

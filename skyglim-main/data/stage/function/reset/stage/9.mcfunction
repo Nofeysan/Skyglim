@@ -19,7 +19,7 @@ forceload remove 10386 290 10424 325
 scoreboard players set _ stage.9 -1
 
 # boss 用
-bossbar remove minecraft:stage7.boss
+bossbar remove minecraft:stage9.boss
 
 #! debug
 tellraw @a {text: '[!] Stage 9 がリセットされた。', color: "gray"}

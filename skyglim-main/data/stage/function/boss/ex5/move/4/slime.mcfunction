@@ -46,5 +46,5 @@ $summon minecraft:slime ~ ~ ~ \
                             active_effects: [\
                                 {id: "minecraft:hero_of_the_village", duration: 2, amplifier: 1, show_icon: false, show_particles: false}\
                             ],\
-                            Team: "enemy", Tags: ['effector', 'effector.ex5.2'], Size: 3\
+                            Team: "enemy", Tags: ['effector', 'effector.ex5.2', 'gimmick.enemy.ex5'], Size: 3\
                         }
