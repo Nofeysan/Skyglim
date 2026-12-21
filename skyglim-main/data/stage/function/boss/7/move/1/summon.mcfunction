@@ -18,7 +18,7 @@ summon minecraft:spawner_minecart 9798 3 -358 \
                     "minecraft:max_stack_size": 1\
                 }\
             }, \
-            PickupDelay: 4000, \
+            PickupDelay: 4000, Age: 5800, \
             Tags: ["gimmick.tnt", "gimmick"], \
             Glowing: true\
         }\

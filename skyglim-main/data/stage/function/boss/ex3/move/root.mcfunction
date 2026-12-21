@@ -8,6 +8,7 @@
     function stage:boss/ex3/move/select
 
 execute unless score $ex3.init _ matches 1 run scoreboard players set ex3-type BossMoves 9
+execute unless score $ex3.init _ matches 1 run scoreboard players set $ex3.init _ 1
 
 # 1: 上下移動
 #execute if score s6-type BossMoves matches 1 run function stage:boss/4/move/1/root

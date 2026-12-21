@@ -89,17 +89,17 @@ forceload add 60 168 138 202
 
 # armorstand
     # weapon, armor, item, magic
-    summon minecraft:armor_stand 100 52 198 {Tags: ["shop", "weapon"], Invisible: true, Invulnerable: true}
-    summon minecraft:armor_stand 98 52 198 {Tags: ["shop", "armor"], Invisible: true, Invulnerable: true}
-    summon minecraft:armor_stand 96 52 198 {Tags: ["shop", "other"], Invisible: true, Invulnerable: true}
-    summon minecraft:armor_stand 75 53 172 {Tags: ["shop", "magic"], Invisible: true, Invulnerable: true}
-    summon minecraft:armor_stand 135 52 195 {Tags: ["shop", "fishing"], Invisible: true, Invulnerable: true}
-    summon minecraft:armor_stand 10795 185 55 {Tags: ["shop", "cloud"], Invisible: true, Invulnerable: true}
+    summon minecraft:armor_stand 100 52 198 {Tags: ["shop", "weapon"], Invisible: true, Invulnerable: true, NoGravity: true}
+    summon minecraft:armor_stand 98 52 198 {Tags: ["shop", "armor"], Invisible: true, Invulnerable: true, NoGravity: true}
+    summon minecraft:armor_stand 96 52 198 {Tags: ["shop", "other"], Invisible: true, Invulnerable: true, NoGravity: true}
+    summon minecraft:armor_stand 75 53 172 {Tags: ["shop", "magic"], Invisible: true, Invulnerable: true, NoGravity: true}
+    summon minecraft:armor_stand 135 52 195 {Tags: ["shop", "fishing"], Invisible: true, Invulnerable: true, NoGravity: true}
+    summon minecraft:armor_stand 10795 185 55 {Tags: ["shop", "cloud"], Invisible: true, Invulnerable: true, NoGravity: true}
 
     # restore, refinement, enchant
-    summon minecraft:armor_stand 98 52 174 {Tags: ["shop", "restore"], Invisible: true, Invulnerable: true}
-    summon minecraft:armor_stand 109 52 194 {Tags: ["shop", "refinement"], Invisible: true, Invulnerable: true}
-    summon minecraft:armor_stand 109 52 174 {Tags: ["shop", "enchantment"], Invisible: true, Invulnerable: true}
+    summon minecraft:armor_stand 98 52 174 {Tags: ["shop", "restore"], Invisible: true, Invulnerable: true, NoGravity: true}
+    summon minecraft:armor_stand 109 52 194 {Tags: ["shop", "refinement"], Invisible: true, Invulnerable: true, NoGravity: true}
+    summon minecraft:armor_stand 109 52 174 {Tags: ["shop", "enchantment"], Invisible: true, Invulnerable: true, NoGravity: true}
     summon minecraft:armor_stand 90 63 263 {Tags: ["shop", "token"], Invisible: true, Invulnerable: true, NoGravity: true}
 
     # sell

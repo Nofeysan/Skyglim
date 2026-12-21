@@ -15,7 +15,7 @@ execute at @n[type=minecraft:villager, tag=knight_leader] run playsound minecraf
 scoreboard players set $has_talks_knight CanTalkWithMe 0
 
 # loot give
-execute at @n[type=minecraft:villager, tag=knight_leader] at @r[distance=..30] run loot spawn ~ ~1 ~ loot stage:importants/13/key
+execute at @n[type=minecraft:villager, tag=knight_leader] run loot give @p loot stage:importants/13/key
 
 # avelian につなげる
 schedule function story:avelian/9/-1 40t

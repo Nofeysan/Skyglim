@@ -18,4 +18,4 @@
     advancement grant @a only story:quest/7
     scoreboard players set $quest.7 quest.check -1
 
-    execute at @p run loot spawn ~ ~ ~ loot story:quest/7/book
+    loot give @p loot story:quest/7/book

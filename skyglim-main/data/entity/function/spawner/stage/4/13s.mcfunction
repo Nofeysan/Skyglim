@@ -14,7 +14,7 @@ $summon minecraft:spawner_minecart ~ ~ ~ \
     SpawnRange: 4,\
     \
     MaxNearbyEntities: 8,\
-    RequiredPlayerRange: 8,\
+    RequiredPlayerRange: 7,\
     \
     SpawnPotentials: [\
         {\

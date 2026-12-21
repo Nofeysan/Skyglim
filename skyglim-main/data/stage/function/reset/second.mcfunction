@@ -36,6 +36,6 @@ execute if score _ stage.ex.x matches 1.. positioned 9259 147 -441 unless entity
 
 
 # S3 専用水にいたら毒
-execute as @a at @s positioned 9378 20 -121 if entity @s[dx=370, dy=40, dz=217] at @s if block ~ ~ ~ minecraft:water run effect give @s minecraft:poison 1 1
+execute as @a at @s positioned 9378 17 -121 if entity @s[dx=370, dy=50, dz=217] at @s if block ~ ~ ~ minecraft:water run effect give @s minecraft:poison 1 1
 
 #clear @a minecraft:stick[minecraft:repair_cost=1]

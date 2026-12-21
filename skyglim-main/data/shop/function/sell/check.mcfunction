@@ -5,6 +5,7 @@
 # 
 
 # data ある？
+scoreboard players set _ _ 0
 execute store success score _ _ if data entity @n[type=minecraft:item, distance=..1] Item.components."minecraft:custom_data".data.sell
 
 # なし

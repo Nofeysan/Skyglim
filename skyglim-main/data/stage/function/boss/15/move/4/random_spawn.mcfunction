@@ -26,3 +26,7 @@
     execute if score _ _ matches 1 if score _ difficulty matches 2 run function stage:boss/15/move/4/trident {hp: 43000, dmg: 67, str: 55, def: 43}
     execute if score _ _ matches 1 if score _ difficulty matches 3 run function stage:boss/15/move/4/trident {hp: 50000, dmg: 69, str: 57, def: 45}
     execute if score _ _ matches 1 if score _ difficulty matches 4 run function stage:boss/15/move/4/trident {hp: 60000, dmg: 70, str: 58, def: 46}
+
+# particle
+    particle minecraft:witch ~ ~ ~ 0.5 0.7 0.5 0.1 120
+    particle minecraft:dust{color: 14069247, scale: 1.6} ~ ~1 ~ 0.7 1.2 0.7 0.1 160

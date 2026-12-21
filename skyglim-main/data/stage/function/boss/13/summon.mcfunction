@@ -30,6 +30,8 @@ playsound minecraft:entity.wither.ambient voice @a ~ ~ ~ 0.8 1
 particle minecraft:cloud ~ ~ ~ 1 2 1 0.1 300
 particle minecraft:ash ~ ~ ~ 2 2 2 0.07 400
 
+clone 9043 -1 -185 9081 0 -147 9043 11 -185
+
 # bossbar
 bossbar add minecraft:stage13.boss {translate: "entity.stage.13.boss.name", color: "#be2152"}
 bossbar set minecraft:stage13.boss color green

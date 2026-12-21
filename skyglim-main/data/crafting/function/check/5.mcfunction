@@ -184,8 +184,8 @@ execute if data block ~ ~ ~ {Items: \
 # スパイダーファング
 execute if data block ~ ~ ~ {Items: \
     [\
-        {Slot: 0b, components: {"minecraft:repair_cost": 72001}, count: 1},\
-        {Slot: 1b, components: {"minecraft:repair_cost": 71001}, count: 1},\
+        {Slot: 0b, components: {"minecraft:repair_cost": 71001}, count: 1},\
+        {Slot: 1b, components: {"minecraft:repair_cost": 72001}, count: 1},\
         {Slot: 3b, components: {"minecraft:repair_cost": 71001}, count: 1},\
         {Slot: 4b, components: {"minecraft:repair_cost": 70000}, count: 1},\
         {Slot: 7b, components: {"minecraft:repair_cost": 70000}, count: 1},\
