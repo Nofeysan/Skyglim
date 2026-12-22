@@ -36,6 +36,44 @@
 								},
 								[
 									{
+										"text": " ",
+										"color": "#ffffff",
+										"italic": false
+									},
+									{
+										"translate": "common.status.str",
+										"color": "#d94262"
+									},
+									{
+										"text": "  ",
+										"color": "gray"
+									},
+									{
+										"text": "+16...?",
+										"color": "#aaaaaa"
+									}
+								],
+								[
+									{
+										"text": " ",
+										"color": "#ffffff",
+										"italic": false
+									},
+									{
+										"translate": "common.status.def",
+										"color": "#5dccab"
+									},
+									{
+										"text": "  ",
+										"color": "gray"
+									},
+									{
+										"text": "-8...?",
+										"color": "#aaaaaa"
+									}
+								],
+								[
+									{
 										"text": " ",
 										"color": "#ffffff",
 										"italic": false
@@ -68,7 +106,7 @@
 										"color": "gray"
 									},
 									{
-										"text": "+32...?",
+										"text": "+44...?",
 										"color": "#aaaaaa"
 									}
 								],

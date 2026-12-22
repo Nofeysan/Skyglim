@@ -32,8 +32,8 @@ scoreboard players set rolls_total Temp 0
 #scoreboard players set base Temp 
 #function modify:restore/list/status/hp
 
-#scoreboard players set base Temp 
-#function modify:restore/list/status/str
+scoreboard players set base Temp 16
+function modify:restore/list/status/str
 
 #scoreboard players set base Temp 
 #function modify:restore/list/status/cc
@@ -41,8 +41,8 @@ scoreboard players set rolls_total Temp 0
 #scoreboard players set base Temp 
 #function modify:restore/list/status/cd
 
-#scoreboard players set base Temp 
-#function modify:restore/list/status/def
+scoreboard players set base Temp -8
+function modify:restore/list/status/def
 
 scoreboard players set base Temp 4
 function modify:restore/list/status/spd
@@ -50,7 +50,7 @@ function modify:restore/list/status/spd
 #scoreboard players set base Temp 
 #function modify:restore/list/status/mp
 
-scoreboard players set base Temp 32
+scoreboard players set base Temp 44
 function modify:restore/list/status/luck
 
 ##* アイテム名変更

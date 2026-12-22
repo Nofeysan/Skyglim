@@ -36,6 +36,25 @@
 								},
 								[
 									{
+										"text": " ",
+										"color": "#ffffff",
+										"italic": false
+									},
+									{
+										"translate": "common.status.hp",
+										"color": "#e094d7"
+									},
+									{
+										"text": "  ",
+										"color": "gray"
+									},
+									{
+										"text": "+10...?",
+										"color": "#aaaaaa"
+									}
+								],
+								[
+									{
 										"text": " ",
 										"color": "#ffffff",
 										"italic": false

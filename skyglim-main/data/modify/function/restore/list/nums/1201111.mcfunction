@@ -35,8 +35,8 @@ function modify:restore/list/status/hp
 #scoreboard players set base Temp 
 #function modify:restore/list/status/str
 
-#scoreboard players set base Temp 
-#function modify:restore/list/status/cc
+scoreboard players set base Temp 6
+function modify:restore/list/status/cc
 
 #scoreboard players set base Temp 
 #function modify:restore/list/status/cd

@@ -41,14 +41,14 @@ function modify:restore/list/status/str
 scoreboard players set base Temp 9
 function modify:restore/list/status/cd
 
-#scoreboard players set base Temp 
-#function modify:restore/list/status/def
+scoreboard players set base Temp 9
+function modify:restore/list/status/def
 
-#scoreboard players set base Temp 
-#function modify:restore/list/status/spd
+scoreboard players set base Temp 9
+function modify:restore/list/status/spd
 
-#scoreboard players set base Temp 
-#function modify:restore/list/status/mp
+scoreboard players set base Temp 9
+function modify:restore/list/status/mp
 
 scoreboard players set base Temp 9
 function modify:restore/list/status/luck

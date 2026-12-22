@@ -38,7 +38,7 @@ function modify:restore/list/status/hp
 #scoreboard players set base Temp 
 #function modify:restore/list/status/cc
 
-scoreboard players set base Temp 9
+scoreboard players set base Temp 29
 function modify:restore/list/status/cd
 
 scoreboard players set base Temp 7

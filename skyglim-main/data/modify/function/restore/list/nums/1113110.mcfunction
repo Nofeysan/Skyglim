@@ -35,11 +35,11 @@ function modify:restore/list/status/hp
 #scoreboard players set base Temp 
 #function modify:restore/list/status/str
 
-#scoreboard players set base Temp 
-#function modify:restore/list/status/cc
+scoreboard players set base Temp -175
+function modify:restore/list/status/cc
 
-#scoreboard players set base Temp 
-#function modify:restore/list/status/cd
+scoreboard players set base Temp 8000
+function modify:restore/list/status/cd
 
 #scoreboard players set base Temp 
 #function modify:restore/list/status/def
