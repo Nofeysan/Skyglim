@@ -46,13 +46,14 @@ execute if items entity @s player.cursor *[repair_cost=270101] run function shop
 # 270102, 270210 [9]
 execute if items entity @s player.cursor *[repair_cost=270102] run function shop:system/.buy_check/id/270102
 execute if items entity @s player.cursor *[repair_cost=270210] run function shop:system/.buy_check/id/270210
+execute if items entity @s player.cursor *[repair_cost=270211] run function shop:system/.buy_check/id/270211
 
 
 ###* アイテムを消しましょう
 clear @s *[\
 repair_cost=270001 | repair_cost=270002 | repair_cost=270200 | repair_cost=270005 | repair_cost=270201 | repair_cost=270004 |\
 repair_cost=270202 | repair_cost=270003 | repair_cost=270203 | repair_cost=270204 | repair_cost=270205 | repair_cost=270206 |\
-repair_cost=270207 | repair_cost=270208 | repair_cost=270209 | repair_cost=270101 | repair_cost=270102 | repair_cost=270210 \
+repair_cost=270207 | repair_cost=270208 | repair_cost=270209 | repair_cost=270101 | repair_cost=270102 | repair_cost=270210 | repair_cost=270211\
 ]
 
 ###* 元に戻す

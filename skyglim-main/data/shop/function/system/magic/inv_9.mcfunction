@@ -31,7 +31,7 @@ loot replace block ~ ~-1 ~ container.20 loot magic:shop/270003
 loot replace block ~ ~-1 ~ container.21 loot magic:shop/270206
 loot replace block ~ ~-1 ~ container.22 loot magic:shop/270208
 loot replace block ~ ~-1 ~ container.23 loot magic:shop/270210
-loot replace block ~ ~-1 ~ container.24 loot modify:gray_glass
+loot replace block ~ ~-1 ~ container.24 loot magic:shop/270211
 loot replace block ~ ~-1 ~ container.25 loot modify:gray_glass
 loot replace block ~ ~-1 ~ container.26 loot modify:gray_glass
 
