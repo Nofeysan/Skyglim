@@ -116,8 +116,8 @@ execute at @p run function km_solver:solve
     execute if score exist Temp matches 0 store result storage km_solver: outputs[0] float 0.0005 run scoreboard players get @s MaxHealth
     execute if score exist Temp matches 0 if predicate damageapi:item/has_1112008 run data modify storage km_solver: outputs[0] set value 0.0f
 
-    # 炎上ダメージは MaxHP*2%
-    execute if predicate damageapi:is_on_fire store result storage km_solver: outputs[0] float 0.0002 run scoreboard players get @s MaxHealth
+    # 炎上ダメージは MaxHP*3%
+    execute if predicate damageapi:is_on_fire store result storage km_solver: outputs[0] float 0.0003 run scoreboard players get @s MaxHealth
 
     # true-damage 処理（防御貫通）
     execute if predicate entity:is_wind_charged run function damageapi:calc_damage/true-damage/player
