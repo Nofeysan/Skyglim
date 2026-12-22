@@ -145,12 +145,9 @@ gamerule doMobLoot false
 gamerule doMobSpawning false
 gamerule fallDamage true
 
-# 統計
-#! スポナー壊した数とか、受けたダメージとか......
-
 # 一応通知
 tellraw @a [{text:"\uE010 ", color: "gray"},{text: "Reload Completed!", color: "#44ddf4"}]
-tellraw @a [{text:"\uE010 ", color: "gray"},{text: "現在のバージョンは v1.1.0 です", color: "#e57cdd"}]
+tellraw @a [{text:"\uE010 ", color: "gray"},{text: "現在のバージョンは v1.1.1 です", color: "#e57cdd"}]
 
 # シュルカーボックス配置
 setblock 0 0 0 minecraft:shulker_box

@@ -6,7 +6,7 @@
 
 #+ 行動選択
     # まずはランダム
-        execute store result score ex3-type BossMoves run random value 1..5
+        execute store result score ex3-type BossMoves run random value 1..4
 
     # もし前と同じなら再帰  
         execute if score $ex3.brain _ = ex3-type BossMoves run return run function stage:boss/ex3/move/select

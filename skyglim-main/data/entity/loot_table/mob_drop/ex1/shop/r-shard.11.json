@@ -74,6 +74,63 @@
 								],
 								[
 									{
+										"text": " ",
+										"color": "#ffffff",
+										"italic": false
+									},
+									{
+										"translate": "common.status.def",
+										"color": "#5dccab"
+									},
+									{
+										"text": "  ",
+										"color": "gray"
+									},
+									{
+										"text": "+9...?",
+										"color": "#aaaaaa"
+									}
+								],
+								[
+									{
+										"text": " ",
+										"color": "#ffffff",
+										"italic": false
+									},
+									{
+										"translate": "common.status.spd",
+										"color": "#44ddf4"
+									},
+									{
+										"text": "  ",
+										"color": "gray"
+									},
+									{
+										"text": "+9...?",
+										"color": "#aaaaaa"
+									}
+								],
+								[
+									{
+										"text": " ",
+										"color": "#ffffff",
+										"italic": false
+									},
+									{
+										"translate": "common.status.mp",
+										"color": "#9279d3"
+									},
+									{
+										"text": "  ",
+										"color": "gray"
+									},
+									{
+										"text": "+9...?",
+										"color": "#aaaaaa"
+									}
+								],
+								[
+									{
 										"text": " ",
 										"color": "#ffffff",
 										"italic": false

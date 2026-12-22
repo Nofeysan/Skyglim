@@ -49,7 +49,7 @@
 										"color": "gray"
 									},
 									{
-										"text": "+3...?",
+										"text": "+4...?",
 										"color": "#aaaaaa"
 									}
 								],
@@ -69,6 +69,25 @@
 									},
 									{
 										"text": "+15...?",
+										"color": "#aaaaaa"
+									}
+								],
+								[
+									{
+										"text": " ",
+										"color": "#ffffff",
+										"italic": false
+									},
+									{
+										"translate": "common.status.spd",
+										"color": "#44ddf4"
+									},
+									{
+										"text": "  ",
+										"color": "gray"
+									},
+									{
+										"text": "+5...?",
 										"color": "#aaaaaa"
 									}
 								],

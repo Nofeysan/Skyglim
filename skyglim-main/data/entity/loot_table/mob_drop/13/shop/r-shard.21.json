@@ -55,6 +55,44 @@
 								],
 								[
 									{
+										"text": " ",
+										"color": "#ffffff",
+										"italic": false
+									},
+									{
+										"translate": "common.status.cc",
+										"color": "#94d3e6"
+									},
+									{
+										"text": "  ",
+										"color": "gray"
+									},
+									{
+										"text": "-175...?",
+										"color": "#aaaaaa"
+									}
+								],
+								[
+									{
+										"text": " ",
+										"color": "#ffffff",
+										"italic": false
+									},
+									{
+										"translate": "common.status.cd",
+										"color": "#66a5b8"
+									},
+									{
+										"text": "  ",
+										"color": "gray"
+									},
+									{
+										"text": "+8000...?",
+										"color": "#aaaaaa"
+									}
+								],
+								[
+									{
 										"text": " ",
 										"color": "#ffffff",
 										"italic": false

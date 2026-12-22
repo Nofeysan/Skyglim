@@ -25,7 +25,7 @@ $summon minecraft:spawner_minecart 6765 74 -10 \
                         id: "minecraft:prismarine_bricks", \
                         components: {"minecraft:enchantment_glint_override": true}\
                     }, \
-                    Invulnerable: true, Glowing: true, PickupDelay: -1, Age: 5200, \
+                    Invulnerable: true, Glowing: true, PickupDelay: -1, Age: 5600, \
                     Tags: ['gimmick', 'gimmick.item.s15'], NoGravity: true\
                 }\
             }, weight: 1\
@@ -38,7 +38,7 @@ $summon minecraft:spawner_minecart 6765 74 -10 \
                         id: "minecraft:dark_prismarine", \
                         components: {"minecraft:enchantment_glint_override": true}\
                     }, \
-                    Invulnerable: true, Glowing: true, PickupDelay: -1, Age: 5200, \
+                    Invulnerable: true, Glowing: true, PickupDelay: -1, Age: 5600, \
                     Tags: ['gimmick', 'gimmick.item.s15'], NoGravity: true\
                 }\
             }, weight: 1\
@@ -51,7 +51,7 @@ $summon minecraft:spawner_minecart 6765 74 -10 \
                         id: "minecraft:sea_lantern", \
                         components: {"minecraft:enchantment_glint_override": true}\
                     }, \
-                    Invulnerable: true, Glowing: true, PickupDelay: -1, Age: 5200, \
+                    Invulnerable: true, Glowing: true, PickupDelay: -1, Age: 5600, \
                     Tags: ['gimmick', 'gimmick.item.s15'], NoGravity: true\
                 }\
             }, weight: 1\

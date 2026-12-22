@@ -44,7 +44,7 @@ scoreboard players set rolls_total Temp 0
 #scoreboard players set base Temp 
 #function modify:restore/list/status/def
 
-scoreboard players set base Temp 6
+scoreboard players set base Temp 8
 function modify:restore/list/status/spd
 
 #scoreboard players set base Temp 

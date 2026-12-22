@@ -36,6 +36,25 @@
 								},
 								[
 									{
+										"text": " ",
+										"color": "#ffffff",
+										"italic": false
+									},
+									{
+										"translate": "common.status.def",
+										"color": "#5dccab"
+									},
+									{
+										"text": "  ",
+										"color": "gray"
+									},
+									{
+										"text": "-2...?",
+										"color": "#aaaaaa"
+									}
+								],
+								[
+									{
 										"text": " ",
 										"color": "#ffffff",
 										"italic": false
@@ -49,7 +68,7 @@
 										"color": "gray"
 									},
 									{
-										"text": "+32...?",
+										"text": "+28...?",
 										"color": "#aaaaaa"
 									}
 								],

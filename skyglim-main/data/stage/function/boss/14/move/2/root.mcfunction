@@ -69,7 +69,7 @@
         execute if score s14 BossMoves matches 480 run function stage:boss/14/move/2/break
 
 # reset
-    execute if score s14 BossMoves matches 500 as @a[distance=..80] at @s run tp @s ~ 83 ~
+    execute if score s14 BossMoves matches 500 as @e[distance=..80] at @s run tp @s ~ 83 ~
     execute if score s14 BossMoves matches 500 run tp @s 7544 83 -77
     execute if score s14 BossMoves matches 500 run kill @e[type=minecraft:marker, tag=gimmick.break.s14]
     execute if score s14 BossMoves matches 500 run clone 7523 70 -98 7565 70 -56 7523 81 -98

@@ -26,8 +26,8 @@ data modify block ~ ~-1 ~ Items[{Slot: 13b}].components."minecraft:lore" append 
 scoreboard players set rolls Temp 0
 scoreboard players set rolls_total Temp 0
 
-#scoreboard players set base Temp 
-#function modify:restore/list/status/dmg
+scoreboard players set base Temp 2
+function modify:restore/list/status/dmg
 
 #scoreboard players set base Temp 
 #function modify:restore/list/status/hp
@@ -41,8 +41,8 @@ function modify:restore/list/status/cc
 scoreboard players set base Temp 16
 function modify:restore/list/status/cd
 
-#scoreboard players set base Temp 
-#function modify:restore/list/status/def
+scoreboard players set base Temp 8
+function modify:restore/list/status/def
 
 scoreboard players set base Temp 4
 function modify:restore/list/status/spd

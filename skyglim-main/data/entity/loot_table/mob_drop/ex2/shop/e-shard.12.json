@@ -36,6 +36,44 @@
 								},
 								[
 									{
+										"text": " ",
+										"color": "#ffffff",
+										"italic": false
+									},
+									{
+										"translate": "common.status.dmg",
+										"color": "#ff4141"
+									},
+									{
+										"text": "  ",
+										"color": "gray"
+									},
+									{
+										"text": "-4...?",
+										"color": "#aaaaaa"
+									}
+								],
+								[
+									{
+										"text": " ",
+										"color": "#ffffff",
+										"italic": false
+									},
+									{
+										"translate": "common.status.str",
+										"color": "#d94262"
+									},
+									{
+										"text": "  ",
+										"color": "gray"
+									},
+									{
+										"text": "-16...?",
+										"color": "#aaaaaa"
+									}
+								],
+								[
+									{
 										"text": " ",
 										"color": "#ffffff",
 										"italic": false
