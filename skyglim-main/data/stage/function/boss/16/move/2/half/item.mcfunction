@@ -14,7 +14,7 @@ $summon minecraft:item ^ ^ ^1 \
                 "minecraft:enchantment_glint_override": true,\
                 "minecraft:max_stack_size": 1\
             }\
-        }, Tags: ["gimmick", "gimmick.magma", "$(id)"], NoGravity: true, Glowing: true\
+        }, Tags: ["gimmick", "gimmick.magma", "$(id)"], NoGravity: true, Glowing: true, Age: 5800\
     }
 
 team join bomb.3 @s[distance=..30, tag=gimmick.magma]
