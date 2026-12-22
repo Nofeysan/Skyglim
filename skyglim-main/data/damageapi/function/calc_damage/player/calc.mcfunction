@@ -97,10 +97,10 @@ data modify storage km_solver: vars.G set from storage damageapi: damage.value
                 execute if score @s occupation matches 3 run scoreboard players remove _ _ 7
 
         # 難易度
-                execute if score _ difficulty matches 1 run scoreboard players remove _ _ 7
+                execute if score _ difficulty matches 1 run scoreboard players remove _ _ 10
                 execute if score _ difficulty matches 2 run scoreboard players remove _ _ 3
-                execute if score _ difficulty matches 3 run scoreboard players add _ _ 4
-                execute if score _ difficulty matches 4 run scoreboard players add _ _ 9
+                execute if score _ difficulty matches 3 run scoreboard players add _ _ 20
+                execute if score _ difficulty matches 4 run scoreboard players add _ _ 50
 
     # 代入
         execute store result storage km_solver: vars.M float 0.01 run scoreboard players get _ _
