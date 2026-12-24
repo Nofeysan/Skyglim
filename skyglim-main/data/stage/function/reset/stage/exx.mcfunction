@@ -28,6 +28,7 @@ scoreboard players set _ stage.ex.x -1
 bossbar remove minecraft:stageexx.boss
 execute positioned 9295 146 -405 run function aj:skyglim/cecile/remove/all
 execute positioned 9295 147 -398 rotated 180 0 run function aj:skyglim/cecile/summon {args: {}}
+execute positioned 9295 146 -405 run kill @e[tag=gimmick, distance=..50]
 
 setblock 9295 145 -405 minecraft:command_block{Command: "function stage:boss/exx/root"}
 setblock 9295 146 -405 minecraft:lapis_block

@@ -70,5 +70,8 @@ execute if predicate damageapi:go_bed run function damageapi:status/player/regen
 # cursor アイテムとれる？
 #execute if data entity @s Inventory[499] run effect give @a minecraft:levitation 1 1
 
+# debuff 削除
+execute if predicate entity:is_fire_resistance run function magic:act/tick/debuff
+
 # 進捗削除
 advancement revoke @s only damageapi:player_tick2

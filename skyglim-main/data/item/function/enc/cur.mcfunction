@@ -8,7 +8,7 @@
     execute store result score _ _ run random value 0..99
 
 # 3%?
-    execute unless entity @s[tag=!boss] if score _ _ matches 0..2 run return fail
+    execute unless entity @s[tag=!boss] unless score _ _ matches 0..3 run return fail
 
 # random
     execute store result score _ _ run random value 0..99

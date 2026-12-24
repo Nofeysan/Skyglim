@@ -29,6 +29,8 @@ fill 9294 147 -422 9296 147 -422 minecraft:polished_andesite
 fill 9294 148 -422 9296 148 -422 minecraft:smooth_stone_slab[type=bottom]
 fill 9294 151 -422 9296 149 -422 minecraft:barrier
 
+tp @a 9295 147 -412 0 0
+
 # title
 title @a[distance=..100] times 10 40 20
 title @a[distance=..100] title {translate: "entity.stage.exx.boss.name", color: "#be2152"}

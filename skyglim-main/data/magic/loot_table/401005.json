@@ -68,6 +68,13 @@
                     ],
                     [
                         {
+                            "translate": "magic.rest.2.description",
+                            "color": "gray",
+                            "italic": false
+                        }
+                    ],
+                    [
+                        {
                             "text": ""
                         }
                     ],
