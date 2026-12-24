@@ -1,7 +1,11 @@
 旧バージョンから新バージョンへのアップデートの方法を記載しています。  
+パッチノートは [こちら](https://github.com/Nofeysan/Skyglim/blob/main/misc/patchnote.md)
+
+<br>
 
 ## v1.1.0 以前 → v1.1.1
-この引継ぎではデータパック・リソースパックの更新を行ってください。
+この引継ぎではデータパック・リソースパックの更新を行ってください。  
+v1.1.1 のダウンロードは [こちら](https://github.com/Nofeysan/Skyglim/releases/tag/v1.1.1)
 
 <br>
 
@@ -25,7 +29,7 @@
 
 <br><br><br>
 
-## v1.0.0 → v1.1.0
+## 【旧】v1.0.0 → v1.1.0
 この引継ぎでは、アップデートできるのはデータパックのみでマップのアップデートやワールドデータの引継ぎはできません。  
 v1.1.0 のダウンロードは [こちら](https://github.com/Nofeysan/Skyglim/releases/tag/v1.1.0)
 
